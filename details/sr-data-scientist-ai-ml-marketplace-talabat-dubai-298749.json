@@ -1,9 +1,11 @@
 {
  "id": "smartrecruiters-DeliveryHero-744000168298749",
- "slug": "sr-data-scientist-ai-ml-marketplace-delivery-hero-dubai-298749",
+ "slug": "sr-data-scientist-ai-ml-marketplace-talabat-dubai-298749",
  "title": "Sr. Data Scientist (AI/ML) - Marketplace",
- "employer": "Delivery Hero",
+ "employer": "talabat",
  "sector": "Technology",
+ "company_slug": "talabat",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
  "department": null,
  "seniority": "Mid-management",
  "employment_type": "Full-time",

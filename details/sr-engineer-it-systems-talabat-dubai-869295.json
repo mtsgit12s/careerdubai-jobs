@@ -1,9 +1,11 @@
 {
  "id": "smartrecruiters-DeliveryHero-744000167869295",
- "slug": "sr-engineer-it-systems-delivery-hero-dubai-869295",
+ "slug": "sr-engineer-it-systems-talabat-dubai-869295",
  "title": "Sr. Engineer - IT Systems",
- "employer": "Delivery Hero",
+ "employer": "talabat",
  "sector": "Technology",
+ "company_slug": "talabat",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
  "department": null,
  "seniority": "Mid-management",
  "employment_type": "Full-time",

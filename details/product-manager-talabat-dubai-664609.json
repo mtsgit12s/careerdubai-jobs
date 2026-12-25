@@ -1,9 +1,11 @@
 {
  "id": "smartrecruiters-DeliveryHero-744000167664609",
- "slug": "product-manager-delivery-hero-dubai-664609",
+ "slug": "product-manager-talabat-dubai-664609",
  "title": "Product Manager",
- "employer": "Delivery Hero",
+ "employer": "talabat",
  "sector": "Technology",
+ "company_slug": "talabat",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
  "department": null,
  "seniority": "Mid-management",
  "employment_type": "Full-time",

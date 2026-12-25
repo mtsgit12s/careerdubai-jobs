@@ -1,0 +1,141 @@
+{
+ "updated": "2026-12-25T15:41:20+00:00",
+ "count": 15,
+ "companies": [
+  {
+   "slug": "accor",
+   "name": "Accor",
+   "sector": "Hospitality",
+   "about": "International hotel group whose brands include Raffles, Fairmont, Sofitel, Novotel and Rixos.",
+   "website": "https://group.accor.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
+   "open_roles": 8
+  },
+  {
+   "slug": "aecom",
+   "name": "AECOM",
+   "sector": "Engineering & Construction",
+   "about": "Global infrastructure consulting firm that designs and manages buildings, transport, water and energy projects.",
+   "website": "https://aecom.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/aecom.png",
+   "open_roles": 4
+  },
+  {
+   "slug": "bybit",
+   "name": "Bybit",
+   "sector": "Fintech",
+   "about": "Cryptocurrency exchange.",
+   "website": "https://www.bybit.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/bybit.png",
+   "open_roles": 4
+  },
+  {
+   "slug": "checkout-com",
+   "name": "Checkout.com",
+   "sector": "Fintech",
+   "about": "Global digital payments provider for businesses.",
+   "website": "https://www.checkout.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/checkout-com.png",
+   "open_roles": 2
+  },
+  {
+   "slug": "cohere",
+   "name": "Cohere",
+   "sector": "Technology",
+   "about": "Enterprise AI company that builds language models.",
+   "website": "https://cohere.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/cohere.png",
+   "open_roles": 1
+  },
+  {
+   "slug": "datadog",
+   "name": "Datadog",
+   "sector": "Technology",
+   "about": "Monitoring and security platform for cloud applications.",
+   "website": "https://www.datadoghq.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/datadog.png",
+   "open_roles": 1
+  },
+  {
+   "slug": "deliveroo",
+   "name": "Deliveroo",
+   "sector": "Technology",
+   "about": "Food and grocery delivery platform.",
+   "website": "https://deliveroo.ae",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/deliveroo.png",
+   "open_roles": 4
+  },
+  {
+   "slug": "harvey",
+   "name": "Harvey",
+   "sector": "Technology",
+   "about": "AI platform for legal and professional services.",
+   "website": "https://www.harvey.ai",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/harvey.png",
+   "open_roles": 3
+  },
+  {
+   "slug": "ifs",
+   "name": "IFS",
+   "sector": "Technology",
+   "about": "Enterprise software company serving industries such as aerospace, energy, manufacturing and construction.",
+   "website": "https://www.ifs.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ifs.png",
+   "open_roles": 2
+  },
+  {
+   "slug": "legora",
+   "name": "Legora",
+   "sector": "Technology",
+   "about": "AI workspace for lawyers.",
+   "website": "https://legora.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/legora.png",
+   "open_roles": 1
+  },
+  {
+   "slug": "mongodb",
+   "name": "MongoDB",
+   "sector": "Technology",
+   "about": "Database software company behind the MongoDB developer data platform.",
+   "website": "https://www.mongodb.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/mongodb.png",
+   "open_roles": 1
+  },
+  {
+   "slug": "riot-games",
+   "name": "Riot Games",
+   "sector": "Technology",
+   "about": "Video game developer and publisher.",
+   "website": "https://www.riotgames.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/riot-games.png",
+   "open_roles": 2
+  },
+  {
+   "slug": "sgs",
+   "name": "SGS",
+   "sector": "Professional Services",
+   "about": "Testing, inspection and certification company headquartered in Geneva.",
+   "website": "https://www.sgs.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/sgs.png",
+   "open_roles": 1
+  },
+  {
+   "slug": "talabat",
+   "name": "talabat",
+   "sector": "Technology",
+   "about": "Food, grocery and delivery app operating across the Middle East, part of Delivery Hero.",
+   "website": "https://www.talabat.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
+   "open_roles": 8
+  },
+  {
+   "slug": "tamara",
+   "name": "Tamara",
+   "sector": "Fintech",
+   "about": "Shopping and payments fintech known for buy now, pay later in the GCC.",
+   "website": "https://tamara.co",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/tamara.png",
+   "open_roles": 5
+  }
+ ]
+}
