@@ -13,6 +13,12 @@ MAX_TOTAL = 80
 HERE = Path(__file__).parent
 OUT = HERE / "jobs.json"
 DETAILS = HERE / "details"
+COMPANIES = HERE / "companies.json"
+LOGO_URL = "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/"
+# sources.json lists employers' own careers sites only. Never add a recruitment agency.
+# As a second check, ads written for an unnamed client are dropped.
+AGENCY = re.compile(r"\b(on behalf of (our|my|a) client|(our|my) client,? (is|are|a|an|has|seeks)|client of ours|"
+                    r"(we are|is) an? [\w\s-]{0,30}(recruitment|staffing|executive search) (agency|firm|company|consultancy))\b", re.I)
 NOW = datetime.now(timezone.utc)
 
 EXCLUDE = re.compile(r"\b(intern(ship)?|junior|jr|trainee|graduate|apprentice|assistant|coordinator|commis|"
@@ -146,17 +152,36 @@ def write_details(jobs):
         except Exception as e:
             print(f"  details failed: {j['slug']}: {type(e).__name__}")
             found = json.loads(path.read_text())["sections"] if path.exists() else []
+        text = json.dumps(found, ensure_ascii=False)
+        if AGENCY.search(text):
+            print(f"  agency ad skipped: {j['slug']}")
+            return None
         public = {k: v for k, v in j.items() if not k.startswith("_")}
         path.write_text(json.dumps({**public, "sections": found}, indent=1, ensure_ascii=False) + "\n")
         return bool(found)
 
     with ThreadPoolExecutor(6) as pool:
-        ok = sum(pool.map(one, jobs))
+        results = list(pool.map(one, jobs))
+    jobs = [j for j, ok in zip(jobs, results) if ok is not None]
     keep = {f"{j['slug']}.json" for j in jobs}
     for f in DETAILS.glob("*.json"):
         if f.name not in keep:
             f.unlink()
-    print(f"{ok} of {len(jobs)} roles have a full description")
+    print(f"{sum(map(bool, results))} of {len(jobs)} roles have a full description")
+    return jobs
+
+
+def write_companies(sources, jobs):
+    count = {}
+    for j in jobs:
+        count[j["company_slug"]] = count.get(j["company_slug"], 0) + 1
+    out = {}
+    for s in sources:
+        if count.get(s["slug"]):
+            out[s["slug"]] = {"slug": s["slug"], "name": s["name"], "sector": s["sector"], "about": s["about"], "website": s["website"],
+                              "logo": LOGO_URL + s["logo"] if s.get("logo") else None, "open_roles": count[s["slug"]]}
+    COMPANIES.write_text(json.dumps({"updated": NOW.isoformat(timespec="seconds"), "count": len(out),
+        "companies": sorted(out.values(), key=lambda c: c["name"].lower())}, indent=1, ensure_ascii=False) + "\n")
 
 
 def rows(s):
@@ -221,6 +246,7 @@ def collect(s):
             out.append({"id": f"{s['system']}-{s['id']}-{jid}", "slug": slugify(title, s["name"], jid),
                         "_system": s["system"], "_company": s["id"], "_id": str(jid),
                         "title": title, "employer": s["name"], "sector": s["sector"],
+                        "company_slug": s["slug"], "logo": LOGO_URL + s["logo"] if s.get("logo") else None,
                         "department": dept, "seniority": level, "employment_type": "Full-time" if re.search("full|permanent", kind or "", re.I) else None, "location": "Dubai", "salary": salary,
                         "posted": date.date().isoformat(), "apply_url": url, "source": "Employer careers site"})
         return s, out, seen, None
@@ -255,7 +281,8 @@ def main():
     final = sorted(final[:MAX_TOTAL], key=lambda j: j["posted"], reverse=True)
     if not final or failed > len(sources) / 2:
         sys.exit("Too few results or too many failed feeds; jobs.json left unchanged.")
-    write_details(final)
+    final = write_details(final)
+    write_companies(sources, final)
     final = [{k: v for k, v in j.items() if not k.startswith("_")} for j in final]
     OUT.write_text(json.dumps({"updated": NOW.isoformat(timespec="seconds"), "count": len(final), "jobs": final}, indent=1, ensure_ascii=False) + "\n")
     print(f"\n{len(final)} roles from {len(count)} employers; {failed} feeds failed")

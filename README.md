@@ -17,6 +17,6 @@ Every morning at about 06:17 Dubai time, GitHub runs `import_jobs.py`. It reads 
 Change these at the top of `import_jobs.py`.
 
 ## Add an employer
-Add a line to `sources.json`. It works for employers whose careers pages run on Greenhouse, Lever, Ashby or SmartRecruiters; `id` is the company name in the careers page address.
+Only add employers' own careers sites, never a recruitment agency. Put a square logo in `logos/` and add a line to `sources.json`. It works for employers whose careers pages run on Greenhouse, Lever, Ashby or SmartRecruiters; `id` is the company name in the careers page address.
 
 If a feed is briefly down, that employer's previous roles stay until they are 30 days old. If most feeds fail, the file is left unchanged and GitHub marks the run as failed.
