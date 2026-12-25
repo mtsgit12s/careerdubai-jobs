@@ -1,0 +1,121 @@
+{
+ "id": "smartrecruiters-DeliveryHero-744000168297546",
+ "slug": "sr-data-scientist-ai-ml-personalisation-delivery-hero-dubai-297546",
+ "title": "Sr. Data Scientist (AI/ML) - Personalisation",
+ "employer": "Delivery Hero",
+ "sector": "Technology",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-21",
+ "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168297546",
+ "source": "Employer careers site",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We help millions of customers find what they want across food, groceries and retail. Every session starts with a homepage, a search box or a list of vendors, and the models behind them decide what customers see first."
+    },
+    {
+     "type": "paragraph",
+     "text": "As a Staff Data Scientist (AI & ML) for Personalisation, you will design, build and ship the machine learning and generative AI systems that power search, ranking and recommendations across talabat and Delivery Hero. You will own a domain end to end, such as homepage and swimlane ranking, vendor and item recommendations, or search relevance, working with product managers, data scientists and machine learning platform engineers."
+    },
+    {
+     "type": "paragraph",
+     "text": "You will own the full ML lifecycle, from problem framing and feature engineering through training, serving and monitoring in production. Many of our initiatives use LLMs for query understanding, catalogue enrichment and relevance evaluation."
+    }
+   ]
+  },
+  {
+   "heading": "Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Framing ambiguous discovery problems, what to show, in what order, to whom, as well-defined ranking, retrieval and recommendation problems with clear success metrics such as conversion, GMV per session and retention.",
+      "Designing, building and shipping multi-stage retrieval and ranking systems in production: candidate generation, ranking, re-ranking, feature pipelines, serving and monitoring at talabat and Delivery Hero scale.",
+      "Building learning-to-rank and recommendation models, gradient-boosted rankers, two-tower retrieval, sequence and transformer models, and choosing the simplest approach that delivers measurable value.",
+      "Correcting for position bias, feedback loops and cold start in training data and evaluation, using counterfactual evaluation, exploration and interleaving.",
+      "Leveraging LLMs and generative AI for query understanding, semantic search, catalogue enrichment, item substitutions and LLM-as-a-judge relevance evaluation.",
+      "Designing, running and analysing online experiments (A/B tests, interleaving) to measure model and product impact, and connecting offline metrics such as NDCG and recall@K to online outcomes.",
+      "Taking on engineering-heavy work end to end: architecting robust low-latency ML services, writing clean production code, and maintaining reliable models that serve millions of sessions a day.",
+      "Building the data models, features and pipelines (impressions, clicks, sessions, orders) that power model training and let us measure performance and its drivers.",
+      "Partnering with product, design and engineering teams to find high-impact opportunities across the homepage, search and vendor menus.",
+      "Mentoring other data scientists in their growth journeys.",
+      "Elevating engineering and ML best practices, improving our ways of working, tooling, MLOps, and internal training programs."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Technical Experience",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Deep expertise in recommendation systems, search and ranking: learning-to-rank (pointwise, pairwise, listwise), retrieval, embeddings and personalisation.",
+      "Hands-on experience with deep learning and transformer models for ranking, retrieval or NLP, including fine-tuning (e.g. PyTorch, TensorFlow, Hugging Face Transformers).",
+      "Deep hands-on knowledge of ML frameworks (e.g. Scikit-learn, XGBoost, LightGBM, CatBoost) and their ranking objectives.",
+      "Experience with vector retrieval and approximate nearest neighbour search (e.g. FAISS, ScaNN, HNSW) and with low-latency model serving.",
+      "Strong grasp of ranking evaluation: offline metrics (NDCG, MRR, recall@K), position bias, counterfactual evaluation, and online experimentation (A/B testing, interleaving).",
+      "Strong software engineering fundamentals: excellent coding skills, a solid grasp of data structures and algorithms, and proven ability in both general system design and ML system design.",
+      "Proven experience building, deploying, serving, and monitoring ML models in production, with a strong grasp of MLOps practices and feature stores.",
+      "Strong data and ML engineering skills, including building and orchestrating data and training pipelines (e.g. via Airflow).",
+      "Excellent SQL and competence with reproducible analysis and modeling in Python.",
+      "Solid statistical foundations, including experiment design and analysis and causal inference.",
+      "Familiarity with product data (impressions, clicks, sessions, events) and product health measurement (conversion, engagement, retention).",
+      "Experience with LLMs for search and content understanding (query understanding, semantic search, LLM-as-a-judge evaluation) is a plus.",
+      "Experience with multilingual search, including Arabic and transliterated queries, is a plus.",
+      "Familiarity with BigQuery and the Google Cloud Platform is a plus."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Qualifications",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor’s degree in engineering, computer science, technology, or similar fields. A postgraduate degree is a plus but not required.",
+      "5+ years of experience across data science, machine learning engineering, and generative AI, including shipping ML models to production.",
+      "Experience building search, ranking or recommendation systems in an online consumer product (marketplace, e-commerce, delivery, media) is strongly preferred.",
+      "A good problem solver with a ‘figure it out’ growth mindset.",
+      "An excellent collaborator, and communicator.",
+      "A strong sense of ownership and accountability."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Additional information",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At talabat, your success is defined by both results and behaviors. We hire for excellence in craft and for the Leadership Principles that shape how we think, decide, and collaborate. What you achieve matters, and how you achieve it defines us. Together, they move the business forward and deliver great experiences. Learn more about our Leadership Principles here."
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Since launching in Kuwait in 2004, talabat, the leading on-demand food and Q-commerce app for everyday deliveries, has been offering convenience and reliability to its customers. talabat’s local roots run deep, offering a real understanding of the needs of the communities we serve in eight countries across the region."
+    },
+    {
+     "type": "paragraph",
+     "text": "We harness innovative technology and knowledge to simplify everyday life for our customers, optimize operations for our restaurants and local shops, and provide our riders with reliable earning opportunities daily."
+    },
+    {
+     "type": "paragraph",
+     "text": "Here at talabat, we are building a high performance culture through engaged workforce and growing talent density. We're all about keeping it real and making a difference. Our 6,000+ strong talabaty are on an awesome mission to spread positive vibes. We are proud to be a multi great place to work award winner."
+    }
+   ]
+  }
+ ]
+}
