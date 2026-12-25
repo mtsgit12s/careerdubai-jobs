@@ -1,0 +1,22 @@
+# CareerDubai daily job import
+
+Every morning at about 06:17 Dubai time, GitHub runs `import_jobs.py`. It reads employers' own public job feeds, keeps the quality Dubai roles and saves them to `jobs.json`. The /jobs page reads that file. Closed roles drop off at the next run.
+
+## Set up (once)
+1. On github.com, create a **public** repository named `careerdubai-jobs`.
+2. Choose **Add file > Upload files** and upload `import_jobs.py`, `sources.json`, `jobs.json` and `README.md`.
+3. Choose **Add file > Create new file**, name it `.github/workflows/daily.yml`, paste in the contents of `daily.yml` and commit.
+4. Open **Actions > Daily job import > Run workflow** once. A green tick means it works.
+5. In `remixer-prompt.txt`, replace `YOUR-GITHUB-USERNAME`, then paste the text into the Remixer chat for careerdubai.com. Check the preview before you publish.
+
+## What counts as quality
+- Dubai, senior or skilled roles; no internships, junior, assistant, temporary or part-time roles
+- First posted in the last 30 days
+- At most 8 roles per employer and 80 in total
+
+Change these at the top of `import_jobs.py`.
+
+## Add an employer
+Add a line to `sources.json`. It works for employers whose careers pages run on Greenhouse, Lever, Ashby or SmartRecruiters; `id` is the company name in the careers page address.
+
+If a feed is briefly down, that employer's previous roles stay until they are 30 days old. If most feeds fail, the file is left unchanged and GitHub marks the run as failed.
