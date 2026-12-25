@@ -8,7 +8,8 @@ from pathlib import Path
 
 MAX_AGE_DAYS = 30        # skip roles first posted longer ago than this
 MAX_PER_EMPLOYER = 8     # stops one big employer filling the page
-MAX_TOTAL = 80
+MAX_TOTAL = 150
+MIN_SALARY_AED = 20000    # monthly; only applies when the employer publishes a salary
 
 HERE = Path(__file__).parent
 OUT = HERE / "jobs.json"
@@ -24,17 +25,23 @@ NOW = datetime.now(timezone.utc)
 EXCLUDE = re.compile(r"\b(intern(ship)?|junior|jr|trainee|graduate|apprentice|assistant|coordinator|commis|"
     r"chef de partie|demi|waiter|waitress|host|hostess|attendant|supervisor|technician|agent|cashier|driver|"
     r"part[- ]time|temporary|maternity|fixed[- ]term|contract\)|month|abu dhabi|sharjah|ksa|saudi|riyadh|doha|qatar|"
-    r"cairo|talent (pool|community)|general application|expression of interest)\b", re.I)
+    r"cairo|talent (pool|community)|referrals?|general application|expression of interest)\b", re.I)
 EXEC = re.compile(r"\b(chief|ceo|cfo|coo|cto|cio|cmo|chro|president|vp|svp|evp|managing director|general manager)\b", re.I)
 DIRECTOR = re.compile(r"\b(director|head of|head)\b|\bpartner$", re.I)
 MID = re.compile(r"\b(manager|lead|principal|staff|senior|sr|architect|portfolio)\b", re.I)
+# Hotel and restaurant "manager" jobs vary widely, so this sector starts at director / general manager.
+DIRECTOR_ONLY_SECTORS = {"Hospitality"}
+ASKS_FOR_MONEY = re.compile(r"\b(pay|send|transfer|deposit)\b[^.]{0,40}\b(registration|processing|visa|application|recruitment) fees?\b", re.I)
 SKILLED = re.compile(r"\b(engineer|scientist|researcher|counsel|enterprise account|product designer)\b", re.I)
 
 
-def get(url):
+def get(url, body=None):
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "CareerDubai-job-import/1.0 (+https://careerdubai.com)"})
+            headers = {"User-Agent": "CareerDubai-job-import/1.0 (+https://careerdubai.com)", "Accept": "application/json"}
+            if body is not None:
+                headers["Content-Type"] = "application/json"
+            req = urllib.request.Request(url, data=json.dumps(body).encode() if body is not None else None, headers=headers)
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.load(r)
         except Exception:
@@ -127,6 +134,8 @@ def describe(system, company, jid, ashby):
         for part in j.get("lists") or []:
             out += sections(part.get("content"), part.get("text", "").strip(" :") or "Details")
         return out + sections(j.get("additional"), "Additional information")
+    if system == "workday":
+        return sections(get(workday(company)[1] + jid)["jobPostingInfo"].get("jobDescription"))
     if system == "ashby":
         return sections(ashby.get(jid))
     return []
@@ -153,8 +162,8 @@ def write_details(jobs):
             print(f"  details failed: {j['slug']}: {type(e).__name__}")
             found = json.loads(path.read_text())["sections"] if path.exists() else []
         text = json.dumps(found, ensure_ascii=False)
-        if AGENCY.search(text):
-            print(f"  agency ad skipped: {j['slug']}")
+        if AGENCY.search(text) or ASKS_FOR_MONEY.search(text):
+            print(f"  agency or fee ad skipped: {j['slug']}")
             return None
         public = {k: v for k, v in j.items() if not k.startswith("_")}
         path.write_text(json.dumps({**public, "sections": found}, indent=1, ensure_ascii=False) + "\n")
@@ -182,6 +191,24 @@ def write_companies(sources, jobs):
                               "logo": LOGO_URL + s["logo"] if s.get("logo") else None, "open_roles": count[s["slug"]]}
     COMPANIES.write_text(json.dumps({"updated": NOW.isoformat(timespec="seconds"), "count": len(out),
         "companies": sorted(out.values(), key=lambda c: c["name"].lower())}, indent=1, ensure_ascii=False) + "\n")
+
+
+def workday(ident):
+    """'tenant.wd1/Site' -> (public site address, data address)"""
+    host, site = ident.split("/")
+    base = f"https://{host}.myworkdayjobs.com"
+    return f"{base}/{site}", f"{base}/wday/cxs/{host.split('.')[0]}/{site}"
+
+
+def below_minimum(salary):
+    if not salary or "AED" not in salary:
+        return False
+    text = salary.replace(",", "")
+    nums = [float(n) * (1000 if k else 1) for n, k in re.findall(r"(\d+(?:\.\d+)?)\s*([kK]?)", text)]
+    if not nums:
+        return False
+    top = max(nums)
+    return (top / 12 if top >= 150000 else top) < MIN_SALARY_AED
 
 
 def rows(s):
@@ -218,6 +245,27 @@ def rows(s):
             offset += 100
             if offset >= p.get("totalFound", 0):
                 break
+    elif s["system"] == "workday":
+        site, api = workday(s["id"])
+        offset = 0
+        while True:
+            p = get(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "Dubai"})
+            total = p.get("total") or total if offset else p.get("total", 0)
+            for j in p["jobPostings"]:
+                age = re.search(r"(\d+)(\+?) Days? Ago", j.get("postedOn") or "", re.I)
+                loc = j.get("locationsText") or ""
+                if not j.get("externalPath") or (age and (age[2] or int(age[1]) > MAX_AGE_DAYS)):
+                    continue
+                if not re.search(r"dubai|\d+ locations", loc, re.I):
+                    continue
+                time.sleep(1)   # Workday limits fast callers
+                d = get(api + j["externalPath"])["jobPostingInfo"]
+                loc = " / ".join([d.get("location") or ""] + (d.get("additionalLocations") or []))
+                yield (j["externalPath"], j["title"], loc, None, d.get("startDate"), d.get("externalUrl") or site + j["externalPath"],
+                       d.get("timeType"), None)
+            offset += 20
+            if offset >= min(total, 200):
+                break
     else:
         raise ValueError("Unknown system: " + s["system"])
 
@@ -240,6 +288,10 @@ def collect(s):
             seen += 1
             level, date = seniority(title), when(posted)
             if EXCLUDE.search(title) or not level or not date or NOW - date > timedelta(days=MAX_AGE_DAYS):
+                continue
+            if s["sector"] in DIRECTOR_ONLY_SECTORS and level not in ("Director", "Executive / CXO"):
+                continue
+            if below_minimum(salary):
                 continue
             if kind and re.search("part|intern|temp|contract", kind, re.I):
                 continue

@@ -12,11 +12,14 @@ Every morning at about 06:17 Dubai time, GitHub runs `import_jobs.py`. It reads 
 ## What counts as quality
 - Dubai, senior or skilled roles; no internships, junior, assistant, temporary or part-time roles
 - First posted in the last 30 days
-- At most 8 roles per employer and 80 in total
+- Hotel and restaurant roles start at director or general manager level
+- If a monthly salary is published, it must reach AED 20,000
+- No recruitment agencies, and no ads that ask candidates to pay
+- At most 8 roles per employer and 150 in total
 
 Change these at the top of `import_jobs.py`.
 
 ## Add an employer
-Only add employers' own careers sites, never a recruitment agency. Put a square logo in `logos/` and add a line to `sources.json`. It works for employers whose careers pages run on Greenhouse, Lever, Ashby or SmartRecruiters; `id` is the company name in the careers page address.
+Only add employers' own careers sites, never a recruitment agency. Put a square logo in `logos/` and add a line to `sources.json`. It works for employers whose careers pages run on Greenhouse, Lever, Ashby, SmartRecruiters or Workday (add only a few Workday sites at a time, it limits fast callers); `id` is the company name in the careers page address.
 
 If a feed is briefly down, that employer's previous roles stay until they are 30 days old. If most feeds fail, the file is left unchanged and GitHub marks the run as failed.
