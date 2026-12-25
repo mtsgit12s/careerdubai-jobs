@@ -1,8 +1,9 @@
-"""Builds jobs.json: quality Dubai roles from employers' own public job feeds.
+"""Builds jobs.json and details/<slug>.json: quality Dubai roles from employers' own public job feeds.
 Standard library only. Edit the settings below or sources.json to tune it."""
-import json, re, sys, time, urllib.parse, urllib.request
+import html, json, re, sys, time, unicodedata, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 
 MAX_AGE_DAYS = 30        # skip roles first posted longer ago than this
@@ -11,6 +12,7 @@ MAX_TOTAL = 80
 
 HERE = Path(__file__).parent
 OUT = HERE / "jobs.json"
+DETAILS = HERE / "details"
 NOW = datetime.now(timezone.utc)
 
 EXCLUDE = re.compile(r"\b(intern(ship)?|junior|jr|trainee|graduate|apprentice|assistant|coordinator|commis|"
@@ -42,6 +44,119 @@ def when(v):
         return datetime.fromtimestamp(v / 1000, timezone.utc)
     d = datetime.fromisoformat(v.replace("Z", "+00:00"))
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+class Blocks(HTMLParser):
+    """Turns an employer's HTML into plain sections, so the site never has to show outside HTML."""
+    BREAK = {"p", "div", "br", "ul", "ol", "li", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "table", "section"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.buf, self.bold, self.plain, self.li, self.head, self.skip = [], [], 0, False, 0, False, 0
+
+    def flush(self):
+        text = re.sub(r"\s+", " ", "".join(self.buf)).strip()
+        bold_only, self.buf, self.plain = not self.plain, [], False
+        text = re.sub(r"^[\u2022\u00b7\u25cf\u25aa]\s*", "", text)
+        if not re.search(r"\w", text):
+            return
+        if self.li:
+            self.out.append(("li", text))
+        elif self.head or (bold_only and len(text) <= 90 and not text.endswith((".", ","))):
+            self.out.append(("h", text.rstrip(":").strip()))
+        else:
+            self.out.append(("p", text))
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style"): self.skip += 1
+        if tag in self.BREAK: self.flush()
+        if tag == "li": self.li += 1
+        if tag in ("strong", "b"): self.bold += 1
+        if re.fullmatch("h[1-6]", tag): self.head = True
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style"): self.skip = max(0, self.skip - 1)
+        if tag in self.BREAK: self.flush()
+        if tag == "li": self.li = max(0, self.li - 1)
+        if tag in ("strong", "b"): self.bold = max(0, self.bold - 1)
+        if re.fullmatch("h[1-6]", tag): self.head = False
+
+    def handle_data(self, data):
+        if self.skip: return
+        if data.strip() and not self.bold: self.plain = True
+        self.buf.append(data)
+
+
+def sections(markup, first="About the role"):
+    p = Blocks(); p.feed(markup or ""); p.close(); p.flush()
+    out = [{"heading": first, "blocks": []}]
+    for kind, text in p.out:
+        blocks = out[-1]["blocks"]
+        if kind == "h":
+            out.append({"heading": text, "blocks": []})
+        elif kind == "li" and blocks and blocks[-1]["type"] == "list":
+            blocks[-1]["items"].append(text)
+        elif kind == "li":
+            blocks.append({"type": "list", "items": [text]})
+        else:
+            blocks.append({"type": "paragraph", "text": text})
+    return [x for x in out if x["blocks"]]
+
+
+def describe(system, company, jid, ashby):
+    """The full description of one role as a list of sections."""
+    i = urllib.parse.quote(company)
+    if system == "greenhouse":
+        return sections(html.unescape(get(f"https://boards-api.greenhouse.io/v1/boards/{i}/jobs/{jid}")["content"]))
+    if system == "smartrecruiters":
+        ad = get(f"https://api.smartrecruiters.com/v1/companies/{i}/postings/{jid}")["jobAd"]["sections"]
+        out = []
+        for key, name in (("jobDescription", "About the role"), ("qualifications", "Requirements"),
+                          ("additionalInformation", "Additional information"), ("companyDescription", "About the company")):
+            out += sections((ad.get(key) or {}).get("text"), name)
+        return out
+    if system == "lever":
+        j = get(f"https://api.lever.co/v0/postings/{i}/{jid}?mode=json")
+        out = sections(j.get("description"))
+        for part in j.get("lists") or []:
+            out += sections(part.get("content"), part.get("text", "").strip(" :") or "Details")
+        return out + sections(j.get("additional"), "Additional information")
+    if system == "ashby":
+        return sections(ashby.get(jid))
+    return []
+
+
+def slugify(title, employer, jid):
+    t = unicodedata.normalize("NFKD", f"{title} {employer}").encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"[^a-z0-9]+", "-", t.replace("'", "")).strip("-")[:80].strip("-")
+    return f"{t}-dubai-{re.sub('[^a-z0-9]', '', str(jid).lower())[-6:]}"
+
+
+def write_details(jobs):
+    ashby = {}
+    for c in {j["_company"] for j in jobs if j["_system"] == "ashby"}:
+        for x in get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(c)}")["jobs"]:
+            ashby[x["id"]] = x.get("descriptionHtml")
+    DETAILS.mkdir(exist_ok=True)
+
+    def one(j):
+        path = DETAILS / f"{j['slug']}.json"
+        try:
+            found = describe(j["_system"], j["_company"], j["_id"], ashby)
+        except Exception as e:
+            print(f"  details failed: {j['slug']}: {type(e).__name__}")
+            found = json.loads(path.read_text())["sections"] if path.exists() else []
+        public = {k: v for k, v in j.items() if not k.startswith("_")}
+        path.write_text(json.dumps({**public, "sections": found}, indent=1, ensure_ascii=False) + "\n")
+        return bool(found)
+
+    with ThreadPoolExecutor(6) as pool:
+        ok = sum(pool.map(one, jobs))
+    keep = {f"{j['slug']}.json" for j in jobs}
+    for f in DETAILS.glob("*.json"):
+        if f.name not in keep:
+            f.unlink()
+    print(f"{ok} of {len(jobs)} roles have a full description")
 
 
 def rows(s):
@@ -103,8 +218,10 @@ def collect(s):
                 continue
             if kind and re.search("part|intern|temp|contract", kind, re.I):
                 continue
-            out.append({"id": f"{s['system']}-{s['id']}-{jid}", "title": title, "employer": s["name"], "sector": s["sector"],
-                        "department": dept, "seniority": level, "location": "Dubai", "salary": salary,
+            out.append({"id": f"{s['system']}-{s['id']}-{jid}", "slug": slugify(title, s["name"], jid),
+                        "_system": s["system"], "_company": s["id"], "_id": str(jid),
+                        "title": title, "employer": s["name"], "sector": s["sector"],
+                        "department": dept, "seniority": level, "employment_type": "Full-time" if re.search("full|permanent", kind or "", re.I) else None, "location": "Dubai", "salary": salary,
                         "posted": date.date().isoformat(), "apply_url": url, "source": "Employer careers site"})
         return s, out, seen, None
     except Exception as e:
@@ -121,7 +238,8 @@ def main():
         if err:   # keep yesterday's roles if a feed is briefly down (they still age out)
             failed += 1
             cut = (NOW - timedelta(days=MAX_AGE_DAYS)).date().isoformat()
-            found = [j for j in old if j["id"].startswith(f"{s['system']}-{s['id']}-") and j["posted"] >= cut]
+            found = [{**j, "_system": s["system"], "_company": s["id"], "_id": j["id"][len(f"{s['system']}-{s['id']}-"):]}
+                     for j in old if j.get("slug") and j["id"].startswith(f"{s['system']}-{s['id']}-") and j["posted"] >= cut]
         print(f"{s['name']:<30} Dubai {seen:>3}  kept {len(found):>3}  {err or ''}")
         jobs += found
     rank = {"Executive / CXO": 0, "Director": 1, "Mid-management": 2, "Associate": 3}
@@ -137,6 +255,8 @@ def main():
     final = sorted(final[:MAX_TOTAL], key=lambda j: j["posted"], reverse=True)
     if not final or failed > len(sources) / 2:
         sys.exit("Too few results or too many failed feeds; jobs.json left unchanged.")
+    write_details(final)
+    final = [{k: v for k, v in j.items() if not k.startswith("_")} for j in final]
     OUT.write_text(json.dumps({"updated": NOW.isoformat(timespec="seconds"), "count": len(final), "jobs": final}, indent=1, ensure_ascii=False) + "\n")
     print(f"\n{len(final)} roles from {len(count)} employers; {failed} feeds failed")
 

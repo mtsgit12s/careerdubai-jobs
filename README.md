@@ -1,6 +1,6 @@
 # CareerDubai daily job import
 
-Every morning at about 06:17 Dubai time, GitHub runs `import_jobs.py`. It reads employers' own public job feeds, keeps the quality Dubai roles and saves them to `jobs.json`. The /jobs page reads that file. Closed roles drop off at the next run.
+Every morning at about 06:17 Dubai time, GitHub runs `import_jobs.py`. It reads employers' own public job feeds, keeps the quality Dubai roles and saves the list to `jobs.json` and each full description to `details/<slug>.json`. The /jobs page reads the list, and each /jobs/<slug> page reads its own details file. Closed roles drop off at the next run.
 
 ## Set up (once)
 1. On github.com, create a **public** repository named `careerdubai-jobs`.
