@@ -1,0 +1,74 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000167091269",
+ "slug": "senior-architect-site-egis-dubai-091269",
+ "title": "Senior Architect - Site",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-15",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000167091269",
+ "source": "Employer careers site",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Oversee and monitor architectural works to ensure conformance with contract documents and the procedures manual.",
+      "Review and process all architectural technical submittals.",
+      "Address RFIs related to architectural aspects.",
+      "Coordinate and supervise all architectural activities and operations.",
+      "Review contractor’s architectural change order proposals and provide recommendations to the PM.",
+      "Lead the coordination process with other disciplines.",
+      "Liaise and coordinate with necessary sub-consultants.",
+      "Review contractor claims related to architectural works and prepare recommendations for claims to the PM.",
+      "Review contractor’s project record documents relevant to architectural works.",
+      "Manage architectural inspectors to ensure compliance with quality standards.",
+      "Assist in the inspection of completed works and monitor the start-up, testing, commissioning, and handover of architectural works.",
+      "Sign off on completed architectural works, ensuring all documentation is complete.",
+      "Prepare weekly planning reports and progress reports.",
+      "Perform any other duties as assigned by the PM."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor’s Degree in Architecture.",
+      "Minimum of 15 years of experience in the Middle East, with 6-8 years working in UAE or Middle East based international consultancy environment.",
+      "Strong technical knowledge of exterior envelope details and material interfaces.",
+      "Excellent verbal and written communication skills.",
+      "Proficient in Microsoft Office Suite (Excel, Word).",
+      "Ability to review and provide feedback on technical documentation effectively.",
+      "Strong understanding of project specifications and authority requirements.",
+      "Complete project understanding in the architectural discipline, from inception to handover."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 20,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organization of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

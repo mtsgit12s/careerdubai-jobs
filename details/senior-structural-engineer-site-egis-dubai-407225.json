@@ -1,0 +1,52 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000166407225",
+ "slug": "senior-structural-engineer-site-egis-dubai-407225",
+ "title": "Senior Structural Engineer Site",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-10",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000166407225",
+ "source": "Employer careers site",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Supervise and monitor the work quality and work progress on site.",
+      "Check the site safety measures in compliance with the requirements of supervision plans.",
+      "Carry out specific tasks as per requirements and checklist devised from RSE/RGE.",
+      "Supervise the TCPs comprising Resident Engineers to check the essential items for specified tasks, including but not limited superstructure works, site formation works, foundation works, and ELS works construction.",
+      "Coordinate and compile reports on supervision activities including reports on non-conformities, to deal with non-conformities, and to report to RSE/RGE.",
+      "Check the works in compliance with the approved plans, the approved temporary works, method statements, precautionary and protective measures.",
+      "Review the Contractor’s submissions.",
+      "Monitor the work of the Registered Contractor’s TCPs.",
+      "Attend the site meetings and project meetings, and",
+      "Assist and coordinate with the design office for all site works/matters."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-25T15:41:20+00:00",
- "count": 15,
+ "updated": "2026-12-25T16:04:11+00:00",
+ "count": 19,
  "companies": [
+  {
+   "slug": "abbvie",
+   "name": "AbbVie",
+   "sector": "Healthcare & Pharma",
+   "about": "Research-based biopharmaceutical company.",
+   "website": "https://www.abbvie.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/abbvie.png",
+   "open_roles": 2
+  },
   {
    "slug": "accor",
    "name": "Accor",
@@ -9,7 +18,7 @@
    "about": "International hotel group whose brands include Raffles, Fairmont, Sofitel, Novotel and Rixos.",
    "website": "https://group.accor.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
-   "open_roles": 8
+   "open_roles": 5
   },
   {
    "slug": "aecom",
@@ -66,6 +75,24 @@
    "open_roles": 4
   },
   {
+   "slug": "egis",
+   "name": "Egis",
+   "sector": "Engineering & Construction",
+   "about": "International consulting, engineering and operating group working on transport, buildings and cities.",
+   "website": "https://www.egis-group.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+   "open_roles": 8
+  },
+  {
+   "slug": "everpure",
+   "name": "Everpure",
+   "sector": "Technology",
+   "about": "Data storage and management company, formerly Pure Storage.",
+   "website": "https://www.everpure.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/everpure.png",
+   "open_roles": 1
+  },
+  {
    "slug": "harvey",
    "name": "Harvey",
    "sector": "Technology",
@@ -108,6 +135,15 @@
    "about": "Video game developer and publisher.",
    "website": "https://www.riotgames.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/riot-games.png",
+   "open_roles": 2
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce",
+   "sector": "Technology",
+   "about": "Customer relationship management software company.",
+   "website": "https://www.salesforce.com",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/salesforce.png",
    "open_roles": 2
   },
   {

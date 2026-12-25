@@ -1,0 +1,139 @@
+{
+ "id": "greenhouse-purestorage-8463298",
+ "slug": "senior-systems-engineer-enterprise-uae-everpure-dubai-463298",
+ "title": "Senior Systems Engineer, Enterprise (UAE)",
+ "employer": "Everpure",
+ "sector": "Technology",
+ "company_slug": "everpure",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/everpure.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-10",
+ "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8463298",
+ "source": "Employer careers site",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem."
+    },
+    {
+     "type": "paragraph",
+     "text": "This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us."
+    }
+   ]
+  },
+  {
+   "heading": "OBJECTIVE",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We're looking for a highly motivated engineer ready to build a career at a company growing in double digits year over year. You'll join a strong, active team, share in its success, and play a direct part in winning net new logos (NNL) and growing Everpure's market share across your territory."
+    }
+   ]
+  },
+  {
+   "heading": "THE ROLE",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "You'll be the technical lead for one Account Executive covering Enterprise accounts in UAE. You own the technical win. That means understanding what the customer is trying to do, designing the right data platform, proving it works, and getting it signed off. You'll spend most of your week with customers and partners."
+    },
+    {
+     "type": "paragraph",
+     "text": "Everpure has grown from an all-flash storage company into a data platform company built around the full data lifecycle. We store data for traditional and modern applications on one platform for block, file and object. We strengthen data protection and resilience, deliver rich data services for containerised environments with Portworx, help customers discover, classify and contextualise their entire data estate, and speed up the move from raw data to AI-ready data. Evergreen keeps the platform current without disruptive upgrades, and Everpure Fusion manages it as one fleet. We sell through a strong partner channel and directly to some of the country's largest organisations."
+    }
+   ]
+  },
+  {
+   "heading": "WHAT YOU'LL DO",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Co-create account plans with your AE to open net new Enterprise opportunities, uncover customer decision criteria, and position solutions against incumbents.",
+      "Lead discovery with infrastructure, application, security, data and business stakeholders, and translate requirements into resilient architectures across block, file, object, on-premises and public cloud.",
+      "Design and present end-to-end solutions across FlashArray, FlashBlade, Portworx by Everpure, Evergreen and Everpure Fusion - helping customers discover, classify and contextualise and prepare their data for AI.",
+      "Own proofs of concept, benchmarks, competitive evaluations and technical RFPs through customer sign-off.",
+      "Align Everpure and UAE resellers, MSPs and system integrators around one customer proposal, and bring market insight back to Product and Marketing."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "WHAT YOU BRING",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Enterprise pre-sales experience leading technical wins, with commercial storytelling for executive and practitioner audiences.",
+      "Deep block, file and object storage experience, plus solid knowledge of data protection, virtualisation and networking.",
+      "Extensive Kubernetes experience, including stateful workloads and persistent storage in production.",
+      "Data security depth across cyber resilience, ransomware recovery, encryption, immutability and access control - paired with a strong appetite for AI, with a working grasp of AI data pipelines and data readiness.",
+      "Willingness to travel across the UAE to work with customers and partners, and fluent English and Arabic."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "#LI-ONSITE"
+    }
+   ]
+  },
+  {
+   "heading": "WHAT YOU CAN EXPECT FROM US",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Innovation: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.",
+      "Growth: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!",
+      "Team: We build each other up and set aside ego for the greater good."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out http://benefits.everpuredata.com/ for more information."
+    }
+   ]
+  },
+  {
+   "heading": "ACCOMMODATIONS AND ACCESSIBILITY",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at TA-Ops@purestorage.com if you’re invited to an interview."
+    }
+   ]
+  },
+  {
+   "heading": "OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership."
+    },
+    {
+     "type": "paragraph",
+     "text": "Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire."
+    },
+    {
+     "type": "paragraph",
+     "text": "Join us and bring your best."
+    },
+    {
+     "type": "paragraph",
+     "text": "Bring your bold."
+    },
+    {
+     "type": "paragraph",
+     "text": "Pure and simple."
+    }
+   ]
+  }
+ ]
+}

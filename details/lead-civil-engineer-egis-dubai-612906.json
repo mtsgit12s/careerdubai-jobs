@@ -1,0 +1,68 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000167612906",
+ "slug": "lead-civil-engineer-egis-dubai-612906",
+ "title": "Lead Civil Engineer",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-17",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000167612906",
+ "source": "Employer careers site",
+ "sections": [
+  {
+   "heading": "Experience",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Minimum 15 years in civil engineering supervision or a related field",
+      "Proven experience leading engineering teams on large-scale infrastructure projects",
+      "Deep understanding of civil engineering principles, standards and regulatory requirements"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Additional skills / certifications",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "PE or CEng in civil engineering – REQUIRED",
+      "Proficiency in engineering and project management software and tools",
+      "Strong communication, leadership and problem-solving skills.",
+      "Link sewers, manholes, Terminal Pumping Station shaft and structures, pre-condition surveys, spoil management."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Academic",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Bachelor's degree in civil engineering or a related field (required); Master's preferred."
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis has long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

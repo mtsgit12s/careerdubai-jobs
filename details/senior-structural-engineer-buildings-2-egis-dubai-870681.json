@@ -1,0 +1,69 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000168870681",
+ "slug": "senior-structural-engineer-buildings-2-egis-dubai-870681",
+ "title": "Senior Structural Engineer - Buildings (2)",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-24",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000168870681",
+ "source": "Employer careers site",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are looking for a Senior Structural Engineer to join our Structures team in Dubai, working on a major building project. You will be based full time in the contractor's project office and will make sure structural shop drawings are buildable, match the design and are approved first time."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Review issued-for-construction drawings and models for gaps, clashes and buildability; raise RFIs and track them to close-out.",
+      "Check reinforcement detailing against the design and the applicable codes, including laps, anchorage, cover, congestion and constructability.",
+      "Coordinate structural steel embeds, post-tensioning and precast concrete interfaces.",
+      "Turn the construction sequence and pour plan into weekly drawing priorities for the modelling team.",
+      "Attend site and client meetings, present submittals and resolve review comments.",
+      "Keep the drawing, submittal and comment registers up to date and report progress weekly."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Degree in civil or structural engineering; chartered or working towards chartership.",
+      "8+ years' experience in structural engineering, including reinforced concrete detailing and shop drawings for large-scale buildings.",
+      "Good working knowledge of structural steel and prestressed or precast concrete.",
+      "UAE or GCC experience with a contractor or consultant.",
+      "Able to review Revit models and 3D reinforcement, use Navisworks for clash review and work in a common data environment.",
+      "Sound knowledge of BS EN 1992, ACI 318 and BS 8666.",
+      "Clear written and spoken English; Mandarin or Arabic is an advantage."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis has long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}
