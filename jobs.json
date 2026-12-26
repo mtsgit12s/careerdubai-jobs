@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T08:40:11+00:00",
- "count": 57,
+ "updated": "2026-12-26T11:14:32+00:00",
+ "count": 56,
  "jobs": [
   {
    "id": "smartrecruiters-EgisGroup-744000168870681",
@@ -952,23 +952,6 @@
    "salary": null,
    "posted": "2026-11-26",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "ashby-legora-9df78f9e-917d-41b2-a289-f07e59fab580",
-   "slug": "engagement-manager-dubai-legora-dubai-fab580",
-   "title": "Engagement Manager - Dubai",
-   "employer": "Legora",
-   "sector": "Technology",
-   "company_slug": "legora",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/legora.png",
-   "department": "Engagement",
-   "seniority": "Mid-management",
-   "employment_type": "Full-time",
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-11-26",
-   "apply_url": "https://jobs.ashbyhq.com/legora/9df78f9e-917d-41b2-a289-f07e59fab580",
    "source": "Employer careers site"
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T08:40:11+00:00",
- "count": 19,
+ "updated": "2026-12-26T11:14:32+00:00",
+ "count": 18,
  "companies": [
   {
    "slug": "abbvie",
@@ -109,15 +109,6 @@
    "website": "https://www.ifs.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ifs.png",
    "open_roles": 2
-  },
-  {
-   "slug": "legora",
-   "name": "Legora",
-   "sector": "Technology",
-   "about": "AI workspace for lawyers.",
-   "website": "https://legora.com",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/legora.png",
-   "open_roles": 1
   },
   {
    "slug": "mongodb",
