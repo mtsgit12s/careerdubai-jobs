@@ -2,7 +2,11 @@ name: Daily job import
 on:
   schedule:
     - cron: "17 2 * * *"   # 06:17 in Dubai
+    - cron: "41 4 * * *"   # 08:41 in Dubai, backup if GitHub skips the first
+    - cron: "23 9 * * *"   # 13:23 in Dubai, second backup
   workflow_dispatch:
+concurrency:
+  group: import
 permissions:
   contents: write
 jobs:
@@ -19,4 +23,4 @@ jobs:
           git config user.email "job-import@users.noreply.github.com"
           git add -A jobs.json companies.json details
           git diff --cached --quiet || git commit -m "Update jobs"
-          git push
+          git pull --rebase --autostash && git push
