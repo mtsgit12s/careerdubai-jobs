@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:47:40+00:00",
- "count": 56,
+ "updated": "2026-12-27T08:51:11+00:00",
+ "count": 55,
  "jobs": [
   {
    "id": "smartrecruiters-EgisGroup-744000168870681",
@@ -935,23 +935,6 @@
    "salary": null,
    "posted": "2026-12-02",
    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Arab-Emirates---Dubai/Senior-Technical-Architect_JR359404-1",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "greenhouse-bybit-5048919101",
-   "slug": "head-of-financial-cloud-product-bybit-dubai-919101",
-   "title": "Head of Financial Cloud Product",
-   "employer": "Bybit",
-   "sector": "Fintech",
-   "company_slug": "bybit",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/bybit.png",
-   "department": null,
-   "seniority": "Director",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-11-26",
-   "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
    "source": "Employer careers site"
   }
  ]
