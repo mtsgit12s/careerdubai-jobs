@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T13:38:43+00:00",
- "count": 55,
+ "updated": "2026-12-28T20:13:06+00:00",
+ "count": 54,
  "jobs": [
   {
    "id": "smartrecruiters-AccorHotel-744000169102739",
@@ -17,23 +17,6 @@
    "salary": null,
    "posted": "2026-12-28",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169102739",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "smartrecruiters-AccorHotel-744000169072399",
-   "slug": "director-of-revenue-accor-dubai-072399",
-   "title": "Director of Revenue",
-   "employer": "Accor",
-   "sector": "Hospitality",
-   "company_slug": "accor",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
-   "department": null,
-   "seniority": "Director",
-   "employment_type": "Full-time",
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-28",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169072399",
    "source": "Employer careers site"
   },
   {
