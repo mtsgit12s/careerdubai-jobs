@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-28T09:50:43+00:00",
+ "updated": "2026-12-28T13:38:43+00:00",
  "count": 55,
  "jobs": [
+  {
+   "id": "smartrecruiters-AccorHotel-744000169102739",
+   "slug": "chief-accountant-accor-dubai-102739",
+   "title": "Chief Accountant",
+   "employer": "Accor",
+   "sector": "Hospitality",
+   "company_slug": "accor",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
+   "department": null,
+   "seniority": "Executive / CXO",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-28",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169102739",
+   "source": "Employer careers site"
+  },
   {
    "id": "smartrecruiters-AccorHotel-744000169072399",
    "slug": "director-of-revenue-accor-dubai-072399",
@@ -17,6 +34,23 @@
    "salary": null,
    "posted": "2026-12-28",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169072399",
+   "source": "Employer careers site"
+  },
+  {
+   "id": "smartrecruiters-DeliveryHero-744000169106029",
+   "slug": "sr-data-scientist-ai-ml-personalisation-talabat-dubai-106029",
+   "title": "Sr. Data Scientist (AI/ML) - Personalisation",
+   "employer": "talabat",
+   "sector": "Technology",
+   "company_slug": "talabat",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-28",
+   "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169106029",
    "source": "Employer careers site"
   },
   {
@@ -85,23 +119,6 @@
    "salary": null,
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168298749",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "smartrecruiters-DeliveryHero-744000168297546",
-   "slug": "sr-data-scientist-ai-ml-personalisation-talabat-dubai-297546",
-   "title": "Sr. Data Scientist (AI/ML) - Personalisation",
-   "employer": "talabat",
-   "sector": "Technology",
-   "company_slug": "talabat",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": "Full-time",
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-21",
-   "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168297546",
    "source": "Employer careers site"
   },
   {
@@ -646,23 +663,6 @@
    "salary": null,
    "posted": "2026-12-10",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166394312",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "greenhouse-deliveroo-8463817",
-   "slug": "senior-social-marketing-manager-middle-east-uae-and-kuwait-deliveroo-dubai-463817",
-   "title": "Senior Social Marketing Manager, Middle East (UAE and Kuwait)",
-   "employer": "Deliveroo",
-   "sector": "Technology",
-   "company_slug": "deliveroo",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/deliveroo.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-10",
-   "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8463817",
    "source": "Employer careers site"
   },
   {
