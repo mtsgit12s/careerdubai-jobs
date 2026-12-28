@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-27T16:24:20+00:00",
+ "updated": "2026-12-28T09:50:43+00:00",
  "count": 55,
  "jobs": [
+  {
+   "id": "smartrecruiters-AccorHotel-744000169072399",
+   "slug": "director-of-revenue-accor-dubai-072399",
+   "title": "Director of Revenue",
+   "employer": "Accor",
+   "sector": "Hospitality",
+   "company_slug": "accor",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
+   "department": null,
+   "seniority": "Director",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-28",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169072399",
+   "source": "Employer careers site"
+  },
   {
    "id": "smartrecruiters-EgisGroup-744000168870681",
    "slug": "senior-structural-engineer-buildings-2-egis-dubai-870681",
@@ -153,23 +170,6 @@
    "salary": null,
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017556416",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "greenhouse-bybit-5085157101",
-   "slug": "head-of-physical-security-bybit-dubai-157101",
-   "title": "Head of Physical Security",
-   "employer": "Bybit",
-   "sector": "Fintech",
-   "company_slug": "bybit",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/bybit.png",
-   "department": null,
-   "seniority": "Director",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-20",
-   "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085157101",
    "source": "Employer careers site"
   },
   {
