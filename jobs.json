@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T09:37:45+00:00",
- "count": 54,
+ "updated": "2026-12-29T12:59:47+00:00",
+ "count": 55,
  "jobs": [
   {
    "id": "smartrecruiters-AccorHotel-744000169193269",
@@ -17,6 +17,23 @@
    "salary": null,
    "posted": "2026-12-29",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169193269",
+   "source": "Employer careers site"
+  },
+  {
+   "id": "greenhouse-tamara-4998231101",
+   "slug": "content-influencer-senior-specialist-tamara-dubai-231101",
+   "title": "Content & Influencer Senior Specialist",
+   "employer": "Tamara",
+   "sector": "Fintech",
+   "company_slug": "tamara",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/tamara.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-29",
+   "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4998231101",
    "source": "Employer careers site"
   },
   {
