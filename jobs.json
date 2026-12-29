@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-29T12:59:47+00:00",
- "count": 55,
+ "updated": "2026-12-29T17:26:15+00:00",
+ "count": 57,
  "jobs": [
+  {
+   "id": "smartrecruiters-AccorHotel-744000169240799",
+   "slug": "chief-steward-accor-dubai-240799",
+   "title": "Chief Steward",
+   "employer": "Accor",
+   "sector": "Hospitality",
+   "company_slug": "accor",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
+   "department": null,
+   "seniority": "Executive / CXO",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-29",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169240799",
+   "source": "Employer careers site"
+  },
+  {
+   "id": "smartrecruiters-AccorHotel-744000169233089",
+   "slug": "chief-accountant-accor-dubai-233089",
+   "title": "Chief Accountant",
+   "employer": "Accor",
+   "sector": "Hospitality",
+   "company_slug": "accor",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
+   "department": null,
+   "seniority": "Executive / CXO",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-29",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169233089",
+   "source": "Employer careers site"
+  },
   {
    "id": "smartrecruiters-AccorHotel-744000169193269",
    "slug": "director-of-sales-accor-dubai-193269",
@@ -20,6 +54,23 @@
    "source": "Employer careers site"
   },
   {
+   "id": "smartrecruiters-AECOM2-744000169226950",
+   "slug": "lead-quantity-surveyor-roads-infrastructure-aecom-dubai-226950",
+   "title": "Lead Quantity Surveyor - Roads & Infrastructure",
+   "employer": "AECOM",
+   "sector": "Engineering & Construction",
+   "company_slug": "aecom",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/aecom.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-29",
+   "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000169226950",
+   "source": "Employer careers site"
+  },
+  {
    "id": "greenhouse-tamara-4998231101",
    "slug": "content-influencer-senior-specialist-tamara-dubai-231101",
    "title": "Content & Influencer Senior Specialist",
@@ -34,23 +85,6 @@
    "salary": null,
    "posted": "2026-12-29",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4998231101",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "smartrecruiters-AccorHotel-744000169102739",
-   "slug": "chief-accountant-accor-dubai-102739",
-   "title": "Chief Accountant",
-   "employer": "Accor",
-   "sector": "Hospitality",
-   "company_slug": "accor",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
-   "department": null,
-   "seniority": "Executive / CXO",
-   "employment_type": "Full-time",
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-28",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169102739",
    "source": "Employer careers site"
   },
   {

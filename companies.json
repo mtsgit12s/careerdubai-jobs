@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:59:47+00:00",
+ "updated": "2026-12-29T17:26:15+00:00",
  "count": 18,
  "companies": [
   {
@@ -18,7 +18,7 @@
    "about": "International hotel group whose brands include Raffles, Fairmont, Sofitel, Novotel and Rixos.",
    "website": "https://group.accor.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
-   "open_roles": 6
+   "open_roles": 7
   },
   {
    "slug": "aecom",
@@ -27,7 +27,7 @@
    "about": "Global infrastructure consulting firm that designs and manages buildings, transport, water and energy projects.",
    "website": "https://aecom.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/aecom.png",
-   "open_roles": 4
+   "open_roles": 5
   },
   {
    "slug": "bybit",
