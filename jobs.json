@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-28T20:13:06+00:00",
+ "updated": "2026-12-29T09:37:45+00:00",
  "count": 54,
  "jobs": [
+  {
+   "id": "smartrecruiters-AccorHotel-744000169193269",
+   "slug": "director-of-sales-accor-dubai-193269",
+   "title": "Director of Sales",
+   "employer": "Accor",
+   "sector": "Hospitality",
+   "company_slug": "accor",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
+   "department": null,
+   "seniority": "Director",
+   "employment_type": "Full-time",
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-29",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169193269",
+   "source": "Employer careers site"
+  },
   {
    "id": "smartrecruiters-AccorHotel-744000169102739",
    "slug": "chief-accountant-accor-dubai-102739",
@@ -680,23 +697,6 @@
    "salary": null,
    "posted": "2026-12-10",
    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8463298",
-   "source": "Employer careers site"
-  },
-  {
-   "id": "smartrecruiters-AccorHotel-744000166253539",
-   "slug": "director-of-sales-accor-dubai-253539",
-   "title": "Director of Sales",
-   "employer": "Accor",
-   "sector": "Hospitality",
-   "company_slug": "accor",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/accor.png",
-   "department": null,
-   "seniority": "Director",
-   "employment_type": "Full-time",
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-09",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166253539",
    "source": "Employer careers site"
   },
   {
