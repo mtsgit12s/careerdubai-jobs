@@ -1,0 +1,116 @@
+{
+ "id": "smartrecruiters-DeliveryHero-744000162445239",
+ "slug": "senior-software-engineer-backend-dmarts-network-management-talabat-dubai-445239",
+ "title": "Senior Software Engineer - Backend (DMarts Network Management)",
+ "employer": "talabat",
+ "sector": "Technology",
+ "company_slug": "talabat",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-11-19",
+ "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162445239",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Role summary",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "The systems that make that happen are yours to own. You will be embedded in a cross-functional team (engineering, product, data) working on this domain end-to-end: discovery, design, delivery, and what happens after it ships.",
+      "Alongside your cross-functional team (engineering, product, data), participate in continuous discovery of your customer/business needs/desires/problems to drive desired outcomes",
+      "Design, write and release software as a solution to an end-to-end problem in your business domain and deliver value in small batches in accordance with our engineering standards",
+      "Understand scalability & complexity of your services and own & innovate the entire SDLC",
+      "Mentor and inspire other engineers and continually optimize your team’s practices to develop it into a self-organized, continuously improving unit",
+      "Critically question and simplify our tech org systems/processes and solutions"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Note: On top of very good technical skills, this role requires someone willing to assume end-to-end ownership of a specific area/initiative and thrives on emphasizing with their us pains/desires/needs. You are keen to explore alternative ways of working that optimize for co-creation and continuous improvement."
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The following experience is relevant to us"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Empathetic and able to easily build relationships",
+      "Good verbal and written communication skills",
+      "Humble, curious, and open-minded with a growth mindset, thriving on continuous feedback",
+      "Understanding of lean/agile values & principles and associated practices",
+      "Ability to mentor other engineers",
+      "5+ years of software engineering experience, preferably within Extreme Programming environment (TDD, Pair Programming, Simple Design, and Continuous Refactoring) with predominant languages being .NET, Golang, and C#",
+      "Proficient in testing with focus on automated end to end quality",
+      "Experience in Distributed Systems Architecture (Microservices, Event-Driven, and RESTful Services)",
+      "Experience working with relational and nonrelational databases",
+      "Exposed to cloud platforms (e.g. AWS, Google Cloud, Azure)",
+      "Experience building, maintaining and improving with Trunk Based Development and Continous Delivery"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Who are we?",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Since launching in Kuwait in 2004, talabat, the leading on-demand food and"
+    },
+    {
+     "type": "paragraph",
+     "text": "Q-commerce app for everyday deliveries, has been offering convenience and reliability"
+    },
+    {
+     "type": "paragraph",
+     "text": "to its customers. talabat’s local roots run deep, offering a real understanding of the needs of the communities we serve in eight countries across the region. We harness innovative technology and knowledge to simplify everyday life for our customers, optimize operations for our restaurants and local shops, and provide our"
+    },
+    {
+     "type": "paragraph",
+     "text": "riders with reliable earning opportunities daily. Here at talabat, we are building a high performance culture through engaged workforce and growing talent density. We're all about keeping it real and making a difference. Our"
+    },
+    {
+     "type": "paragraph",
+     "text": "6,000+ strong talabaty are on an awesome mission to spread positive vibes. We are proud to be a multi great place to work award winner."
+    }
+   ]
+  },
+  {
+   "heading": "About the team",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "talabat’s DMart network spans 860+ dark stores and 31 distribution centres across eight MENA markets. We are launching a new domain out of our Dubai Global Tech Hub to bring intelligence to how that network operates: predicting demand, optimising stock movement, and catching problems before they surface."
+    }
+   ]
+  },
+  {
+   "heading": "A little bit about our engineering culture",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Shorten Feedback Loops: we optimize for flow of value in small batches so that we can learn faster and minimize waste. This applies to how we build systems, communicate with each other, etc"
+    },
+    {
+     "type": "paragraph",
+     "text": "Quality enables Speed: we adhere to XP, Lean, and Continuous Delivery practices to deliver value with the highest quality/security in a sustainable way"
+    },
+    {
+     "type": "paragraph",
+     "text": "Product-minded Engineers: we all have a good understanding of our business & customer problems to minimize costly hand-overs and ensure we solve problems more effectively, and faster"
+    }
+   ]
+  }
+ ]
+}

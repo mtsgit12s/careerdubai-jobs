@@ -1,0 +1,103 @@
+{
+ "id": "ashby-ziina-b72caf1d-e9a0-483f-9fb9-4d1cd7f28ecb",
+ "slug": "platform-engineer-developer-enablement-ziina-dubai-f28ecb",
+ "title": "Platform Engineer (Developer Enablement)",
+ "employer": "Ziina",
+ "sector": "Fintech",
+ "company_slug": "ziina",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ziina.png",
+ "department": "Engineering",
+ "seniority": "Associate",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-04-21",
+ "apply_url": "https://jobs.ashbyhq.com/ziina/b72caf1d-e9a0-483f-9fb9-4d1cd7f28ecb",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "The Role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Ziina is looking for a Platform Engineer (Developer Enabelment) to join our team. This is a foundational role with the opportunity to define how internal tooling, developer experience, and backend quality are built at Ziina from the ground up. You'll have direct impact on how every engineer builds, tests, and ships software — shaping the golden paths, shared libraries, and quality systems that scale across the entire engineering organization. We're at a major inflection point in our growth, and we're looking for the right person to set the standard for how backend software is built here as we scale."
+    },
+    {
+     "type": "paragraph",
+     "text": "As part of a small, agile team, our ideal candidate is a creative problem-solver with the vision to build from the ground up and the skill to own systems end-to-end. You'll thrive in our fast-paced environment by making sound tradeoffs and focusing on high-impact solutions. We're looking for someone who is as ambitious as we are to deliver high-quality products to our users. In short, we want owners who are ready to build big things with us."
+    }
+   ]
+  },
+  {
+   "heading": "As a Platform Engineer (Developer Enablement) at Ziina you will",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Build internal tools, service templates, and shared libraries that define the golden paths for how backend services are built at Ziina",
+      "Improve backend developer workflows — local development, debugging, and testing — so engineers can iterate quickly and confidently",
+      "Design and maintain testing frameworks and CI-integrated quality systems that give engineers fast, trustworthy signals on their changes",
+      "Develop self-service capabilities for common engineering workflows so teams can move independently without platform bottlenecks",
+      "Improve visibility into system quality and release confidence across the engineering organization",
+      "Partner directly with engineering teams to identify friction in their day-to-day and solve it through better tooling"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "To succeed in this role, you likely",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bring 3+ years of experience in Platform Engineering, Backend Engineering, or Developer Experience roles",
+      "Have strong backend engineering skills, ideally in Typescript/Node.js, and a deep understanding of microservices and service-to-service communication patterns",
+      "Have hands-on experience building internal tooling, shared libraries, or service templates that other engineers actively use",
+      "Are experienced with testing frameworks, CI integration, and building quality signals that engineers trust",
+      "Have a product mindset when it comes to internal tools — you think about your colleagues as users and measure success by their productivity",
+      "Use the latest AI tools and technologies to boost your productivity",
+      "Are based in, or open to relocating to, the UAE"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What would amaze us",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Proven experience building developer platforms or tooling at fintech or other high-scale engineering organizations",
+      "A track record of creating golden paths, service templates, or shared libraries that were widely adopted across an engineering org",
+      "History of measurably improving engineering velocity, release confidence, or code quality through tooling investments",
+      "Experience shaping engineering standards, testing practices, or quality frameworks in a fast-growing environment",
+      "Active engagement in the tech community through open source contributions, conference speaking, or technical writing"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Our tech stack",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We’ve built a modular architecture with the principles of reliability, scalability, and maintainability in mind. Our current stack is:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Typescript, Node.js and Nest.js for our main application’s backend.",
+      "Swift/SwiftUI for our iOS app, Kotlin for our Android app.",
+      "Next.js, React and Typescript for our web applications.",
+      "GraphQL Federation for our client-facing APIs and Kafka for our inter-service communication.",
+      "PostgresSQL for consistent and durable storage, Redis for quick fetching, Elasticsearch for quick searching.",
+      "AWS for hosting our cloud infrastructure and Kubernetes for orchestrating our workloads.",
+      "Terraform for IaC.",
+      "Github Actions for CI/CD."
+     ]
+    }
+   ]
+  }
+ ]
+}

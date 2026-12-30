@@ -1,0 +1,44 @@
+{
+ "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-26350",
+ "slug": "project-manager-offshore-services-dp-world-dubai-26350",
+ "title": "Project Manager- Offshore Services",
+ "employer": "DP World",
+ "sector": "Logistics",
+ "company_slug": "dp-world",
+ "logo": null,
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-08-20",
+ "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26350",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "While this position is based at our Corporate Office in Dubai, UAE, the role demands global travel. This may be required at short notice and can involve extended periods overseas (potentially up to 3 to 6 months or more) during intense shipyard and project execution phases."
+    }
+   ]
+  },
+  {
+   "heading": "Key Performance Indicators (KPIs)",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "On-Time Project Delivery: Successful project execution and handover within established timelines and critical paths.",
+      "On-Budget Financial Control: Project cost management delivered strictly within authorized baseline budgets and managed contingencies.",
+      "Quality of Project Planning: Accuracy, depth, and completeness of schedules, budgets, and project execution plans.",
+      "Compliance: Strict adherence to maritime HSSEQ regulations and company operational standards across all project phases.",
+      "Reporting Excellence: High-quality, timely, and complete progress, variation, and financial reporting for stakeholders."
+     ]
+    }
+   ]
+  }
+ ]
+}

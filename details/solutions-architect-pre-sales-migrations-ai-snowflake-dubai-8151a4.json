@@ -1,0 +1,147 @@
+{
+ "id": "ashby-snowflake-440ec976-a307-4575-abab-554aef8151a4",
+ "slug": "solutions-architect-pre-sales-migrations-ai-snowflake-dubai-8151a4",
+ "title": "Solutions Architect, Pre-Sales (Migrations & AI)",
+ "employer": "Snowflake",
+ "sector": "Technology",
+ "company_slug": "snowflake",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/snowflake.png",
+ "department": "Professional Services",
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-11-26",
+ "apply_url": "https://jobs.ashbyhq.com/snowflake/440ec976-a307-4575-abab-554aef8151a4",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done."
+    },
+    {
+     "type": "paragraph",
+     "text": "Snowflake's Solutions Architecture team is the technical bridge between sales and delivery: we shape services engagements before they're sold and hand them over to delivery once they are. We are now building our presence in the Middle East, and this role will be our first Solutions Architect based in the region, working from our Dubai office (covering the Middle East, Turkey & Africa - META region) with around 40% travel to start."
+    },
+    {
+     "type": "paragraph",
+     "text": "You will work alongside our sellers to shape the deals that bring customers onto Snowflake."
+    },
+    {
+     "type": "paragraph",
+     "text": "You will scope what customers need, design the solution, and build it hands-on up to proof of concept, then hand it over to our delivery teams. This is services pre-sales: you'll scope, estimate, and prove services engagements, working alongside the Sales Engineers who lead on the product. The work falls into two areas: migrations from legacy data platforms into Snowflake, and AI use cases built on Snowflake's AI products. You will sit in our Migrations pod, but in a new region you will need to be comfortable across both. You will advise everyone from engineers to Chief Data Officers, and you will often work on your own with little structure, so you will need to set your own direction and turn early conversations into results customers can see."
+    },
+    {
+     "type": "paragraph",
+     "text": "You will be part of our EMEA Solutions Architecture team and work closely with colleagues in Europe. Because you will be opening the market, you will have a real say in how our services grow in the region, and you will work closely with customers on their core data and AI plans."
+    }
+   ]
+  },
+  {
+   "heading": "Pre-Sales Scoping & Solution Design",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Partner with Account Executives, Sales Engineers, and our services sales team to qualify and shape services opportunities across the META region",
+      "Help build a healthy services pipeline in the region, turning opportunities into signed engagements",
+      "Run discovery with business and technical stakeholders, up to CDO level, and turn their requirements into a well-architected solution and a services proposal",
+      "Scope, estimate and de-risk engagements, including effort, approach, assumptions and success criteria",
+      "Present solution approaches and roadmaps clearly to both executives and technical audiences",
+      "Write code and build working POCs and prototypes"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Migrations",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Assess customers' legacy data estates (e.g. Teradata, Oracle/Exadata, Netezza, Cloudera/Hadoop, SQL Server, Greenplum, SAS, SAP) and design migration strategies into Snowflake",
+      "Build migration approaches covering code conversion, data movement, validation and cutover, using Snowflake migration tooling (e.g. SnowConvert) and accelerators where appropriate",
+      "Build hands-on migration POCs that prove feasibility, performance and cost to customers"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "AI & Data Solutions",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Design and prototype end-to-end AI solutions on Snowflake, including generative AI, LLM-based and agentic use cases as well as traditional ML",
+      "Drive adoption of Snowflake's AI products (e.g., Cortex AI, Snowflake Intelligence, Snowflake ML, Streamlit in Snowflake) in customer solutions",
+      "Advise on good practice for AI/ML workloads, including data readiness, governance, security and MLOps"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Handover & Collaboration",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hand engagements over cleanly to delivery teams, with clear architecture, scope, and success criteria, and stay involved with periodic oversight as the engagements run",
+      "Work with partners in the region, build reusable assets, and represent Snowflake at customer and industry events",
+      "Collaborate with Snowflake Go-to-Market, partner and product teams, and bring field feedback from the region back to them"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "THE IDEAL CANDIDATE WILL HAVE",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "At least 5 years in customer-facing technical roles (solutions architect, technical consultant, pre-sales architect, or similar), including real pre-sales experience such as scoping, solution design, proposals, and POCs alongside a sales team",
+      "Enough technical depth and presence to hold credible conversations with CDOs and senior technical leaders",
+      "A track record of working independently in ambiguous, fast-moving environments and following through to tangible results",
+      "Comfortable with the commercial side of services: estimates, pricing inputs, and statements of work",
+      "Deep hands-on experience on either data platform migrations (ideally into Snowflake, from a legacy warehouse or Hadoop) or AI use cases with customers (generative AI, RAG, agents, or ML in production), and working knowledge of the other",
+      "Strong hands-on SQL and Python skills (Spark or Java a plus)",
+      "A solid understanding of the modern data stack, from ingestion and ETL/ELT to data platform design, BI, analytics, and large-scale database technologies such as Snowflake, Teradata, Exadata, Netezza, and Greenplum",
+      "BA/BS in computer science, engineering, mathematics, or a related field, or equivalent practical experience"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "AS A BONUS, A STRONG CANDIDATE WILL ALSO HAVE",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hands-on experience with Snowflake and its AI/ML features, or with a similar platform such as Databricks",
+      "Arabic language skills",
+      "Experience with customers in the META region, particularly the GCC",
+      "Experience in the services organisation of a product or cloud company",
+      "Application development experience",
+      "Snowflake SnowPro Advanced certification(s)",
+      "AWS, Azure, or Google Cloud certification(s)"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Snowflake is growing fast, and we’re scaling our team to help enable and accelerate our growth. We are looking for people who share our values, challenge ordinary thinking, and push the pace of innovation while building a future for themselves and Snowflake."
+    },
+    {
+     "type": "paragraph",
+     "text": "How do you want to make your impact?"
+    },
+    {
+     "type": "paragraph",
+     "text": "For jobs located in the United States, please visit the job posting on the Snowflake Careers Site for salary and benefits information: careers.snowflake.com"
+    }
+   ]
+  }
+ ]
+}

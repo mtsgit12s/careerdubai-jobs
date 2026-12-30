@@ -1,0 +1,141 @@
+{
+ "id": "greenhouse-bybit-4944488101",
+ "slug": "head-of-platform-product-bybit-dubai-488101",
+ "title": "Head of Platform Product",
+ "employer": "Bybit",
+ "sector": "Fintech",
+ "company_slug": "bybit",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/bybit.png",
+ "department": null,
+ "seniority": "Director",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-08-06",
+ "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944488101",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About Us",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance."
+    },
+    {
+     "type": "paragraph",
+     "text": "Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution."
+    },
+    {
+     "type": "paragraph",
+     "text": "Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services."
+    }
+   ]
+  },
+  {
+   "heading": "About the Role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are looking for a senior product leader to lead our Internal Platform Product organization and build the systems that enable our financial and digital-asset businesses to operate efficiently, reliably, and at scale."
+    },
+    {
+     "type": "paragraph",
+     "text": "You will own the product strategy, architecture, roadmap, and team development for internal platform products spanning payments and assets, user and security systems, CRM, customer engagement, and multi-jurisdiction compliance infrastructure. Your mandate is to turn fragmented business requirements into coherent, reusable capabilities and move the organization from requirement-taking and feature delivery to end-to-end ownership of business outcomes."
+    }
+   ]
+  },
+  {
+   "heading": "What You Will Own",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Internal platform product strategy. Define the capability map, product boundaries, and roadmap across internal systems. Identify common needs and justified business differences, reduce duplicate investment, and balance near-term delivery with long-term platform quality.",
+      "End-to-end workflows and product architecture. Define business models, module responsibilities, data definitions, and API contracts across user, account, payment, asset, permission, risk, and operational workflows. Partner with engineering, architecture, security, and compliance teams to translate these into practical solutions.",
+      "Business and operational efficiency. Understand how internal users work and improve automation, self-service configuration, and cross-system workflows. Measure improvements through operational efficiency, error reduction, and effective adoption rather than launch checklists alone.",
+      "Multi-jurisdiction compliance enablement. Translate business and regulatory requirements into configurable, auditable system capabilities, including jurisdiction-specific site setup, KYC/KYB workflows, access controls, and regulatory data reporting.",
+      "Portfolio governance and prioritization. Manage requirements across multiple product teams, identify the highest-value problems, and make explicit decisions about scope, sequencing, dependencies, and resources. Establish outcome-based OKRs, delivery reviews, and product lifecycle discipline.",
+      "Product organization leadership. Recruit, develop, and retain strong product talent. Establish clear ownership across product lines, develop product leaders, and strengthen systems thinking, independent judgment, and execution quality.",
+      "AI-enabled internal productivity. Apply AI to requirement analysis, documentation, knowledge access, and suitable operational workflows. Demonstrate measurable efficiency and quality improvements while maintaining appropriate access controls, data protection, and human review.",
+      "Collaboration with Financial Cloud. Define the reuse boundaries and change impacts of shared capabilities. Align with the Financial Cloud product leader and technology leadership on dependencies and priorities, avoiding duplicate builds and unmanaged disruption to critical internal work."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What We Are Looking For",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "10+ years of product management experience, including at least 5 years in senior product leadership, with direct responsibility for multi-team product organizations and the development of product leaders.",
+      "A proven track record building and shipping complex internal platforms, financial systems, or infrastructure products. You can explain how you converted fragmented requirements into stable, reusable capabilities.",
+      "Strong systems thinking and the ability to reason about business models, product architecture, module catalogs, data governance, and API contracts beyond screens and user stories.",
+      "Experience in fintech, banking, payments, digital assets, or another regulated environment, with an understanding of how security, audit, and regulatory requirements shape system design and workflows.",
+      "Demonstrated experience in portfolio prioritization, cross-team decision-making, and outcome-based OKRs, supported by concrete business results.",
+      "The ability to work effectively across business, operations, engineering, architecture, security, and compliance, making clear decisions when information is incomplete or stakeholders disagree.",
+      "Fluency in Mandarin Chinese for in-depth communication with engineering teams and business stakeholders."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Strongly Preferred",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Experience with exchange platforms, payment and asset systems, account infrastructure, CRM, KYC/KYB, AML, or multi-jurisdiction compliance products.",
+      "Experience leading product organizations through restructuring, rapid scaling, or legacy-system consolidation.",
+      "Measurable results from self-service platforms, configurable systems, workflow automation, or AI-enabled productivity initiatives.",
+      "Experience working with global teams and professional working proficiency in English."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Leadership Profile",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "You take ownership of problems and outcomes, not just coordination and delivery. You can narrow a broad portfolio to the most important priorities, explain trade-offs clearly, and acknowledge what remains unknown. You enable business growth while protecting platform consistency, compliance, and long-term maintainability, and you develop teams that can make sound decisions independently."
+    }
+   ]
+  },
+  {
+   "heading": "What Success Looks Like",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Core internal workflows become more efficient and accurate, with less manual work, duplicate entry, and rework.",
+      "Shared capabilities are adopted and reused effectively, self-service improves, and duplicate system development declines.",
+      "Business and compliance requirements are supported predictably and auditably, with the impact of major system changes actively managed.",
+      "The product organization operates with clear accountability, credible priorities, and measurable outcome-based goals."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why Join Us",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At Bybit, we are committed to fostering a supportive and enriching work environment. Our benefits include:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Study Growth Fund: We support your professional development and continuous learning.",
+      "Internal Events: Participate in regular team-building activities, workshops, and events designed to promote collaboration and innovation.",
+      "Global Collaboration: Be part of a diverse, international team, working alongside colleagues from around the world.",
+      "Career Advancement: Access opportunities for growth and advancement within a rapidly expanding global company.",
+      "Internal Mobility: Grow with us- Your long-term development is important to us. We offer internal job opportunities to help build your career path."
+     ]
+    }
+   ]
+  }
+ ]
+}

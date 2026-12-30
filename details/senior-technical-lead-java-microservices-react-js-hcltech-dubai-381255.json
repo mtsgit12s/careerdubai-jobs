@@ -1,0 +1,104 @@
+{
+ "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Technical-Lead-Java%2C-Microservices%2C-React_js/1382381255/",
+ "slug": "senior-technical-lead-java-microservices-react-js-hcltech-dubai-381255",
+ "title": "Senior Technical Lead - Java, Microservices, React.js",
+ "employer": "HCLTech",
+ "sector": "Technology",
+ "company_slug": "hcltech",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/hcltech.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": null,
+ "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Technical-Lead-Java%2C-Microservices%2C-React_js/1382381255/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Job Summary",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The Senior Technical Lead will be responsible for providing technical leadership in Java, Microservices, and React projects. They will oversee the development, implementation, and maintenance of software solutions, ensuring high-quality code and system architecture."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Lead the design and implementation of java, microservices, and react based solutions."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Collaborate with cross functional teams to deliver projects within scope and timeline."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Mentor team members on best practices in java, microservices, and react development."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Perform code reviews and ensure adherence to coding standards and best practices."
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Troubleshoot and resolve complex technical issues in java, microservices, and react applications."
+    },
+    {
+     "type": "paragraph",
+     "text": "6. Stay updated on industry trends and technologies to recommend enhancements and improvements."
+    }
+   ]
+  },
+  {
+   "heading": "Skill Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Strong proficiency in java programming language and spring framework."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Experience in designing and developing microservices architecture."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Proficiency in frontend development using react framework."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Solid understanding of restful apis and web services."
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Experience with containerization technologies such as docker and kubernetes."
+    },
+    {
+     "type": "paragraph",
+     "text": "6. Familiarity with ci/cd pipelines and devops practices."
+    },
+    {
+     "type": "paragraph",
+     "text": "7. Strong problem-solving skills and ability to analyze and resolve technical issues."
+    },
+    {
+     "type": "paragraph",
+     "text": "8. Excellent communication and leadership abilities to effectively lead a technical team."
+    }
+   ]
+  },
+  {
+   "heading": "Other Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1.Relevant certifications in Java, Microservices, or React are a plus."
+    }
+   ]
+  }
+ ]
+}

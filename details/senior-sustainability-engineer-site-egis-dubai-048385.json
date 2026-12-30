@@ -1,0 +1,99 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000091048385",
+ "slug": "senior-sustainability-engineer-site-egis-dubai-048385",
+ "title": "Senior Sustainability Engineer - Site",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2025-10-31",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000091048385",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Role Overview",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Own day-to-day sustainability delivery on a live construction site. You’ll coordinate LEED (v4/v4.1) and Estidama PBRS requirements from pre-construction to handover—planning submissions, hosting audits, verifying field works, and securing Pearl Design Rating → Pearl Construction Rating. A core part of the role is materials governance: reviewing construction-phase LEED materials (e.g., low-emitting, EPD/HPD, product transparency) and ensuring each material submittal also complies with applicable LEED design credits (e.g., Energy Performance, water use reduction) so the project’s credit strategy remains consistent from design through construction."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Certification delivery (LEED & Estidama)",
+      "Build and maintain the construction-phase credit plan, evidence logs, photo records, and monthly dashboards.",
+      "Prepare and upload documentation to LEED Online and the Estidama portal; manage clarifications to award.",
+      "Estidama stages & audits (site-based execution)",
+      "Early Works (if applicable): Coordinate early works submissions; align evidence with the main PDR/PCR pathway.",
+      "Pre-PCR audit planning: Submit the Construction Rating Questionnaire (CRQ), book Stage 1–4b audits, maintain the Site Audit Checklist and risk register.",
+      "PCR – Pearl Construction Rating: Compile the final submission linked to completion; respond to clarifications; secure the Construction Rating Award.",
+      "Materials & procurement compliance (LEED & Estidama)",
+      "Check for consistency: For every material submittal, verify compliance with LEED construction-phase credits (e.g., Low-Emitting Materials—adhesives, sealants, paints/coatings, flooring, ceilings/walls/insulation; composite wood formaldehyde; emissions testing, EPDs, Material Ingredients/HPDs/BPDo, Sourcing of Raw Materials) and confirm it supports any applicable LEED design credits (e.g., HVAC system, Building envelope, Water fixtures, metering) claimed in the design stage.",
+      "Maintain reviews with procurement to prevent noncompliant substitutions; require product data, declarations (EPD/HPD), VOC content/emissions test reports, SDS, and manufacturer letters as applicable.",
+      "Keep a live materials tracker mapping each product to the design-intent credits and construction-phase credits; flag gaps early and drive ubstitutions/alternates for compliance.",
+      "Ensure Estidama PRs/credits material requirements are met in parallel; align with architectural specifications and submittal schedules.",
+      "Site inspections, NCRs & reporting",
+      "Run routine sustainability walks; raise/close NCRs and corrective actions; deliver toolbox talks and review monthly sustainability reports; align with QA/QC & HSE.",
+      "Construction IAQ & handover readiness",
+      "Review and ensure the implementation of Construction IAQ Plan: filtration, housekeeping, moisture control, storage/covering of absorptive materials; plan and document flush-out or testing.",
+      "Waste & resource performance",
+      "Review the CDWMP (segregation, weighbridge tickets, diversion reporting); track temporary site energy and water KPIs; drive improvement actions with the contractor.",
+      "Commissioning coordination",
+      "Coordinate with CxA/ICA on pre-functional checklists, TAB witness, issues log, and evidence required for Estidama Stage 4 and PCR close-out.",
+      "Stakeholder & authority liaison",
+      "Lead coordination with main contractor, subs, client reps, and authorities for audits, submissions, and close-out; keep risks, actions, and deadlines visible."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Minimum Qualifications",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor’s in Engineering, Architecture, Environmental Science, or similar.",
+      "LEED AP and Estidama PQP required (with proven Pearl delivery experience).",
+      "10 years delivering LEED/Estidama on live construction sites in the GCC, including audit hosting, PCR close-out, issuing NCR to contractor.",
+      "Strong command of PDR→PCR workflow and Stage 1–4b audit expectations; confident managing CCRs/clarifications.",
+      "Proficiency with LEED Online, Estidama templates, MS Excel for logs & dashboards.",
+      "Mandatory: UAE Driving licence and Car"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Additional information",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Role will require frequent travel to job sites across UAE."
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

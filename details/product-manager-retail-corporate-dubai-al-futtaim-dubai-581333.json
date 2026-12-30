@@ -1,0 +1,237 @@
+{
+ "id": "sap-www.afuturewithus.com-/job/Dubai-Product-Manager-Retail-Corporate-Dubai/1466581333/",
+ "slug": "product-manager-retail-corporate-dubai-al-futtaim-dubai-581333",
+ "title": "Product Manager | Retail | Corporate | Dubai",
+ "employer": "Al-Futtaim",
+ "sector": "Retail & Automotive",
+ "company_slug": "al-futtaim",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-16",
+ "apply_url": "https://www.afuturewithus.com/job/Dubai-Product-Manager-Retail-Corporate-Dubai/1466581333/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Job Requisition ID: 183983"
+    },
+    {
+     "type": "paragraph",
+     "text": "About Al-Futtaim"
+    },
+    {
+     "type": "paragraph",
+     "text": "Established in the 1930s, Al-Futtaim is one of the most diversified and progressive privately held regional businesses, headquartered in Dubai. Operating across more than 20 countries, the Group spans automotive, financial services, real estate, retail and health. With more than 40,000 employees, Al-Futtaim represents over 200 of the world’s most recognised brands, including Toyota, Lexus, IKEA, ACE and Marks & Spencer. Driven by its purpose to enrich lives and elevate communities, Al-Futtaim focuses on digital innovation, AI, sustainable growth and strategic partnerships, creating long-term value for customers, communities and partners while building a responsible legacy for future generations."
+    }
+   ]
+  },
+  {
+   "heading": "Overview Of The Role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The Product Manager - Shopify is responsible for ensuring the quality, delivery, and commercial performance of Shopify storefronts across retail brands and markets. Combining technical expertise and disciplined product management, the role translates business needs into functional and high-performing front-end experiences. Responsibilities include managing the roadmap, budget, vendor output, and timelines while ensuring measurable customer outcomes. Emphasis is placed on governance over UX decisions, lean coding principles, and maintaining accessibility and performance standards."
+    }
+   ]
+  },
+  {
+   "heading": "Shopify Product Ownership",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Own a prioritised product roadmap across themes, templates, apps, and navigation.",
+      "Link releases to customer and commercial outcomes.",
+      "Oversee conversion journeys and backlog value.",
+      "Ensure roadmap delivery enhances revenue per visitor."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hands-on Shopify Liquid & Theme Expertise",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Edit and review Liquid, JSON templates, HTML, CSS, and JavaScript.",
+      "Support debugging and code reviews.",
+      "Challenge implementation choices to ensure theme quality.",
+      "Complete code reviews to minimize defect leakage and maintainability."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Lean Code & Architecture Discipline",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Promote native Shopify capabilities and reusable components.",
+      "Limit third-party apps and technical debt.",
+      "Document exceptions and ensure high reuse rate.",
+      "Manage page weight and script count effectively."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "UX Governance & Design System",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Establish UX principles and component standards.",
+      "Set approval gates aligned with validated customer needs.",
+      "Maintain consistent patterns and responsive layouts for accessibility.",
+      "Monitor UX consistency and minimize rework and task completion."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Project Planning & Delivery Control",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Manage scope, work breakdown, milestones, and capacity.",
+      "Control RAID logs, UAT, and release plans.",
+      "Handle agency and development delivery commitments.",
+      "Ensure on-time milestones and scope variance control."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Budget & Vendor Management",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Build estimates and track approved budgets.",
+      "Manage purchase commitments and forecast-to-complete.",
+      "Challenge change requests and vendor effort before approval.",
+      "Maintain cost-to-complete accuracy."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Performance, Technical Quality & Measurement Architecture",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Enforce Core Web Vitals, mobile-first performance, and SEO.",
+      "Govern GTM web and server-side tagging.",
+      "Establish data-layer standards and GA4 e-commerce events.",
+      "Ensure tag-related performance does not impact quality."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Experimentation & Evidence-led Decisions",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Utilize GA4, funnel analytics, and A/B testing for UX changes.",
+      "Reject feature requests without substantiated evidence.",
+      "Prioritize experiments that offer conversion uplift.",
+      "Make decisions backed by credible evidence."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Release, QA & Risk Governance",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Maintain environments, version control, and test plans.",
+      "Coordinate security and privacy reviews where relevant.",
+      "Ensure release success and rollback readiness.",
+      "Decrease escaped defects through robust peer review processes."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stakeholder Alignment & Reporting",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Facilitate decisions between retail trading, design, and technology.",
+      "Publish status reports on delivery, budget, and risks.",
+      "Ensure stakeholder alignment and realized benefits.",
+      "Turnaround decisions efficiently."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Required Skills To Be Successful",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Expertise in Shopify Liquid and theme development.",
+      "Strong knowledge of UX governance and front-end workflows.",
+      "Capability in delivery planning, budgeting, and tracking.",
+      "Proficiency with GA4 e-commerce tracking and server-side tagging."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What Qualifies You For The Role",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Demonstrated experience in Shopify product ownership and project delivery.",
+      "Technical expertise in Shopify Liquid and theme development with HTML, CSS, and JavaScript.",
+      "Strong skills in delivery planning, budgeting, and vendor management.",
+      "Familiarity with Google Tag Manager, GA4 tracking, and technical debt control.",
+      "Experience in governing front-end development and UX workflows.",
+      "Proficiency in QA, UAT, release management, and change-control processes.",
+      "Ability to balance commercial outcomes with usability, performance, and cost management."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "About Al-Futtaim Retail"
+    },
+    {
+     "type": "paragraph",
+     "text": "At Al-Futtaim Retail, we are part of a 90-year legacy built on ambition, progress and long-term vision. As one of the region’s leading retail operators, we partner with some of the world’s most trusted brands – including IKEA, ACE, Marks & Spencer and the Inditex Group – bringing global excellence to customers across MENA and Southeast Asia."
+    },
+    {
+     "type": "paragraph",
+     "text": "We don’t just operate stores; we shape retail experiences. From launching brands like Watsons and Kiabi to our regions for the first time, to investing in digital innovation, AI capabilities, the customer experience and loyalty platforms, we are constantly redefining the future of retail."
+    },
+    {
+     "type": "paragraph",
+     "text": "With over 100 nationalities spread across more than 10 countries, our strength lies in our diverse and collaborative community. Here, you’re equipped to turn your ambition into action, building the career you want, while helping us move retail forwards."
+    },
+    {
+     "type": "paragraph",
+     "text": "Join us and be part of The Heart of Tomorrow."
+    }
+   ]
+  }
+ ]
+}

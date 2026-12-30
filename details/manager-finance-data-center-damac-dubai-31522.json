@@ -1,0 +1,116 @@
+{
+ "id": "oracle-ejwe.fa.em2.oraclecloud.com/CX_1-31522",
+ "slug": "manager-finance-data-center-damac-dubai-31522",
+ "title": "Manager Finance-Data Center",
+ "employer": "DAMAC",
+ "sector": "Real Estate",
+ "company_slug": "damac",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/damac.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-22",
+ "apply_url": "https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31522",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Month-End Close & Financial Reporting",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Lead the month-end close for DAMAC Digital entities across geographies – own the close calendar, cut-off, accruals, provisions and period-end adjustments, and track entity-level close tasks to deadline",
+      "Review entity trial balances, balance sheet reconciliations and journal entries for accuracy, completeness and adequate supporting documentation",
+      "Prepare and review monthly financial statements and reporting packs for DAMAC Digital in compliance with IFRS and the Group reporting timetable",
+      "Coordinate with entity finance teams, shared services and Group Finance to resolve close issues, and drive continuous reduction of close timelines",
+      "Manage intercompany balances, reconciliations and settlements across Digital entities and Group"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Consolidation & FCCS",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Support monthly, quarterly and annual consolidation of DAMAC Digital entities into Group financial statements",
+      "Administer and enhance FCCS rules, mappings and workflows for Digital entities; drive automation of consolidation schedules, top-side adjustments and disclosure checklists",
+      "Ensure data integrity between source ERP (Oracle Fusion) and FCCS; partner with IT / ERP teams on data mapping, chart of accounts alignment and system enhancements"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Audit Support & Internal Controls",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Act as audit support for DAMAC Digital – coordinate internal and external audits (statutory, Group, Big 4 and Group Internal Audit) end-to-end",
+      "Drive audit readiness: audit planning, PBC (prepared-by-client) schedules, walkthroughs, sample requests and timely resolution of audit queries and findings",
+      "Track audit issues to closure and standardize processes, documentation and audit trail across the multi-entity structure",
+      "Support the internal controls, SOX / ICFR framework and control testing for Digital entities"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Accounting Policies & Technical Accounting",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ensure consistent application of Group accounting policies across all DAMAC Digital entities",
+      "Assess the impact of new and amended IFRS standards on the Digital business and support implementation"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Business Partnering & MIS",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Support the Director – Finance (Controllership) with Board and leadership reporting for the Digital business",
+      "Provide consolidated MIS, variance analysis and management reporting for Data Center operations"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Success Metrics",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "100% on-time month-end close across all in-scope entities",
+      "100% on-time consolidation and audit sign-off, with zero material audit / compliance findings",
+      "FCCS automation and process efficiency improvements",
+      "Consistent Group accounting policy compliance across all Digital entities"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Qualifciation and Experience",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "CA / CPA and ACCA with 7–10 years’ experience in financial reporting, month-end close and consolidation, ideally within a multi-entity / multi-geography group environment.",
+      "Hands-on expertise with FCCS (or equivalent consolidation tools such as HFM) – schedules, eliminations, intercompany, currency translation.",
+      "Strong IFRS and Group accounting policy knowledge.",
+      "Experience supporting statutory and external audits (Big 4) and coordinating PBC and audit queries.",
+      "Hands-on with Oracle Fusion / enterprise ERP systems.",
+      "Exposure to technology, digital infrastructure or dara center business preferred."
+     ]
+    }
+   ]
+  }
+ ]
+}

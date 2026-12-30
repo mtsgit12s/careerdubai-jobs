@@ -1,0 +1,87 @@
+{
+ "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66580",
+ "slug": "senior-quantitative-analyst-emirates-nbd-dubai-66580",
+ "title": "Senior Quantitative Analyst",
+ "employer": "Emirates NBD",
+ "sector": "Finance",
+ "company_slug": "emirates-nbd",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/emirates-nbd.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-22",
+ "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66580",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Treasury Finance is seeking a Senior Quantitative Analyst to join its Valuation Models & Valuation Control team in Dubai. The role develops, implements and maintains pricing models across Global Markets & Treasury products, supporting new product launches, trading desks and model governance in line with CBUAE requirements."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Design, develop, implement and enhance pricing models for rates, credit, FX, equity and commodities, including vanilla, structured and exotic products."
+    },
+    {
+     "type": "paragraph",
+     "text": "Conduct quantitative testing of pricing accuracy, numerical stability and sensitivities, and support implementation testing, user acceptance testing and sign-off."
+    },
+    {
+     "type": "paragraph",
+     "text": "Maintain comprehensive model documentation, performance monitoring and lifecycle controls, including model limitations and remediation."
+    },
+    {
+     "type": "paragraph",
+     "text": "Provide quantitative support to trading desks on pricing, valuation, Greeks and model-related queries, including models implemented in Calypso."
+    },
+    {
+     "type": "paragraph",
+     "text": "Coordinate model validation and audit responses, support regulatory compliance and present model matters to stakeholders and governance committees."
+    }
+   ]
+  },
+  {
+   "heading": "Skills and Experience",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At least 7 years of relevant experience as a Front Office Quant and/or Model Validation Quant, including development or implementation of quantitative pricing models."
+    },
+    {
+     "type": "paragraph",
+     "text": "Master’s degree or equivalent in Mathematics, Physics or a related quantitative discipline; a PhD is desirable."
+    },
+    {
+     "type": "paragraph",
+     "text": "Advanced knowledge of derivatives pricing, stochastic calculus, partial differential equations, numerical methods, optimisation and Monte Carlo simulation."
+    },
+    {
+     "type": "paragraph",
+     "text": "Strong understanding of model governance, pricing Greeks, P&L attribution and modelling across asset classes; XVA pricing experience is advantageous."
+    },
+    {
+     "type": "paragraph",
+     "text": "Programming experience in VBA, Python and C++; Java, Calypso and internal pricing libraries are advantageous, alongside strong stakeholder communication skills."
+    },
+    {
+     "type": "paragraph",
+     "text": "There’s never been a better time to join Emirates NBD."
+    },
+    {
+     "type": "paragraph",
+     "text": "We’re one of the region’s most recognizable brands. We’re banking innovation leaders. We’re growing across both the UAE and our global offices. We offer a huge range of professional development opportunities to accelerate your career. It also goes without saying that we provide extremely competitive rewards, benefits and perks too, like our flexible work policy so you can work from home whenever it suits. At ENBD, we encourage interested candidates to review the key responsibilities and qualifications for each role and apply for positions that match their skills and capabilities"
+    }
+   ]
+  }
+ ]
+}

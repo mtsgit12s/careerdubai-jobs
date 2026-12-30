@@ -1,0 +1,130 @@
+{
+ "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29092",
+ "slug": "site-engineer-dp-world-dubai-29092",
+ "title": "Site Engineer",
+ "employer": "DP World",
+ "sector": "Logistics",
+ "company_slug": "dp-world",
+ "logo": null,
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-29",
+ "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29092",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Project Execution & Supervision"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Oversee installation, testing, and commissioning of ELV systems, including CCTV, Access Control, Structured Cabling, Public Address, SMATV, Intercom, and related systems.",
+      "Ensure work is carried out as per approved shop drawings, method statements, and project specifications.",
+      "Monitor daily site activities and provide technical direction to technicians and subcontractors."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Coordination & Communication"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Coordinate with civil, electrical, and mechanical teams to avoid site conflicts.",
+      "Attend site progress meetings with contractors, consultants, and clients.",
+      "Communicate material and manpower requirements to the project engineer/manager."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Technical & Documentation"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Prepare and update daily progress reports, site logs, and red-line drawings.",
+      "Support preparation of method statements, risk assessments, and test reports.",
+      "Carry out inspections with consultants and ensure work compliance with QA/QC standards."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Testing & Commissioning"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Perform functional testing, troubleshooting, and system integration with support of Commissioning Engineer"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Health & Safety"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Enforce site safety policies and ensure team compliance with HSE regulations.",
+      "Report hazards, incidents, and near misses promptly."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "6. Material & Resource Management"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Verify material deliveries and ensure compliance with approved MARs.",
+      "Manage tools, equipment, and materials on site efficiently."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Trade is the lifeblood of the global economy, creating opportunities and improving the quality of life for people around the world. DP World exists to make the world’s trade flow better, changing what’s possible for the customers and communities we serve globally."
+    },
+    {
+     "type": "paragraph",
+     "text": "With a dedicated, diverse and professional team of more than 115,000 employees from 160 nationalities, spanning 78 countries on six continents, DP World is pushing trade further and faster towards a seamless supply chain that’s fit for the future."
+    },
+    {
+     "type": "paragraph",
+     "text": "We’re rapidly transforming and integrating our businesses -- Ports and Terminals, Marine Services, Logistics and Technology – and uniting our global infrastructure with local expertise to create stronger, more efficient end-to-end supply chain solutions that can change the way the world trades."
+    },
+    {
+     "type": "paragraph",
+     "text": "What's more, we're reshaping the future by investing in innovation. From intelligent delivery systems to automated warehouse stacking, we’re at the cutting edge of disruptive technology, pushing the sector towards better ways to trade, minimizing disruptions from the factory floor to the customer’s door."
+    },
+    {
+     "type": "paragraph",
+     "text": "DP World is on a mission to transcend boundaries and bridge the gap between all nations and cultures – not just in what we do but also in how we behave."
+    },
+    {
+     "type": "paragraph",
+     "text": "We are dedicated to creating a culture where everyone feels respected, supported, and empowered to reach their full potential. We believe that embracing inclusion and diversity, drives innovation and growth and helps us connect people, businesses, and societies. Free minds and different perspectives are changing our world, and together we can change what’s possible."
+    },
+    {
+     "type": "paragraph",
+     "text": "WE MAKE TRADE FLOW"
+    },
+    {
+     "type": "paragraph",
+     "text": "TO CHANGE WHAT'S POSSIBLE FOR EVERYONE."
+    }
+   ]
+  }
+ ]
+}

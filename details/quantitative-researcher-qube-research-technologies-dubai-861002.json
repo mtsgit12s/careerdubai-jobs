@@ -1,0 +1,68 @@
+{
+ "id": "greenhouse-quberesearchandtechnologies-6845861002",
+ "slug": "quantitative-researcher-qube-research-technologies-dubai-861002",
+ "title": "Quantitative Researcher",
+ "employer": "Qube Research & Technologies",
+ "sector": "Finance",
+ "company_slug": "qube-research-technologies",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/qube-research-technologies.png",
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2023-09-19",
+ "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/6845861002",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Qube Research & Technologies (QRT) is a global quantitative and systematic investment manager, operating in all liquid asset classes across the world. We are a technology and data driven group implementing a scientific approach to investing. Combining data, research, technology, and trading expertise has shaped our collaborative mindset which enables us to solve the most complex challenges. QRT’s culture of innovation continuously drives our ambition to deliver high quality returns for our investors."
+    }
+   ]
+  },
+  {
+   "heading": "Your future role within QRT",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Your core objective is to create high quality predictive signals.",
+      "By leveraging access to large and diversified datasets you will identify statistical patterns and opportunities.",
+      "Share and discuss research results, methodology, data sets and processes with other researchers.",
+      "Implement the signals and the relevant datasets within the global execution platform.",
+      "Monitor signal behaviour and model performance over time.",
+      "You would lead the full strategy research cycle from signal generation to implementation."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Your present skillset",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Advanced degree in a quantitative field such as data science, statistics, mathematics, physics or engineering.",
+      "Strong knowledge in statistics, machine learning, NLP or AI techniques is a plus.",
+      "Capacity to multi-task in a fast paced environment while keeping strong attention to detail.",
+      "Coding skills required in at least one leading programing language (Python, R, Matlab and /or C++, C#).",
+      "Experience in exploring large datasets across multiple time frames is a plus.",
+      "Intellectual curiosity to explore new data sets, solve complex problems, drive innovative processes and connect the dots between multiple fields.",
+      "Capacity to work with autonomy within a collegial and collaborative environment.",
+      "Strong capacity to communicate with technologists, data scientists and traders across the globe.",
+      "Proven track record in delivering successful systematic strategies."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "QRT is an equal opportunity employer. We welcome diversity as essential to our success. QRT empowers employees to work openly and respectfully to achieve collective success. In addition to professional achievement, we are offering initiatives and programs to enable employees achieve a healthy work-life balance."
+    }
+   ]
+  }
+ ]
+}

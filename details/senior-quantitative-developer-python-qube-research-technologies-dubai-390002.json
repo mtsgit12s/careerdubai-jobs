@@ -1,0 +1,68 @@
+{
+ "id": "greenhouse-quberesearchandtechnologies-8827390002",
+ "slug": "senior-quantitative-developer-python-qube-research-technologies-dubai-390002",
+ "title": "Senior Quantitative Developer - Python",
+ "employer": "Qube Research & Technologies",
+ "sector": "Finance",
+ "company_slug": "qube-research-technologies",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/qube-research-technologies.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-09-28",
+ "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8827390002",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Qube Research & Technologies (QRT) is a global quantitative and systematic investment manager, operating in all liquid asset classes across the world. We are a technology and data driven group implementing a scientific approach to investing. Combining data, research, technology and trading expertise has shaped QRT’s collaborative mindset which enables us to solve the most complex challenges. QRT’s culture of innovation continuously drives our ambition to deliver high quality returns for our investors."
+    },
+    {
+     "type": "paragraph",
+     "text": "As a Senior Quantitative Developer, you will work in a close-knit global team of Multi-Asset Quant Developers and Researchers, collaborating to enhance our research platform in a fast-evolving environment. You will directly contribute to the team’s success by recommending innovative software solutions and building new tools and systems."
+    }
+   ]
+  },
+  {
+   "heading": "Your future role within QRT",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Provide technical leadership and help raise engineering standards across the team",
+      "Improve software engineering practices across research workflows, including the effective adoption of agentic coding tools and workflows",
+      "Automate and streamline large-scale data preparation and cleansing workflows",
+      "Build, enhance, and support quantitative research tools",
+      "Help Quant Researchers bring trading strategies into production",
+      "Continuously evolve the team’s software platform to meet changing business needs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Your present skillset",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "5–10 years of quant development experience",
+      "High standards for code quality, testing, and maintainable software design",
+      "Strong Python development skills and proficiency with agentic software development",
+      "Ability to multitask, prioritize projects, and collaborate effectively",
+      "Strong communication skills and ability to thrive in a fast-paced environment"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "QRT is an equal opportunity employer. We welcome diversity as essential to our success. QRT empowers employees to work openly and respectfully to achieve collective success. In addition to professional achievement, we are offering initiatives and programs to enable employees achieve a healthy work-life balance."
+    }
+   ]
+  }
+ ]
+}

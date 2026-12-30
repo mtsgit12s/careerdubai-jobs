@@ -1,0 +1,73 @@
+{
+ "id": "sap-careers.midisgroup.com-/job/Dubai-Senior-Data-Scientist/733735022/",
+ "slug": "senior-data-scientist-midis-group-dubai-735022",
+ "title": "Senior Data Scientist",
+ "employer": "Midis Group",
+ "sector": "Technology",
+ "company_slug": "midis-group",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/midis-group.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-21",
+ "apply_url": "https://careers.midisgroup.com/job/Dubai-Senior-Data-Scientist/733735022/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Job Scope",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The Senior Data Scientist is responsible for using data to generate insights for decision-making and solving complex problems. S/He works closely with business stakeholders to understand their data needs and designs solutions while overseeing and coaching a team of Data Scientists."
+    }
+   ]
+  },
+  {
+   "heading": "Main Duties and Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Collaborate with business stakeholders to understand their data needs and design data solutions in close collaboration with Business Analysts and Data Scientists",
+      "Conduct use case ideation sessions and perform data discovery exercises to qualify high value use cases",
+      "Build and deploy machine learning models to generate predictions and insights",
+      "Collect, clean and prepare data for analysis using tools such as SQL, Python, Dataiku, etc.",
+      "Analyze large and complex data sets using statistical and mathematical methods to identify patterns, trends and insights",
+      "Communicate data insights and recommendations to stakeholders through visualizations, reports and presentations in coordination with the team",
+      "Research and evaluate new technologies and tools to improve data analysis performance and scalability on a regular basis",
+      "Troubleshoot and debug data analysis issues and monitor data quality",
+      "Assist Data Engineers in creating robust data pipelines to feed the data into AI models and help with deploying into production in coordination with the team",
+      "Collaborate with Business Analysts, Data Engineers and Data Scientists to write high-quality documents like BRS, LLD, handover documents, etc.",
+      "Conduct training sessions for clients as and when needed",
+      "Foster relationships with clients at appropriate levels while delivering quality services and driving high-quality work products within expected timeframes and budget",
+      "Monitor progress, manage risk and ensure key stakeholders are kept informed on progress and expected outcomes",
+      "Manage expectations of client service delivery especially around model results, benefits and ROI",
+      "Keep up with industry trends, business news and key sectors’ updates namely telecom, banking, retail, insurance, education and transportation among others",
+      "Oversee and coach a team of Data Scientists"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Education",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Bachelor’s degree in Statistics, Mathematics, Computer Science, Computer Engineering or any other related field"
+    }
+   ]
+  },
+  {
+   "heading": "Experience",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At least 3 to 5 years of relevant experience"
+    }
+   ]
+  }
+ ]
+}

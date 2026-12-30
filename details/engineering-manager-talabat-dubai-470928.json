@@ -1,0 +1,160 @@
+{
+ "id": "smartrecruiters-DeliveryHero-744000162470928",
+ "slug": "engineering-manager-talabat-dubai-470928",
+ "title": "Engineering Manager",
+ "employer": "talabat",
+ "sector": "Technology",
+ "company_slug": "talabat",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/talabat.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-11-19",
+ "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162470928",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "A little bit about the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking an Engineering Manager for the Core Services Backend Domain. The focus of the Vendor Growth product line is to enhance vendor onboarding processes and availability tracking, product catalog integrations and Point of Sale systems, and, order transmission between logistics networks and business systems. This role is part of the Core Platforms tribe, which drives the development of our core platforms to ensure a coherent and seamless experience."
+    }
+   ]
+  },
+  {
+   "heading": "Role summary",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Alongside your team counterparts (product, design, data), understand your"
+    },
+    {
+     "type": "paragraph",
+     "text": "customer/business needs/desires/problems to drive desired outcomes and create a strategy"
+    },
+    {
+     "type": "paragraph",
+     "text": "to drive desired outcomes"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lead, inspire and empower a talented group of engineers to self-organize and discover,"
+    },
+    {
+     "type": "paragraph",
+     "text": "innovate, implement, deploy and own end-to-end complex software solutions"
+    },
+    {
+     "type": "paragraph",
+     "text": "Develop and grow engineering talent through effective mentoring, coaching, and retention"
+    },
+    {
+     "type": "paragraph",
+     "text": "strategies in a hyper-growing, highly competitive economic environment"
+    },
+    {
+     "type": "paragraph",
+     "text": "Guide your team in creation of software as a solution to an end-to-end problem in your"
+    },
+    {
+     "type": "paragraph",
+     "text": "business domain and deliver value in small batches, taking into account non-functional"
+    },
+    {
+     "type": "paragraph",
+     "text": "requirements such as availability, scalability, latency and efficiency of talabat’s services in line with our internal engineering standards."
+    },
+    {
+     "type": "paragraph",
+     "text": "Guide your team’s discovery, planning and execution to successfully deliver value to our customers in small batches"
+    }
+   ]
+  },
+  {
+   "heading": "The following experience is relevant to us",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "8+ years of software engineering experience with 2+ years in technical leadership and people management"
+    },
+    {
+     "type": "paragraph",
+     "text": "Proven ability to build, lead, and empower cross-functional, self-organized teams of multidisciplinary engineers"
+    },
+    {
+     "type": "paragraph",
+     "text": "Strong product sense and ability to balance continuous discovery with delivery of value in small batches"
+    },
+    {
+     "type": "paragraph",
+     "text": "Demonstrated talent for mentoring, coaching, and developing engineering talent in competitive environments"
+    },
+    {
+     "type": "paragraph",
+     "text": "Excellent stakeholder management and communication skills with ability to create compelling narratives"
+    },
+    {
+     "type": "paragraph",
+     "text": "Solid understanding of lean/agile principles and practices"
+    },
+    {
+     "type": "paragraph",
+     "text": "Technical expertise in Distributed Systems Architecture (Microservices, Event-Driven, RESTful Services) and full mobile development lifecycle"
+    },
+    {
+     "type": "paragraph",
+     "text": "Hands-on experience with Trunk Based Development, Continuous Delivery, and automated testing practices"
+    },
+    {
+     "type": "paragraph",
+     "text": "Strong proficiency in designing, implementing, and scaling web applications and APIs on cloud platforms (preferably AWS)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Deep understanding of quality, performance, monitoring, alerting, and security standards"
+    },
+    {
+     "type": "paragraph",
+     "text": "Experience integrating AI tools and LLM-based solutions to enhance team productivity and code quality"
+    },
+    {
+     "type": "paragraph",
+     "text": "Humble, curious, and growth-minded with openness to continuous feedback"
+    }
+   ]
+  },
+  {
+   "heading": "A little bit about talabat",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "talabat is the leading online food and groceries ordering platform in MENA, operating in 9 countries"
+    },
+    {
+     "type": "paragraph",
+     "text": "across the region. Founded in 2004 by a small group of entrepreneurs in Kuwait, talabat’s success"
+    },
+    {
+     "type": "paragraph",
+     "text": "expanded to the rest of the GCC region, Egypt & Jordan, making it the largest and most popular food"
+    },
+    {
+     "type": "paragraph",
+     "text": "ordering app. With over 6,000+ employees and millions of users, we deliver hundreds of thousands of"
+    },
+    {
+     "type": "paragraph",
+     "text": "orders every day. We are part of the Delivery Hero network building the next generation of online delivery platforms across the globe. Our network is truly international with engineering teams in 13 countries and"
+    },
+    {
+     "type": "paragraph",
+     "text": "operations in 40+ countries."
+    }
+   ]
+  }
+ ]
+}

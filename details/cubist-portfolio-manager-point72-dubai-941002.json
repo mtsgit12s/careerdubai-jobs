@@ -1,0 +1,64 @@
+{
+ "id": "greenhouse-point72-7045941002",
+ "slug": "cubist-portfolio-manager-point72-dubai-941002",
+ "title": "Cubist Portfolio Manager",
+ "employer": "Point72",
+ "sector": "Finance",
+ "company_slug": "point72",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/point72.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2024-08-15",
+ "apply_url": "https://boards.greenhouse.io/point72/jobs/7045941002?gh_jid=7045941002",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "ABOUT CUBIST",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources."
+    }
+   ]
+  },
+  {
+   "heading": "ROLE",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Dynamically managing portfolio risk by evaluating historical and real-time strategy performance.",
+      "Overseeing automated trade execution and monitoring transaction costs.",
+      "Supervising a small team of researchers and developers on a daily basis.",
+      "Designing, researching, and managing sophisticated investment strategies by creating and engineering advance quantitative financial computer modeling systems to aid in analysis and research.",
+      "Performing research to acquire historical and production data sources needed to build investment models.",
+      "Designing and developing quantitative mathematical algorithms to link the diverse data sets from various providers.",
+      "Engineering investment models that will make the buy and sell recommendations for the portfolios using advanced quantitative mathematic statistics and investment theory to design and program strategies that explicitly forecast risk, return, and trading costs.",
+      "Using quantitative models to value securities.",
+      "Conducting ongoing, cutting-edge quantitative research and analysis to enhance existing strategies and to expand into new markets.",
+      "Developing aspects of successful statistical models, focusing on forecasting and optimization.",
+      "Expanding trading universe and volume and expanding to other exchanges and products."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "REQUIREMENTS",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Advance degree (Masters or Ph.D.) in a computational or analytical field.",
+      "Minimum of 10 years’ experience developing, researching or implementing quantitative models for equities, futures and/or FX.",
+      "Hands on experience with all aspects of the research process, including methodology section, data collection and analysis, testing, prototyping, backtesting, and performance monitoring.",
+      "Innovative, intellectually driven, with an intense curiosity about financial markets and human behavior."
+     ]
+    }
+   ]
+  }
+ ]
+}

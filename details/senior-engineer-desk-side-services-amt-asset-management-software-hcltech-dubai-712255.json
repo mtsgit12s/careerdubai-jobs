@@ -1,0 +1,80 @@
+{
+ "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Engineer-Desk-Side-Services%2C-AMT-Asset-Management-Software/1373712255/",
+ "slug": "senior-engineer-desk-side-services-amt-asset-management-software-hcltech-dubai-712255",
+ "title": "Senior Engineer - Desk Side Services, AMT Asset Management Software",
+ "employer": "HCLTech",
+ "sector": "Technology",
+ "company_slug": "hcltech",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/hcltech.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": null,
+ "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Engineer-Desk-Side-Services%2C-AMT-Asset-Management-Software/1373712255/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Job Summary",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The Tools & Automation Engineer plays a crucial role in enhancing operational efficiency through the development and maintenance of automation tools. This position focuses on asset management and ITIL processes, ensuring that all solutions align with organizational standards for quality and cost. The engineer will work collaboratively to deliver high-quality code and support existing projects while responding to client requests."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Maintain And Enhance Existing Asset Management Features By Troubleshooting Bugs And Resolving Ad-Hoc Requests, Ensuring High-Quality Code In Compliance With Business And Client Requirements."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Deliver Client Support Through Data Presentation, Ticket Resolution, And Daily Monitoring Of Client Needs, Ensuring Timely Completion Of Tasks In Accordance With Defined Quality Standards."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Create And Maintain Documentation For Cmmi Processes And Client Requirements To Facilitate Enhancements And Ensure Compliance With Operational Standards."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Provide Technical Guidance And Support To Junior Developers, Fostering Their Growth And Ensuring Adherence To Best Practices In Asset Management Services."
+    }
+   ]
+  },
+  {
+   "heading": "Skill Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Proficient In Asset Management Services With A Strong Understanding Of Support And Operations Processes."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Familiarity With Coding Standards And Best Practices In Software Development."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Strong Analytical And Problem-Solving Skills To Troubleshoot And Resolve Issues Effectively."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Excellent Communication Skills To Interact With Clients And Team Members."
+    }
+   ]
+  },
+  {
+   "heading": "Other Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Optional But Valuable Certifications In Itil Or Asset Management"
+    }
+   ]
+  }
+ ]
+}

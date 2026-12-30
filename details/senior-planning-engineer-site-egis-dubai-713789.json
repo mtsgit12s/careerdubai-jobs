@@ -1,0 +1,80 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000156713789",
+ "slug": "senior-planning-engineer-site-egis-dubai-713789",
+ "title": "Senior Planning Engineer - Site",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-10-21",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000156713789",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking a detail-oriented and analytical Senior Planning Engineer to join our team in Dubai, United Arab Emirates. As a Site Planning Engineer, you will play a crucial role in ensuring the efficient execution of construction projects by developing, maintaining, and optimising project schedules."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Develop and maintain comprehensive project schedules using advanced planning software such as Primavera P6",
+      "Analyse project timelines, resources, and dependencies to identify potential bottlenecks and propose solutions",
+      "Collaborate with project managers, site engineers, and subcontractors to gather accurate information for schedule updates",
+      "Monitor project progress and report variances between planned and actual performance",
+      "Prepare and present periodic progress reports to stakeholders, highlighting key milestones and potential risks",
+      "Conduct resource analysis and optimisation to ensure efficient utilisation of manpower and equipment",
+      "Assist in the development of recovery plans when projects fall behind schedule",
+      "Ensure compliance with local building codes and regulations in Dubai",
+      "Participate in project meetings and contribute to decision-making processes",
+      "Maintain accurate records of all planning-related documents and revisions"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor's degree in Civil Engineering, Construction Management, or a related field",
+      "Minimum 15 years of experience in construction project planning, preferably in a site-based role",
+      "Proficiency in project management software, particularly Primavera P6 and Microsoft Project",
+      "Working knowledge of AutoCAD or similar CAD software",
+      "Strong analytical and problem-solving skills with a keen eye for detail",
+      "Excellent communication and interpersonal skills, with the ability to interact effectively with various stakeholders",
+      "Demonstrated ability to manage time efficiently and prioritise tasks in a fast-paced environment",
+      "Thorough understanding of construction methodologies and techniques",
+      "Familiarity with local building codes and regulations in Dubai",
+      "Proficiency in Microsoft Office Suite, especially Excel, Word, and PowerPoint",
+      "Professional certification in project management (e.g., PMP, PRINCE2) is preferred",
+      "Ability to work effectively in a multicultural environment",
+      "Willingness to work on-site and adapt to changing project requirements"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

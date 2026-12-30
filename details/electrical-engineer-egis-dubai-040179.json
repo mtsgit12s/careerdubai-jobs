@@ -1,0 +1,76 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000169040179",
+ "slug": "electrical-engineer-egis-dubai-040179",
+ "title": "Electrical Engineer",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-27",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000169040179",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Attend Inspections, Preventive / Corrective Maintenance and PPM Services by Subcontractors.",
+      "Checking of MEP Operation on Daily Basis for smooth operation.",
+      "Preparing MEP Reports (Daily/Monthly/ Quarterly/Yearly).",
+      "Preparing Schedule for Daily MEP Work.",
+      "Record Keeping (PPM Reports, Schedules and Third-Party Inspection Certificates).",
+      "Minimize operation related comments by Third Party.",
+      "Supporting BMMS Team for Inspections.",
+      "Project Handing Over Documents Preperation and Follow Up."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Maintenance & Troubleshooting"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Perform preventive and corrective maintenance for electrical systems such as MCC panels, MDB/SMDBs, UPS, lighting networks, motors, pumps, and automation components.",
+      "Diagnose system faults and implement technical solutions with minimum downtime.",
+      "Maintain maintenance logs, breakdown reports, and asset history records."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelors in Electrical Engineering from a reputed university",
+      "Need a valid UAE driving license",
+      "Must have a mionimum of 4 years of similar experience"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Waagner Biro Bridge Services has been a trusted leader in the UAE construction industry for over 50 years. Headquartered in Dubai, the company specializes in delivering innovative engineering and construction solutions for both government and private sector clients. Backed by a highly skilled team of civil, mechanical, structural, and electrical engineers, Waagner Biro Bridge Services provides comprehensive services that span design, construction, and ongoing maintenance. Known for its integrated approach and commitment to quality, the company has set a benchmark for excellence in construction engineering across the region."
+    },
+    {
+     "type": "paragraph",
+     "text": "For more information, visit: https://waagnerbiro-bridgeservices.com"
+    }
+   ]
+  }
+ ]
+}

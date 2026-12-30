@@ -1,0 +1,100 @@
+{
+ "id": "sap-careers.hcltech.com-/job/Dubai-Full-Stack-Java-Technical-Lead-React_js/1379534855/",
+ "slug": "full-stack-java-technical-lead-react-js-hcltech-dubai-534855",
+ "title": "Full Stack Java Technical Lead - React.js",
+ "employer": "HCLTech",
+ "sector": "Technology",
+ "company_slug": "hcltech",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/hcltech.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": null,
+ "apply_url": "https://careers.hcltech.com/job/Dubai-Full-Stack-Java-Technical-Lead-React_js/1379534855/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Job Summary",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The Full Stack Lead will be responsible for leading the development and implementation of DevOps Solutions, React.js, and full stack java projects. The role involves overseeing the entire software development life cycle, from design and architecture to testing and deployment. The primary objective is to ensure efficient and high-quality delivery of software solutions."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Lead and manage a team of developers to ensure timely and successful project delivery"
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Design, develop, and implement devops solutions, react.js, and full stack java applications"
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Collaborate with stakeholders to gather requirements and define project scope"
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Perform code reviews, testing, and debugging to maintain code quality and functionality"
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Implement best practices in software development and ensure adherence to coding standards"
+    },
+    {
+     "type": "paragraph",
+     "text": "6. Troubleshoot and resolve technical issues to ensure smooth project execution"
+    },
+    {
+     "type": "paragraph",
+     "text": "7. Stay updated on the latest technologies and trends in devops, react.js, and full stack development"
+    }
+   ]
+  },
+  {
+   "heading": "Skill Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Proficiency in devops solutions and tools such as jenkins, docker, kubernetes"
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Strong experience in react.js framework for frontend development"
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Expertise in full stack development using java technologies"
+    },
+    {
+     "type": "paragraph",
+     "text": "4. In-depth knowledge of software development life cycle and agile methodologies"
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Excellent problem-solving skills and ability to work in a fast paced environment"
+    },
+    {
+     "type": "paragraph",
+     "text": "6. Strong communication and leadership skills to effectively lead a development team"
+    }
+   ]
+  },
+  {
+   "heading": "Other Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1.Relevant certifications in DevOps, React.js, or full stack development are a plus"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000161238977",
+ "slug": "mep-manager-egis-dubai-238977",
+ "title": "MEP Manager",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-11-12",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000161238977",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking a highly skilled and experienced MEP Manager to join our team in Dubai, UAE. In this pivotal role, you will be responsible for overseeing all aspects of Mechanical, Electrical, and Plumbing (MEP) systems & ELV Systems for projects, ensuring efficient operations, and driving innovation in our engineering processes."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lead and coordinate MEP activities across multiple projects, ensuring seamless integration with other engineering disciplines",
+      "Develop and implement MEP strategies to optimise performance, reduce costs, and enhance sustainability",
+      "Oversee the design, installation, and maintenance of MEP systems for various infrastructure projects",
+      "Collaborate with cross-functional teams to ensure project goals are met on time and within budget",
+      "Review budgets, schedules, and resources for MEP-related activities",
+      "Ensure compliance with local regulations, safety standards, and quality control measures",
+      "Conduct regular meetings with site team and audits to maintain high standards of MEP operations",
+      "Identify and implement innovative solutions to improve efficiency and sustainability in MEP systems",
+      "Mentor and develop Senior engineers and engineers within your team",
+      "Prepare and present technical reports and recommendations to senior management and stakeholders",
+      "Stay abreast of the latest MEP technologies and industry best practices to maintain a competitive edge"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "What do we need from you"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bachelor's degree in mechanical or electrical engineering, master's degree preferred.",
+      "Minimum 15 years of experience in MEP engineering, with a focus on large-scale project including infrastructure.",
+      "Proven record in one hospitality project as MEP Manager",
+      "Proven track record in team leadership and project management",
+      "Strong knowledge of MEP systems and their application in various types of infrastructure",
+      "Familiarity with construction and engineering standards",
+      "In-depth understanding of local MEP regulations and codes",
+      "Experience with Building Information Modeling (BIM) software",
+      "Excellent skills in MS Office Suite for reporting and data analysis",
+      "Project Management Professional (PMP) certification preferred",
+      "Strong analytical and problem-solving skills",
+      "Excellent communication and interpersonal skills",
+      "Ability to work effectively in a multicultural environment"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 20,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organization of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

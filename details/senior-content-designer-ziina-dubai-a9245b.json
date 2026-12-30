@@ -1,0 +1,91 @@
+{
+ "id": "ashby-ziina-7933e2d0-b018-4d3d-bcb8-7dc715a9245b",
+ "slug": "senior-content-designer-ziina-dubai-a9245b",
+ "title": "Senior Content Designer",
+ "employer": "Ziina",
+ "sector": "Fintech",
+ "company_slug": "ziina",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ziina.png",
+ "department": "Product",
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-05-05",
+ "apply_url": "https://jobs.ashbyhq.com/ziina/7933e2d0-b018-4d3d-bcb8-7dc715a9245b",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "The Role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We're looking for a Senior Content Designer to be the architect of Ziina's product voice — the person who shapes how we communicate at every touchpoint where language makes or breaks the experience."
+    },
+    {
+     "type": "paragraph",
+     "text": "You'll sit inside Product & Design, embedded from the moment ideas take shape, not brought in to polish copy at the end. As our first dedicated content hire, you'll set the foundation others build on: the voice, the principles, the terminology, the standards. UX writing is your primary craft, but this role demands range, moving across product copy, onboarding flows, and voice and tone guidelines, and leaning into brand and marketing writing when required."
+    },
+    {
+     "type": "paragraph",
+     "text": "This is about more than writing. It's about owning the full content lifecycle: from establishing terminology frameworks, to shipping copy that makes financial tasks feel effortless, to creating support responses that hold trust in high-stakes moments."
+    }
+   ]
+  },
+  {
+   "heading": "As a Senior Content Designer at Ziina, you will",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Own and write all in-product copy, including error states, empty states, onboarding flows, confirmation screens, transactional and lifecycle emails, push notifications, help center content, and support macros, extending to web copy and lifecycle communications when needed.",
+      "Partner closely with Product & Design teams, working in Figma to shape user flows, contribute to information architecture, and prototype content early in the design process.",
+      "Define and evolve Ziina’s voice and tone guidelines, including terminology frameworks, naming conventions, and content principles that scale across teams.",
+      "Establish and maintain a cohesive content system that ensures consistency and clarity across all product and communication surfaces.",
+      "Use A/B testing, usability insights, and conversion data to iterate on messaging and continuously improve content performance.",
+      "Support brand and marketing efforts by contributing to campaign messaging and ensuring consistency of voice across all channels.",
+      "Build and own AI-assisted content workflows, including prompt libraries and tooling that enable the team to scale high-quality content creation efficiently."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "To succeed in this role, you likely",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Have 4+ years of experience in content design, UX writing, or content strategy, ideally embedded within product or design teams at a fast-scaling company.",
+      "Have built and implemented content systems such as voice and tone guidelines, terminology frameworks, or component libraries that extend beyond your individual contributions.",
+      "Bring strong UX writing skills, with experience across a range of content types, including exposure to brand or marketing writing.",
+      "Work confidently in design tools like Figma, contributing directly to product flows, annotations, and design critiques.",
+      "Demonstrate strong product thinking and an understanding of information architecture, with the ability to identify structural and content gaps in user experiences.",
+      "Operate with high ownership and organization, managing competing priorities while delivering quality work on time.",
+      "Are comfortable using data and research to inform content decisions and improve user outcomes.",
+      "Are based in, or open to relocating to the UAE"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What would amaze us",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "You’ve been the first or early content hire and have built a content function or system from scratch.",
+      "You’ve worked on fintech, payments, or other high-trust products where clarity and tone are critical.",
+      "You’ve demonstrated measurable impact through content decisions, backed by experimentation or user insights.",
+      "You’ve developed scalable AI-assisted content workflows or tooling that improved team efficiency.",
+      "You bring a strong portfolio that showcases product copy in context, along with the thinking, systems, and data behind your decisions."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "A portfolio is required. We want to see product copy in context, not just the final words, but the thinking behind them. Show us a content system or set of guidelines you've built, and at least one example where your writing decisions were shaped by user research or data."
+    }
+   ]
+  }
+ ]
+}

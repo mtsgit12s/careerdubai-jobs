@@ -1,0 +1,101 @@
+{
+ "id": "ashby-ziina-b52d240f-2ccb-4aea-800b-623e9ca8ae09",
+ "slug": "backend-engineer-payments-platform-ziina-dubai-a8ae09",
+ "title": "Backend Engineer, Payments Platform",
+ "employer": "Ziina",
+ "sector": "Fintech",
+ "company_slug": "ziina",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ziina.png",
+ "department": "Engineering",
+ "seniority": "Associate",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-08-12",
+ "apply_url": "https://jobs.ashbyhq.com/ziina/b52d240f-2ccb-4aea-800b-623e9ca8ae09",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Ziina is looking for a Backend Engineer to join our team. We laid a strong foundation upon which we’ve shipped our product. We are looking for someone to help us build out innovative new features, prepare our technology to scale, and help shape our engineering organization to be the kind of place that bright minds from across the region and the world aspire to work for."
+    },
+    {
+     "type": "paragraph",
+     "text": "As our team is small, our ideal candidate is a creative thinker excited to solve hard problems and to build something from the ground up. They can move quickly, clearly articulate tradeoffs, and have the judgement to own features independently. They are obsessive about delivering great, high quality products to our users. We are ambitious and excited to build big things, and we’d love to bring on someone who is as well. In short, we are looking for owners."
+    }
+   ]
+  },
+  {
+   "heading": "As a Backend Engineer at Ziina you will",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Collaborate with world-class product, design, operations, and engineering teams to determine which features and solutions will deliver the most value for the business and the best experience for our users",
+      "Own and ship end-to-end reliable, scalable, and maintainable software that will keep our users’ funds safe and stand the test of time. You will take features from design, to implementation, to polish, to shipping, to monitoring and measuring progress",
+      "Design and build a cloud-native platform while leveraging the main features for monitoring, observability, security, scalability, elasticity, and testing",
+      "Improve CI/CD workflows to reduce time-to-market for new features",
+      "Help shape our engineering culture by introducing good practices and methods of knowledge-sharing"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Key skills and characteristics",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Be an owner and a team player",
+      "Be curious and eager to grow",
+      "Be able to define and effectively communicate technical and design requirements",
+      "Be able to write clean, high-quality, testable, reusable, and well-documented code",
+      "Possess strong data-driven thinking and customer focus",
+      "Possess excellent communication skills and a desire to collaborate",
+      "Live in, or be willing to relocate to the UAE"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What would amaze us",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "3+ years developing software",
+      "Experience working on systems that handle money",
+      "Experience with Node.js, GraphQL, Postgres, ElasticSearch, or Kafka",
+      "Experience shipping and maintaining complex backends"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Our tech stack",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We’ve built a modular architecture with the principles of reliability, scalability, and maintainability in mind. Our current stack is:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Typescript, Node.js and Nest.js for our main application’s backend",
+      "Swift/SwiftUI for our iOS app, Kotlin for our Android app",
+      "Next.js, React and Typescript for our web applications",
+      "GraphQL Federation for our client-facing APIs and Kafka for our inter-service communication",
+      "PostgresSQL for consistent and durable storage, Redis for quick fetching, Elasticsearch for quick searching",
+      "AWS for hosting our cloud infrastructure and Kubernetes for orchestrating our workloads",
+      "Terraform for IaC",
+      "Github Actions for CI/CD"
+     ]
+    }
+   ]
+  }
+ ]
+}

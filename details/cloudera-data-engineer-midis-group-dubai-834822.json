@@ -1,0 +1,89 @@
+{
+ "id": "sap-careers.midisgroup.com-/job/Dubai-Cloudera-Data-Engineer/732834822/",
+ "slug": "cloudera-data-engineer-midis-group-dubai-834822",
+ "title": "Cloudera Data Engineer",
+ "employer": "Midis Group",
+ "sector": "Technology",
+ "company_slug": "midis-group",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/midis-group.png",
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-28",
+ "apply_url": "https://careers.midisgroup.com/job/Dubai-Cloudera-Data-Engineer/732834822/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Job Scope",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking an experienced Cloudera Data Engineer with strong hands-on expertise in Cloudera CDP, Hadoop, Spark, Hive, and HDFS. The ideal candidate will be responsible for building and maintaining big data pipelines, optimizing data workflows, and supporting production environments to ensure reliability and performance."
+    }
+   ]
+  },
+  {
+   "heading": "Main Duties and Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Design, build, and maintain big data pipelines using Cloudera CDP components.",
+      "Develop and optimize ETL/ELT workflows using Spark, Hive, and Hadoop ecosystems.",
+      "Manage and maintain HDFS storage, ensuring high availability and performance.",
+      "Perform production support activities, including issue resolution, monitoring, and performance tuning.",
+      "Work with data scientists, analysts, and other engineering teams to support data-driven initiatives.",
+      "Ensure data governance, security, and compliance across big data environments.",
+      "Troubleshoot cluster-level issues related to resource utilization, scheduling, and configuration.",
+      "Participate in solution design, architecture discussions, and technical documentation."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Position Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Strong hands-on experience with Cloudera CDP.",
+      "Proficiency in Hadoop ecosystem: HDFS, YARN, MapReduce, Hive, Impala.",
+      "Strong experience working with Apache Spark (PySpark or Scala preferred).",
+      "Solid understanding of distributed systems and big data architecture.",
+      "Experience with production support and troubleshooting in big data environments.",
+      "Strong SQL skills and experience optimizing large-scale queries.",
+      "Familiarity with Linux, shell scripting, and automation tools.",
+      "Experience with version control (Git) and CI/CD workflows is a plus."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Education",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Bachelor's degree in Computer Science or any other related field"
+    }
+   ]
+  },
+  {
+   "heading": "Experience",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Experience with cloud platforms (AWS, Azure, GCP) for big data workloads.",
+      "Exposure to Kafka, NiFi, Oozie, or similar data orchestration tools.",
+      "Knowledge of Docker, Kubernetes, or containerized environments.",
+      "Understanding of security, encryption, and data governance concepts.",
+      "#LI-GA2"
+     ]
+    }
+   ]
+  }
+ ]
+}

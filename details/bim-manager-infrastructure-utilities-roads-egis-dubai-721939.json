@@ -1,0 +1,110 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000156721939",
+ "slug": "bim-manager-infrastructure-utilities-roads-egis-dubai-721939",
+ "title": "BIM Manager - Infrastructure (Utilities & Roads)",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-10-21",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000156721939",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking an experienced BIM Manager with strong, direct experience working on infrastructure projects (roads, utilities, rail, and bridges) to join our team. This role focuses on wet and dry utilities and roadway design and requires extensive expertise in Civil 3D, Navisworks, Autodesk Construction Cloud (ACC), and Dynamo (Civil 3D nodes)."
+    },
+    {
+     "type": "paragraph",
+     "text": "The BIM Manager will provide technical support to the infrastructure modelling team, lead coordination meetings, perform clash detection, and develop Dynamo automation scripts to enhance project efficiency. The role also covers the development and implementation of BIM Execution Plans, information delivery plans, and Common Data Environment (CDE) governance, ensuring that project information is managed consistently from design through handover."
+    },
+    {
+     "type": "paragraph",
+     "text": "As part of the role, the successful candidate will be required to regularly review and improve BIM delivery workflows and stay up to date with industry innovations and best practices to maximise project delivery efficiency."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Digital delivery and standards"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Develop and maintain BIM Execution Plans (BEP), EIR responses, and MIDP/TIDP in line with ISO 19650 and project requirements.",
+      "Set up and manage the CDE in ACC, including folder structures, permissions, naming conventions, and approval workflows.",
+      "Define and monitor model quality standards, including LOD/LOIN, model checking, and audit routines.",
+      "Ensure compliance with client and authority requirements (e.g., Dubai Municipality, RTA) for BIM deliverables and information exchange."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Leadership"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lead and mentor the infrastructure modelling team, providing day-to-day technical guidance and support.",
+      "Develop and deliver training on BIM standards, tools, and workflows.",
+      "Develop, maintain, and roll out BIM standards, templates, and best practices across projects.",
+      "Act as the main BIM point of contact for clients, authorities, and project stakeholders.",
+      "Lead coordination meetings and model review sessions across disciplines."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Minimum of 10 years of professional experience, with proven expertise in delivering infrastructure projects using BIM in accordance with ISO 19650 standards.",
+      "Advanced knowledge of Civil 3D and Navisworks.",
+      "Strong expertise in ACC and understanding of its processes.",
+      "Proficient in Dynamo for Civil 3D, including developing scripts for automation and process improvements.",
+      "Proven ability to lead coordination meetings, manage interdisciplinary teams, and facilitate model review sessions.",
+      "Strong verbal and written communication skills to effectively convey technical information and collaborate across teams."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Additional information",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Relevant Autodesk certifications (e.g., Civil 3D, Navisworks).",
+      "Background in large-scale infrastructure projects, including utilities and road design."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

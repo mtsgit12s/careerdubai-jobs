@@ -1,0 +1,88 @@
+{
+ "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Full-Stack-Web-Developer-Node_js%2C-AngularReact_js/1381702755/",
+ "slug": "senior-full-stack-web-developer-node-js-angular-react-js-hcltech-dubai-702755",
+ "title": "Senior Full-Stack Web Developer - Node.js, Angular/React.js",
+ "employer": "HCLTech",
+ "sector": "Technology",
+ "company_slug": "hcltech",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/hcltech.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": null,
+ "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Full-Stack-Web-Developer-Node_js%2C-AngularReact_js/1381702755/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "Job Summary",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "As a Senior React.js Developer, you will play a pivotal role in designing and developing high-quality web applications that meet client requirements. Your expertise in React.js, along with your ability to troubleshoot and enhance existing functionality, will ensure the delivery of robust solutions while adhering to time, quality, and cost standards. You will collaborate closely with technical teams and clients, providing insights and support to drive project success."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Maintain And Enhance Existing Web Applications By Troubleshooting Bugs And Resolving Ad-Hoc Requests Using React.Js And Node.Js, Ensuring High-Quality Outputs And Adherence To Client Specifications."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Provide Proactive Client Support By Preparing Data And Information For Reporting, Resolving Tickets, And Monitoring Requirements To Ensure Timely Delivery Of Assigned Tasks While Upholding Defined Quality Standards."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Develop And Document Enhancement Proposals That Align With Cmmi Practices And Client Requirements, Ensuring Clear Communication Of Technical Specifications And Implementation Plans."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Offer Technical Guidance And Mentorship To Junior Developers By Sharing Best Practices In React.Js And Fostering A Collaborative Development Environment."
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Collaborate With Customers And Internal Teams To Gather Detailed Requirements For Development Purposes, Ensuring That All Project Specifications Are Thoroughly Understood And Addressed."
+    }
+   ]
+  },
+  {
+   "heading": "Skill Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Strong Understanding Of React.Js, Javascript, And Web Development Principles."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Familiarity With Node.Js And Restful Web Services For Backend Integration."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Basic Knowledge Of Html And Css For Front-End Development."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Experience In Documenting Processes And Requirements In Compliance With Cmmi Standards."
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Good Understanding Of Agile Methodologies And Software Development Life Cycle."
+    }
+   ]
+  },
+  {
+   "heading": "Other Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Optional But Valuable Certifications: React.Js Certification, Javascript Developer Certification, Or Relevant Web Development Certifications."
+    }
+   ]
+  }
+ ]
+}

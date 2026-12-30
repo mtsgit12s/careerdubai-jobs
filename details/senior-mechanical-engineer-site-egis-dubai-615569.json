@@ -1,0 +1,80 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000163615569",
+ "slug": "senior-mechanical-engineer-site-egis-dubai-615569",
+ "title": "Senior Mechanical Engineer - Site",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-11-25",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000163615569",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking an experienced Senior Mechanical Engineer - Site to join our team in Dubai, United Arab Emirates. In this pivotal role, you will oversee mechanical engineering operations on-site, ensuring the successful execution of projects while maintaining the highest standards of quality, safety, and efficiency. As a senior-level professional, you will provide technical leadership, coordinate with cross-functional teams, and drive continuous improvement across all mechanical systems and operations."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Supervise and coordinate mechanical engineering activities on-site, ensuring compliance with project specifications, timelines, and budget requirements",
+      "Conduct detailed mechanical design analysis and prepare technical documentation, including drawings, calculations, and specifications using CAD software",
+      "Inspect, test, and troubleshoot mechanical equipment and systems to identify issues and implement corrective actions",
+      "Manage vendor relationships and coordinate procurement of mechanical components and equipment",
+      "Lead and mentor junior engineering staff, providing technical guidance and performance feedback",
+      "Ensure adherence to safety regulations, industry standards (ISO, ASME), and company policies across all site operations",
+      "Collaborate with project managers, contractors, and stakeholders to resolve technical challenges and optimize project delivery",
+      "Prepare comprehensive technical reports, progress updates, and performance metrics for management review",
+      "Conduct site inspections and quality assurance checks to verify workmanship and material compliance",
+      "Develop and implement preventive maintenance programs for mechanical systems and equipment"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "15+ years of professional experience in mechanical engineering, with at least 5 years in site-based consultancy site supervision field engineering roles",
+      "Proven expertise in mechanical design, analysis, and CAD software (AutoCAD, SolidWorks, CATIA, or equivalent)",
+      "Strong knowledge of mechanical systems, HVAC, piping, and pressure vessel design",
+      "Demonstrated experience in project management and site supervision on industrial or construction projects",
+      "Proficiency in technical documentation, report writing, and data analysis",
+      "Solid understanding of safety standards, building codes, and regulatory compliance requirements",
+      "Excellent problem-solving skills with the ability to analyze complex technical issues and implement effective solutions",
+      "Strong organizational and time management abilities with attention to detail",
+      "Leadership experience with the ability to manage and mentor technical teams",
+      "Familiarity with maintenance management systems and equipment lifecycle management",
+      "Preferred: Experience with budget management, vendor negotiation, and cost optimization",
+      "Preferred: Knowledge of local UAE regulations and construction standards",
+      "Strong communication skills in English; additional language proficiency is a plus"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 20,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organization of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

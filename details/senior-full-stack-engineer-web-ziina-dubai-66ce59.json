@@ -1,0 +1,106 @@
+{
+ "id": "ashby-ziina-e1f0f84a-2867-45a6-967d-44462c66ce59",
+ "slug": "senior-full-stack-engineer-web-ziina-dubai-66ce59",
+ "title": "Senior Full-Stack Engineer (Web)",
+ "employer": "Ziina",
+ "sector": "Fintech",
+ "company_slug": "ziina",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ziina.png",
+ "department": "Engineering",
+ "seniority": "Mid-management",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2025-10-28",
+ "apply_url": "https://jobs.ashbyhq.com/ziina/e1f0f84a-2867-45a6-967d-44462c66ce59",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "The Role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Ziina is looking for a Senior Full-Stack Engineer (Web) to join our team. We have laid a strong foundation upon which we've shipped our product. We are looking for someone to help us build engaging new features who is obsessive about delivering high quality products and can shape our engineering organization to be the kind of place that bright young minds from across the region aspire to work for."
+    },
+    {
+     "type": "paragraph",
+     "text": "As our team is small, our ideal candidate is a creative thinker excited to solve hard problems to build something from the ground up. They can move quickly, clearly articulate tradeoffs, and have the judgement to own features independently. They are obsessive about delivering great, high quality products to our users. We are ambitious and excited to build big things, and we’d love to bring on someone who is as well."
+    }
+   ]
+  },
+  {
+   "heading": "As a Full-Stack engineer at Ziina you will",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Collaborate with world-class product, design, operations, and engineering teams to determine which features and solutions will deliver the most value for the business and the best experience for our users.",
+      "Own, develop, and deliver end-to-end feature implementations spanning both the frontend and backend, with primary ownership of our web apps and working knowledge of the backend services it depends on. You will take features from design, to implementation, to polish, to shipping, to monitoring and measuring progress.",
+      "Actively participate in design discussions and collaborate with the product team to ensure web interfaces are user-friendly, intuitive, performant, and accessible, while integrating effectively with backend services and GraphQL APIs.",
+      "Review code and continuously level up by collaborating with other engineers on the team.",
+      "Help shape our engineering culture by introducing best practices, tools, and methods of knowledge-sharing for building best-in-class products."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "To succeed in this role, you likely",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Have 5+ years of full-stack development experience, with deeper expertise on the web/frontend side.",
+      "Demonstrate high integrity and a team-first mindset.",
+      "Take ownership and show initiative, with a strong bias toward action.",
+      "Thrive in bringing clarity and structure to ambiguous problems.",
+      "Are curious, proactive, and eager to learn and grow.",
+      "Communicate clearly and collaborate effectively across teams.",
+      "Can define and articulate technical and design requirements.",
+      "Write clean, high-quality, testable, and well-documented code.",
+      "Think analytically, with strong data-driven decision-making and customer focus.",
+      "Are based in, or open to relocating to, the UAE"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What would amaze us",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Deep proficiency with React, Next.js, and TypeScript, and comfort working in Node.js/Nest.js on the backend when a feature calls for it.",
+      "Strong eye for UI/UX craft — interaction design, performance (Core Web Vitals), accessibility, and cross-browser/device consistency.",
+      "Experience consuming and shaping GraphQL APIs (ideally with a Federation setup) from the client side.",
+      "Experience with relational databases like PostgreSQL, and comfort reading/writing backend logic when a feature requires it.",
+      "Strong understanding of RESTful/GraphQL APIs, web servers, application architecture, and deployment strategies.",
+      "A solid grasp of version control tools, preferably Git."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Our tech stack",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We’ve built a modular architecture with the principles of reliability, scalability, and maintainability in mind. Our current stack is:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Typescript, Node.js and Nest.js for our main application’s backend.",
+      "Swift/SwiftUI for our iOS app, Kotlin for our Android app.",
+      "Next.js, React and Typescript for our web applications.",
+      "GraphQL Federation for our client-facing APIs and Kafka for our inter-service communication.",
+      "PostgresSQL for consistent and durable storage, Redis for quick fetching, Elasticsearch for quick searching.",
+      "AWS for hosting our cloud infrastructure and Kubernetes for orchestrating our workloads.",
+      "Terraform for IaC",
+      "Github Actions for CI/CD."
+     ]
+    }
+   ]
+  }
+ ]
+}

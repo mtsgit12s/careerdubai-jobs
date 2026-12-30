@@ -1,0 +1,106 @@
+{
+ "id": "greenhouse-bybit-5019167101",
+ "slug": "security-operations-engineer-bybit-dubai-167101",
+ "title": "Security Operations Engineer",
+ "employer": "Bybit",
+ "sector": "Fintech",
+ "company_slug": "bybit",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/bybit.png",
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-11-15",
+ "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About Us",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance."
+    },
+    {
+     "type": "paragraph",
+     "text": "Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution."
+    },
+    {
+     "type": "paragraph",
+     "text": "Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services."
+    }
+   ]
+  },
+  {
+   "heading": "The Role",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Manage vulnerabilities across enterprise IT infrastructure and applications.",
+      "Drive vulnerability assessment, prioritization, and remediation.",
+      "Establish security baselines and ensure configuration compliance.",
+      "Strengthen email and workplace collaboration security.",
+      "Support security incident response and risk reduction."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Manage vulnerability scanning and day-to-day vulnerability management across all IT assets, including hosts, middleware, containers, and web applications.",
+      "Assess and prioritize vulnerabilities, drive remediation by business teams within agreed SLAs, and coordinate urgent responses to high-severity vulnerabilities and vulnerabilities actively exploited in the wild.",
+      "Establish an end-to-end vulnerability remediation process, produce regular operational reports, and continuously reduce outstanding risk exposure.",
+      "Define and implement security baselines for hosts, containers, and cloud platforms in line with CIS Benchmarks, and develop automated compliance checks.",
+      "Regularly scan for configuration drift and drive remediation. Support compliance audits by providing key metrics, including security baseline coverage.",
+      "Manage enterprise email security operations, including anti-phishing, anti-spam, email gateway policy management, and phishing incident response.",
+      "Implement security controls for instant messaging and other workplace collaboration platforms. Identify and address risks such as anomalous account activity, data leakage, and social engineering attacks.",
+      "Contribute to security awareness training and phishing simulation exercises to strengthen security awareness across the organization.",
+      "Participate in security incident investigations and response, supporting root cause analysis and remediation."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "At least two years of experience in information security, with hands-on experience in vulnerability management, security baseline hardening, or workplace IT security.",
+      "Familiarity with vulnerability scanning tools such as Nessus, Qualys, and Nuclei, and an understanding of CVSS scoring and vulnerability prioritization methods.",
+      "Knowledge of CIS Benchmarks, with practical experience hardening Linux/Windows systems or cloud environments.",
+      "Familiarity with email security mechanisms, including SPF, DKIM, and DMARC, as well as leading email security gateway solutions.",
+      "Working proficiency in Python or shell scripting, with the ability to develop scripts that automate security operations.",
+      "Experience with compliance frameworks such as PCI DSS and ISO 27001 in the financial services or cryptocurrency industry is preferred."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why Join Us",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "At Bybit, we are committed to fostering a supportive and enriching work environment. Our benefits include:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Study Growth Fund: We support your professional development and continuous learning.",
+      "Internal Events: Participate in regular team-building activities, workshops, and events designed to promote collaboration and innovation.",
+      "Global Collaboration: Be part of a diverse, international team, working alongside colleagues from around the world.",
+      "Career Advancement: Access opportunities for growth and advancement within a rapidly expanding global company.",
+      "Internal Mobility: Grow with us- Your long-term development is important to us. We offer internal job opportunities to help build your career path."
+     ]
+    }
+   ]
+  }
+ ]
+}

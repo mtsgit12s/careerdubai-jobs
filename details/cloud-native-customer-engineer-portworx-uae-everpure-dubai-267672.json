@@ -1,0 +1,247 @@
+{
+ "id": "greenhouse-purestorage-8267672",
+ "slug": "cloud-native-customer-engineer-portworx-uae-everpure-dubai-267672",
+ "title": "Cloud Native Customer Engineer, Portworx (UAE)",
+ "employer": "Everpure",
+ "sector": "Technology",
+ "company_slug": "everpure",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/everpure.png",
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-10-16",
+ "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8267672",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem."
+    },
+    {
+     "type": "paragraph",
+     "text": "This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us."
+    }
+   ]
+  },
+  {
+   "heading": "THE ROLE",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Everpure is scaling its Cloud Native / Portworx (PX) service business across EMEA, and we are looking for an experienced Cloud Native Customer Engineer to support delivery and ongoing operations for our growing base of Portworx customers in the METCA region and across EMEA."
+    },
+    {
+     "type": "paragraph",
+     "text": "Based in the Dubai, you will be the primary hands-on technical resource embedded with customers and delivery teams for Portworx Enterprise, PX-Backup, PX-DR, and modern virtualization (KubeVirt) engagements — supporting everything from design workshops and deployment through day-2 operations and break/fix support. You will work closely with Delivery Architects, Solution Architects, Project Managers, and Everpure's Certified Delivery Partner (CDP) ecosystem to ensure customers get maximum value from their Portworx investment."
+    },
+    {
+     "type": "paragraph",
+     "text": "This is a proactive, customer-facing, problem-solving role for someone who is comfortable working directly in customer production Kubernetes environments, mastering containerisation and DevOps practices, and troubleshooting complex, mission-critical infrastructure under pressure."
+    }
+   ]
+  },
+  {
+   "heading": "WHY THIS ROLE",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Cloud Native / Portworx is one of Everpure's fastest-growing service lines in EMEA, underpinning our broader Enterprise Data Cloud and Cloud & App Modernization strategy. This role offers the opportunity to work hands-on with cutting-edge Kubernetes and cloud-native storage technology for enterprise customers across EMEA, alongside a regional bench of Delivery Architects, Solution Architects, and a growing network of Certified Delivery Partners."
+    }
+   ]
+  },
+  {
+   "heading": "Design and Architecture Support",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Partner with Portworx Delivery/Solution Architects to support design and architecture workshops, gathering customer technical requirements and documenting the as-is technical environment",
+      "Identify key customer integration points with Kubernetes, storage, and backup solutions",
+      "Assist in documenting design decisions, including storage/backup workflows, high availability and disaster recovery configurations, scalability plans, and networking/security considerations",
+      "Understand prospects' and customers' technical needs related to their Cloud Native Kubernetes deployments and translate them into actionable implementation plans"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Deployment and Operations",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Design, install, configure, and maintain Kubernetes clusters and Portworx-based solutions using best practices, Kubernetes manifests, and Helm charts",
+      "Deploy and operate Portworx solutions (Enterprise, PX-Backup, PX-DR) across customer Kubernetes environments (OpenShift, Rancher, VKS, or other orchestrators), on-prem and in the cloud",
+      "Ensure Portworx is correctly configured against underlying storage platforms (FlashArray, FlashBlade, or other equivalent storage layers) and optimized for performance, scale, and reliability",
+      "Lead API/microservices solution deployment and day-2 operations, including monitoring via Prometheus/Grafana/other Observability and alerting best practices",
+      "Support CI/CD pipelines and Infrastructure-as-Code workflows (Jenkins, GitOps, Terraform, Ansible, Chef, Puppet) relevant to Portworx delivery"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Customer Support and Enablement",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Act as the initial point of contact for Portworx support case (break/fix) inquiries and Request for Enhancement (RFE) requests within the account/region",
+      "Collaborate with Portworx Support and Product Engineering teams to provide an excellent customer experience and drive timely issue resolution",
+      "Support customers through validation and testing of changes prior to production implementation, remediating issues identified during testing",
+      "Provide knowledge transfer and training sessions to customer teams to support ongoing Portworx operations",
+      "Maintain clear, ongoing communication with customer stakeholders and the Everpure delivery team on project status, risks, and outcomes"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Delivery and Collaboration",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Work within Everpure's Advanced Services delivery methodology, supporting Delivery/Solution Architects and Project Managers through the full engagement lifecycle",
+      "Collaborate with Certified Delivery Partners and customer/vendor teams (e.g., system integrators, platform teams) as part of a coordinated delivery effort",
+      "Contribute field experience back into repeatable procedures, runbooks, and templates to standardize delivery and improve quality across engagements"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Experience",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "10+ years of hands-on experience deploying and troubleshooting production Kubernetes environments; experience building and operating containerised solutions",
+      "Proven experience with DevOps practices and a strong understanding of the cloud-native technology landscape",
+      "Experience supporting enterprise customers directly, including comfort working on customer sites/production environments and communicating technical progress clearly"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Technical Skills",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "In-depth experience deploying, configuring, and troubleshooting Kubernetes environments; proficiency with at least one of OpenShift, Rancher, Mirantis, or other orchestrators",
+      "Familiarity with other container orchestration platforms.",
+      "Linux system administration experience (RHEL, SLES, Debian, Ubuntu)",
+      "Networking fundamentals (TCP/IP, DNS, load balancing)",
+      "Software-defined storage concepts (NFS, Block, iSCSI) and understanding of open-source databases/modern data platforms supporting highly available business applications",
+      "CI/CD experience (Jenkins, GitOps, Argo, Airflow) and Configuration Management/Infrastructure-as-Code tooling (Terraform, Chef, Puppet, or Ansible)",
+      "Working knowledge of cloud IaaS environments such as AWS, Azure, and Google Cloud Platform",
+      "Familiarity with backup, disaster recovery, and object storage management in cloud and on-prem environments",
+      "Bachelor's Degree in Computer Science, Engineering, Mathematics, a related field, or equivalent experience"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Desirable Additional Skills and Certifications",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Certified Kubernetes Administrator (CKA) and/or CKAD qualification, or equivalent hands-on experience",
+      "Scripting skills (Bash, Python, Ruby)",
+      "Virtualisation technologies (KVM, VMware) and version control systems (Git, SVN)",
+      "Monitoring and logging tooling (Prometheus, Grafana, ELK)",
+      "Security fundamentals (SSL/TLS, Kubernetes Secrets, RBAC)",
+      "Experience with the OpenStorage SDK (REST and gRPC interfaces)",
+      "Experience with HA deployments for modern scale-out databases and data processing solutions (Cassandra, PostgreSQL, MySQL, MongoDB, Kafka, Elasticsearch)",
+      "Cloud or Portworx-related certifications (e.g., AWS Certified DevOps Engineer, Pure Certified Portworx Enterprise Professional)"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Soft Skills",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Attention to detail and strong troubleshooting discipline in complex, high-pressure environments",
+      "Comfortable consulting on customer sites related to complex solutions",
+      "Strong, clear communication skills with both technical and business stakeholders",
+      "Adaptability and a proactive, collaborative approach to problem-solving"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Logistics",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Must already be based and eligible to work in the Dubai or Abu Dhabi; with a willingness to travel to customer sites across EMEA and Everpure offices where needed which can be 30% of the time or more, where needed.",
+      "Contract engagement, with scope and duration aligned to Everpure's Portworx EMEA delivery roadmap"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "#LI-ONSITE"
+    }
+   ]
+  },
+  {
+   "heading": "WHAT YOU CAN EXPECT FROM US",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Innovation: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.",
+      "Growth: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!",
+      "Team: We build each other up and set aside ego for the greater good."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out http://benefits.everpuredata.com/ for more information."
+    }
+   ]
+  },
+  {
+   "heading": "ACCOMMODATIONS AND ACCESSIBILITY",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at TA-Ops@purestorage.com if you’re invited to an interview."
+    }
+   ]
+  },
+  {
+   "heading": "OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership."
+    },
+    {
+     "type": "paragraph",
+     "text": "Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire."
+    },
+    {
+     "type": "paragraph",
+     "text": "Join us and bring your best."
+    },
+    {
+     "type": "paragraph",
+     "text": "Bring your bold."
+    },
+    {
+     "type": "paragraph",
+     "text": "Pure and simple."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "smartrecruiters-EgisGroup-744000097652645",
+ "slug": "resident-engineer-site-egis-dubai-652645",
+ "title": "Resident Engineer - Site",
+ "employer": "Egis",
+ "sector": "Engineering & Construction",
+ "company_slug": "egis",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
+ "department": null,
+ "seniority": "Associate",
+ "employment_type": "Full-time",
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2025-12-09",
+ "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000097652645",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T07:38:51+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "We are seeking a highly skilled and experienced Senior Resident Engineer to join our team in Dubai, United Arab Emirates. As a key member of our building construction management team, you will be responsible for overseeing and managing all aspects of on-site engineering activities for large-scale construction project."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lead and coordinate all on-site engineering activities, ensuring adherence to project specifications, quality standards, and safety regulations",
+      "Collaborate with project managers, contractors, and stakeholders to resolve technical issues and maintain project timelines",
+      "Review and approve construction methodologies, work plans, and technical submittals",
+      "Conduct regular site inspections and quality control checks to ensure compliance with design specifications and local building codes",
+      "Manage and mentor junior engineers and technical staff on-site",
+      "Prepare and present detailed progress reports, identifying potential risks and proposing mitigation strategies",
+      "Liaise with local authorities and regulatory bodies to obtain necessary permits and approvals",
+      "Implement and maintain robust safety protocols to ensure a safe working environment",
+      "Analyze and optimize construction processes to improve efficiency and cost-effectiveness"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor's degree in Civil Engineering or a related field",
+      "Minimum 15 years of experience as Resident Engineer/Senior Resident Engineer, with a focus on large-scale projects. Minimum total years of experience is 20 years.",
+      "Professional Engineering (PE) license preferred or any equivalent.",
+      "Contract management and oversight practiciing skills is a must.",
+      "Project Management Professional (PMP) certification preferred.",
+      "Extensive knowledge of construction methodologies, quality control processes, and safety regulations",
+      "Proficiency in AutoCAD or similar design software and Microsoft Office Suite",
+      "Strong project management skills with a proven track record of delivering projects on time and within budget",
+      "In-depth understanding of the construction industry and local building codes in Dubai, UAE",
+      "Familiarity with UAE construction standards and practices",
+      "Excellent analytical and problem-solving skills with keen attention to detail",
+      "Strong leadership and communication abilities, with experience in managing and mentoring teams",
+      "Ability to work effectively under pressure and adapt to changing project requirements",
+      "Fluency in English; knowledge of Arabic is a plus"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "About the company",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Egis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world."
+    },
+    {
+     "type": "paragraph",
+     "text": "With 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers."
+    }
+   ]
+  }
+ ]
+}

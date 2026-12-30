@@ -197,7 +197,8 @@
   "sector": "Technology",
   "website": "https://www.celonis.com",
   "logo": null,
-  "about": "Process mining and process intelligence software company."
+  "about": "Process mining and process intelligence software company.",
+  "logo_tried": true
  },
  {
   "system": "lever",
@@ -509,7 +510,8 @@
   "website": "https://www.enoc.com",
   "logo": null,
   "about": "Dubai's integrated energy group.",
-  "added": "2026-12-30"
+  "added": "2026-12-30",
+  "logo_tried": true
  },
  {
   "system": "sap",
@@ -740,7 +742,8 @@
   "website": "https://www.dpworld.com",
   "logo": null,
   "about": "Global ports and logistics company based in Dubai.",
-  "added": "2026-12-30"
+  "added": "2026-12-30",
+  "logo_tried": true
  },
  {
   "system": "oracle",
@@ -774,7 +777,8 @@
   "website": "https://www.marriott.com",
   "logo": null,
   "about": "Global hotel company.",
-  "added": "2026-12-30"
+  "added": "2026-12-30",
+  "logo_tried": true
  },
  {
   "system": "greenhouse",
