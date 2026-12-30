@@ -337,6 +337,14 @@
    "employers_added": [],
    "searched": true,
    "listed": 325
+  },
+  "2026-12-31": {
+   "new": [
+    "smartrecruiters-EgisGroup-744000163966139"
+   ],
+   "closed": {},
+   "employers_added": [],
+   "listed": 326
   }
  },
  "first": {
@@ -621,6 +629,7 @@
   "smartrecruiters-EgisGroup-744000159601323": "2026-11-04",
   "smartrecruiters-EgisGroup-744000161238977": "2026-11-12",
   "smartrecruiters-EgisGroup-744000163615569": "2026-11-25",
+  "smartrecruiters-EgisGroup-744000163966139": "2026-11-27",
   "smartrecruiters-EgisGroup-744000165706454": "2026-12-07",
   "smartrecruiters-EgisGroup-744000165746925": "2026-12-07",
   "smartrecruiters-EgisGroup-744000165964419": "2026-12-08",
