@@ -324,12 +324,19 @@
     "teamtailor-qashio-8860894",
     "teamtailor-qashio-8938263",
     "teamtailor-qashio-8951207",
-    "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Senior-Account-Executive-Data-Foundation--_JR366736"
+    "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Senior-Account-Executive-Data-Foundation--_JR366736",
+    "sap-careers.hcltech.com-/job/Dubai-Senior-Test-Specialist/1382502855/",
+    "smartrecruiters-AECOM2-744000169362370",
+    "smartrecruiters-AECOM2-744000169364921",
+    "smartrecruiters-AECOM2-744000169367629"
    ],
-   "closed": {},
+   "closed": {
+    "smartrecruiters-EgisGroup-744000159601323": "no longer active on smartrecruiters",
+    "smartrecruiters-EgisGroup-744000167091269": "no longer active on smartrecruiters"
+   },
    "employers_added": [],
    "searched": true,
-   "listed": 323
+   "listed": 325
   }
  },
  "first": {
@@ -467,6 +474,7 @@
   "sap-careers.hcltech.com-/job/Dubai-Senior-Technical-Lead-Java%2C-Microservices%2C-React_js/1382381255/": null,
   "sap-careers.hcltech.com-/job/Dubai-Senior-Technical-Lead/1366959355/": null,
   "sap-careers.hcltech.com-/job/Dubai-Senior-Technical-Specialist/1380686455/": null,
+  "sap-careers.hcltech.com-/job/Dubai-Senior-Test-Specialist/1382502855/": null,
   "sap-careers.mediclinic.com-/MiddleEast/job/Bourn-Hall-Dubai-Case-Manager-IVF-Duba/1444149333/": "2026-12-05",
   "sap-careers.midisgroup.com-/job/Dubai-Account-Manager/732763422/": "2026-12-23",
   "sap-careers.midisgroup.com-/job/Dubai-Channel-Manager/733511522/": "2026-12-25",
@@ -536,6 +544,9 @@
   "smartrecruiters-AECOM2-744000166135995": "2026-12-09",
   "smartrecruiters-AECOM2-744000168205580": "2026-12-21",
   "smartrecruiters-AECOM2-744000169226950": "2026-12-29",
+  "smartrecruiters-AECOM2-744000169362370": "2026-12-30",
+  "smartrecruiters-AECOM2-744000169364921": "2026-12-30",
+  "smartrecruiters-AECOM2-744000169367629": "2026-12-30",
   "smartrecruiters-AbbVie-3743990017556416": "2026-12-21",
   "smartrecruiters-AbbVie-3743990017556445": "2026-12-21",
   "smartrecruiters-AccorCorpo-744000157091111": "2026-10-22",

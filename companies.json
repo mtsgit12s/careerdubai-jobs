@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:38:51+00:00",
+ "updated": "2026-12-30T17:03:40+00:00",
  "count": 74,
  "companies": [
   {
@@ -27,7 +27,7 @@
    "about": "Global infrastructure consulting firm that designs and manages buildings, transport, water and energy projects.",
    "website": "https://aecom.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/aecom.png",
-   "open_roles": 8
+   "open_roles": 11
   },
   {
    "slug": "aesg",
@@ -261,7 +261,7 @@
    "about": "International consulting, engineering and operating group working on transport, buildings and cities.",
    "website": "https://www.egis-group.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/egis.png",
-   "open_roles": 30
+   "open_roles": 28
   },
   {
    "slug": "emirates-global-aluminium",
@@ -342,7 +342,7 @@
    "about": "Global technology services company.",
    "website": "https://www.hcltech.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/hcltech.png",
-   "open_roles": 8
+   "open_roles": 9
   },
   {
    "slug": "ifs",

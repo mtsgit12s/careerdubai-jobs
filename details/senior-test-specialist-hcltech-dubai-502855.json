@@ -1,0 +1,83 @@
+{
+ "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Test-Specialist/1382502855/",
+ "slug": "senior-test-specialist-hcltech-dubai-502855",
+ "title": "Senior Test Specialist",
+ "employer": "HCLTech",
+ "sector": "Technology",
+ "company_slug": "hcltech",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/hcltech.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": null,
+ "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Test-Specialist/1382502855/",
+ "source": "Employer careers site",
+ "checked": "2026-12-30T17:03:40+00:00",
+ "sections": [
+  {
+   "heading": "Job Summary",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "The Senior Test Specialist will be responsible for conducting performance testing using tools like JMeter and LoadRunner to ensure the system meets the required performance criteria. The main objective is to identify performance issues, analyze root causes, and provide recommendations for optimization."
+    }
+   ]
+  },
+  {
+   "heading": "Key Responsibilities",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Develop performance test plans and scripts based on the project requirements."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Execute performance tests using jmeter and loadrunner to simulate various load conditions."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Analyze test results, identify performance bottlenecks, and work with development teams to resolve issues."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Generate performance test reports and present findings to stakeholders."
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Collaborate with cross functional teams to implement performance tuning solutions."
+    },
+    {
+     "type": "paragraph",
+     "text": "6. Stay updated on industry best practices and tools related to performance testing."
+    }
+   ]
+  },
+  {
+   "heading": "Skill Requirements",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "1. Proficiency in performance testing concepts and methodologies."
+    },
+    {
+     "type": "paragraph",
+     "text": "2. Extensive experience in using jmeter and loadrunner for performance testing."
+    },
+    {
+     "type": "paragraph",
+     "text": "3. Strong analytical and problem-solving skills to identify performance bottlenecks."
+    },
+    {
+     "type": "paragraph",
+     "text": "4. Excellent communication skills to collaborate with multiple teams and stakeholders effectively."
+    },
+    {
+     "type": "paragraph",
+     "text": "5. Ability to work in a fast paced environment and manage multiple priorities simultaneously."
+    }
+   ]
+  }
+ ]
+}
