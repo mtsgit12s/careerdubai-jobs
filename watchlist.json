@@ -1,0 +1,992 @@
+[
+ {
+  "system": "workday",
+  "id": "jll.wd1/jllcareers",
+  "slug": "jll",
+  "name": "JLL",
+  "sector": "Real Estate",
+  "website": "https://www.jll.com",
+  "logo": null,
+  "about": "Global commercial real estate and investment management company."
+ },
+ {
+  "system": "workday",
+  "id": "hpe.wd5/Jobsathpe",
+  "slug": "hpe",
+  "name": "Hewlett Packard Enterprise",
+  "sector": "Technology",
+  "website": "https://www.hpe.com",
+  "logo": null,
+  "about": "Enterprise technology company for servers, networking and cloud."
+ },
+ {
+  "system": "workday",
+  "id": "bakerhughes.wd5/BakerHughes",
+  "slug": "baker-hughes",
+  "name": "Baker Hughes",
+  "sector": "Energy",
+  "website": "https://www.bakerhughes.com",
+  "logo": null,
+  "about": "Energy technology company."
+ },
+ {
+  "system": "workday",
+  "id": "blackrock.wd1/BlackRock_Professional",
+  "slug": "blackrock",
+  "name": "BlackRock",
+  "sector": "Finance",
+  "website": "https://www.blackrock.com",
+  "logo": null,
+  "about": "Global investment management company."
+ },
+ {
+  "system": "workday",
+  "id": "danaher.wd1/DanaherJobs",
+  "slug": "danaher",
+  "name": "Danaher",
+  "sector": "Healthcare & Pharma",
+  "website": "https://www.danaher.com",
+  "logo": null,
+  "about": "Life sciences and diagnostics group."
+ },
+ {
+  "system": "workday",
+  "id": "aig.wd1/aig",
+  "slug": "aig",
+  "name": "AIG",
+  "sector": "Insurance",
+  "website": "https://www.aig.com",
+  "logo": null,
+  "about": "Global insurance company."
+ },
+ {
+  "system": "workday",
+  "id": "kbr.wd5/KBR_Careers",
+  "slug": "kbr",
+  "name": "KBR",
+  "sector": "Engineering & Construction",
+  "website": "https://www.kbr.com",
+  "logo": null,
+  "about": "Engineering, technology and project services company."
+ },
+ {
+  "system": "workday",
+  "id": "abbott.wd5/abbottcareers",
+  "slug": "abbott",
+  "name": "Abbott",
+  "sector": "Healthcare & Pharma",
+  "website": "https://www.abbott.com",
+  "logo": null,
+  "about": "Global healthcare company for devices, diagnostics, nutrition and medicines."
+ },
+ {
+  "system": "workday",
+  "id": "novartis.wd3/Novartis_Careers",
+  "slug": "novartis",
+  "name": "Novartis",
+  "sector": "Healthcare & Pharma",
+  "website": "https://www.novartis.com",
+  "logo": null,
+  "about": "Swiss medicines company."
+ },
+ {
+  "system": "workday",
+  "id": "snapchat.wd1/snap",
+  "slug": "snap",
+  "name": "Snap",
+  "sector": "Technology",
+  "website": "https://www.snap.com",
+  "logo": null,
+  "about": "Technology company behind Snapchat."
+ },
+ {
+  "system": "teamtailor",
+  "id": "pemo",
+  "slug": "pemo",
+  "name": "Pemo",
+  "sector": "Fintech",
+  "website": "https://www.pemo.io",
+  "logo": null,
+  "about": "Spend management platform for businesses in the Gulf."
+ },
+ {
+  "system": "teamtailor",
+  "id": "gmg",
+  "slug": "gmg",
+  "name": "GMG",
+  "sector": "Luxury & Retail",
+  "website": "https://www.gmg.com",
+  "logo": null,
+  "about": "Dubai-based group in sport, food and health retail."
+ },
+ {
+  "system": "ashby",
+  "id": "elevenlabs",
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "sector": "Technology",
+  "website": "https://elevenlabs.io",
+  "logo": null,
+  "about": "AI voice and audio technology company."
+ },
+ {
+  "system": "lever",
+  "id": "contentsquare",
+  "slug": "contentsquare",
+  "name": "Contentsquare",
+  "sector": "Technology",
+  "website": "https://contentsquare.com",
+  "logo": null,
+  "about": "Digital experience analytics software company."
+ },
+ {
+  "system": "recruitee",
+  "id": "fundamentalhospitality",
+  "slug": "fundamental-hospitality",
+  "name": "Fundamental Hospitality",
+  "sector": "Hospitality",
+  "website": "https://www.fundamentalhospitality.com",
+  "logo": null,
+  "about": "Dubai restaurant group behind GAIA and La Maison Ani."
+ },
+ {
+  "system": "smartrecruiters",
+  "id": "Veolia",
+  "slug": "veolia",
+  "name": "Veolia",
+  "sector": "Energy",
+  "website": "https://www.veolia.com",
+  "logo": null,
+  "about": "Water, waste and energy services group."
+ },
+ {
+  "system": "greenhouse",
+  "id": "alphasights",
+  "slug": "alphasights",
+  "name": "AlphaSights",
+  "sector": "Consulting",
+  "website": "https://www.alphasights.com",
+  "logo": null,
+  "about": "Expert network and research services company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "guidepoint",
+  "slug": "guidepoint",
+  "name": "Guidepoint",
+  "sector": "Consulting",
+  "website": "https://www.guidepoint.com",
+  "logo": null,
+  "about": "Expert network and research services company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "databricks",
+  "slug": "databricks",
+  "name": "Databricks",
+  "sector": "Technology",
+  "website": "https://www.databricks.com",
+  "logo": null,
+  "about": "Data and AI platform company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "elastic",
+  "slug": "elastic",
+  "name": "Elastic",
+  "sector": "Technology",
+  "website": "https://www.elastic.co",
+  "logo": null,
+  "about": "Search, observability and security software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "cloudflare",
+  "slug": "cloudflare",
+  "name": "Cloudflare",
+  "sector": "Technology",
+  "website": "https://www.cloudflare.com",
+  "logo": null,
+  "about": "Internet security and performance company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "zscaler",
+  "slug": "zscaler",
+  "name": "Zscaler",
+  "sector": "Technology",
+  "website": "https://www.zscaler.com",
+  "logo": null,
+  "about": "Cloud security company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "okta",
+  "slug": "okta",
+  "name": "Okta",
+  "sector": "Technology",
+  "website": "https://www.okta.com",
+  "logo": null,
+  "about": "Identity and access management software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "rubrik",
+  "slug": "rubrik",
+  "name": "Rubrik",
+  "sector": "Technology",
+  "website": "https://www.rubrik.com",
+  "logo": null,
+  "about": "Data security and backup company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "coinbase",
+  "slug": "coinbase",
+  "name": "Coinbase",
+  "sector": "Fintech",
+  "website": "https://www.coinbase.com",
+  "logo": null,
+  "about": "Cryptocurrency exchange."
+ },
+ {
+  "system": "greenhouse",
+  "id": "ripple",
+  "slug": "ripple",
+  "name": "Ripple",
+  "sector": "Fintech",
+  "website": "https://ripple.com",
+  "logo": null,
+  "about": "Blockchain payments company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "fireblocks",
+  "slug": "fireblocks",
+  "name": "Fireblocks",
+  "sector": "Fintech",
+  "website": "https://www.fireblocks.com",
+  "logo": null,
+  "about": "Digital asset custody and transfer platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "bitgo",
+  "slug": "bitgo",
+  "name": "BitGo",
+  "sector": "Fintech",
+  "website": "https://www.bitgo.com",
+  "logo": null,
+  "about": "Digital asset custody company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "falconx",
+  "slug": "falconx",
+  "name": "FalconX",
+  "sector": "Fintech",
+  "website": "https://www.falconx.io",
+  "logo": null,
+  "about": "Digital asset trading and credit firm for institutions."
+ },
+ {
+  "system": "greenhouse",
+  "id": "blockchain",
+  "slug": "blockchain-com",
+  "name": "Blockchain.com",
+  "sector": "Fintech",
+  "website": "https://www.blockchain.com",
+  "logo": null,
+  "about": "Cryptocurrency wallet and exchange company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "westernunion",
+  "slug": "western-union",
+  "name": "Western Union",
+  "sector": "Fintech",
+  "website": "https://www.westernunion.com",
+  "logo": null,
+  "about": "Global money transfer company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "convera",
+  "slug": "convera",
+  "name": "Convera",
+  "sector": "Fintech",
+  "website": "https://convera.com",
+  "logo": null,
+  "about": "Business payments and foreign exchange company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "payoneer",
+  "slug": "payoneer",
+  "name": "Payoneer",
+  "sector": "Fintech",
+  "website": "https://www.payoneer.com",
+  "logo": null,
+  "about": "Cross-border payments platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "stripe",
+  "slug": "stripe",
+  "name": "Stripe",
+  "sector": "Fintech",
+  "website": "https://stripe.com",
+  "logo": null,
+  "about": "Online payments and financial infrastructure company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "adyen",
+  "slug": "adyen",
+  "name": "Adyen",
+  "sector": "Fintech",
+  "website": "https://www.adyen.com",
+  "logo": null,
+  "about": "Global payments platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "alphasense",
+  "slug": "alphasense",
+  "name": "AlphaSense",
+  "sector": "Technology",
+  "website": "https://www.alpha-sense.com",
+  "logo": null,
+  "about": "Market intelligence and search platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "figma",
+  "slug": "figma",
+  "name": "Figma",
+  "sector": "Technology",
+  "website": "https://www.figma.com",
+  "logo": null,
+  "about": "Collaborative design software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "twilio",
+  "slug": "twilio",
+  "name": "Twilio",
+  "sector": "Technology",
+  "website": "https://www.twilio.com",
+  "logo": null,
+  "about": "Customer communications platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "asana",
+  "slug": "asana",
+  "name": "Asana",
+  "sector": "Technology",
+  "website": "https://asana.com",
+  "logo": null,
+  "about": "Work management software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "gitlab",
+  "slug": "gitlab",
+  "name": "GitLab",
+  "sector": "Technology",
+  "website": "https://about.gitlab.com",
+  "logo": null,
+  "about": "Software development platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "anthropic",
+  "slug": "anthropic",
+  "name": "Anthropic",
+  "sector": "Technology",
+  "website": "https://www.anthropic.com",
+  "logo": null,
+  "about": "AI research and products company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "braze",
+  "slug": "braze",
+  "name": "Braze",
+  "sector": "Technology",
+  "website": "https://www.braze.com",
+  "logo": null,
+  "about": "Customer engagement software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "mixpanel",
+  "slug": "mixpanel",
+  "name": "Mixpanel",
+  "sector": "Technology",
+  "website": "https://mixpanel.com",
+  "logo": null,
+  "about": "Product analytics software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "appsflyer",
+  "slug": "appsflyer",
+  "name": "AppsFlyer",
+  "sector": "Technology",
+  "website": "https://www.appsflyer.com",
+  "logo": null,
+  "about": "Mobile marketing measurement company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "thetradedesk",
+  "slug": "the-trade-desk",
+  "name": "The Trade Desk",
+  "sector": "Technology",
+  "website": "https://www.thetradedesk.com",
+  "logo": null,
+  "about": "Advertising technology platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "pubmatic",
+  "slug": "pubmatic",
+  "name": "PubMatic",
+  "sector": "Technology",
+  "website": "https://pubmatic.com",
+  "logo": null,
+  "about": "Digital advertising technology company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "nice",
+  "slug": "nice",
+  "name": "NICE",
+  "sector": "Technology",
+  "website": "https://www.nice.com",
+  "logo": null,
+  "about": "Customer service and compliance software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "dataiku",
+  "slug": "dataiku",
+  "name": "Dataiku",
+  "sector": "Technology",
+  "website": "https://www.dataiku.com",
+  "logo": null,
+  "about": "AI and data science platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "fivetran",
+  "slug": "fivetran",
+  "name": "Fivetran",
+  "sector": "Technology",
+  "website": "https://www.fivetran.com",
+  "logo": null,
+  "about": "Data movement software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "neo4j",
+  "slug": "neo4j",
+  "name": "Neo4j",
+  "sector": "Technology",
+  "website": "https://neo4j.com",
+  "logo": null,
+  "about": "Graph database company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "netskope",
+  "slug": "netskope",
+  "name": "Netskope",
+  "sector": "Technology",
+  "website": "https://www.netskope.com",
+  "logo": null,
+  "about": "Cloud security company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "commvault",
+  "slug": "commvault",
+  "name": "Commvault",
+  "sector": "Technology",
+  "website": "https://www.commvault.com",
+  "logo": null,
+  "about": "Data protection software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "druva",
+  "slug": "druva",
+  "name": "Druva",
+  "sector": "Technology",
+  "website": "https://www.druva.com",
+  "logo": null,
+  "about": "Cloud data protection company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "newrelic",
+  "slug": "new-relic",
+  "name": "New Relic",
+  "sector": "Technology",
+  "website": "https://newrelic.com",
+  "logo": null,
+  "about": "Software monitoring platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "grafanalabs",
+  "slug": "grafana-labs",
+  "name": "Grafana Labs",
+  "sector": "Technology",
+  "website": "https://grafana.com",
+  "logo": null,
+  "about": "Open source monitoring software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "pagerduty",
+  "slug": "pagerduty",
+  "name": "PagerDuty",
+  "sector": "Technology",
+  "website": "https://www.pagerduty.com",
+  "logo": null,
+  "about": "Incident management software company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "nebius",
+  "slug": "nebius",
+  "name": "Nebius",
+  "sector": "Technology",
+  "website": "https://nebius.com",
+  "logo": null,
+  "about": "AI cloud infrastructure company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "coreweave",
+  "slug": "coreweave",
+  "name": "CoreWeave",
+  "sector": "Technology",
+  "website": "https://www.coreweave.com",
+  "logo": null,
+  "about": "AI cloud infrastructure company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "exoduspoint",
+  "slug": "exoduspoint",
+  "name": "ExodusPoint",
+  "sector": "Finance",
+  "website": "https://www.exoduspoint.com",
+  "logo": null,
+  "about": "Global multi-strategy investment firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "schonfeld",
+  "slug": "schonfeld",
+  "name": "Schonfeld",
+  "sector": "Finance",
+  "website": "https://www.schonfeld.com",
+  "logo": null,
+  "about": "Global multi-manager investment firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "mangroup",
+  "slug": "man-group",
+  "name": "Man Group",
+  "sector": "Finance",
+  "website": "https://www.man.com",
+  "logo": null,
+  "about": "Global investment management firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "worldquant",
+  "slug": "worldquant",
+  "name": "WorldQuant",
+  "sector": "Finance",
+  "website": "https://www.worldquant.com",
+  "logo": null,
+  "about": "Global quantitative asset management firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "janestreet",
+  "slug": "jane-street",
+  "name": "Jane Street",
+  "sector": "Finance",
+  "website": "https://www.janestreet.com",
+  "logo": null,
+  "about": "Global quantitative trading firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "jumptrading",
+  "slug": "jump-trading",
+  "name": "Jump Trading",
+  "sector": "Finance",
+  "website": "https://www.jumptrading.com",
+  "logo": null,
+  "about": "Global quantitative trading firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "imc",
+  "slug": "imc-trading",
+  "name": "IMC Trading",
+  "sector": "Finance",
+  "website": "https://www.imc.com",
+  "logo": null,
+  "about": "Global trading firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "hellofresh",
+  "slug": "hellofresh",
+  "name": "HelloFresh",
+  "sector": "Technology",
+  "website": "https://www.hellofreshgroup.com",
+  "logo": null,
+  "about": "International meal kit company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "trustpilot",
+  "slug": "trustpilot",
+  "name": "Trustpilot",
+  "sector": "Technology",
+  "website": "https://www.trustpilot.com",
+  "logo": null,
+  "about": "Online reviews platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "ogilvy",
+  "slug": "ogilvy",
+  "name": "Ogilvy",
+  "sector": "Media & Advertising",
+  "website": "https://www.ogilvy.com",
+  "logo": null,
+  "about": "Global advertising and communications agency."
+ },
+ {
+  "system": "greenhouse",
+  "id": "webershandwick",
+  "slug": "weber-shandwick",
+  "name": "Weber Shandwick",
+  "sector": "Media & Advertising",
+  "website": "https://webershandwick.com",
+  "logo": null,
+  "about": "Global communications and public relations firm."
+ },
+ {
+  "system": "greenhouse",
+  "id": "landor",
+  "slug": "landor",
+  "name": "Landor",
+  "sector": "Media & Advertising",
+  "website": "https://landor.com",
+  "logo": null,
+  "about": "Global brand consultancy."
+ },
+ {
+  "system": "greenhouse",
+  "id": "valtech",
+  "slug": "valtech",
+  "name": "Valtech",
+  "sector": "Technology",
+  "website": "https://www.valtech.com",
+  "logo": null,
+  "about": "Digital experience and technology services company."
+ },
+ {
+  "system": "greenhouse",
+  "id": "edgeconnex",
+  "slug": "edgeconnex",
+  "name": "EdgeConneX",
+  "sector": "Technology",
+  "website": "https://www.edgeconnex.com",
+  "logo": null,
+  "about": "Global data centre operator."
+ },
+ {
+  "system": "greenhouse",
+  "id": "globalizationpartners",
+  "slug": "g-p",
+  "name": "G-P",
+  "sector": "Technology",
+  "website": "https://www.globalization-partners.com",
+  "logo": null,
+  "about": "Global employment platform."
+ },
+ {
+  "system": "greenhouse",
+  "id": "gympass",
+  "slug": "wellhub",
+  "name": "Wellhub",
+  "sector": "Technology",
+  "website": "https://wellhub.com",
+  "logo": null,
+  "about": "Employee wellbeing platform."
+ },
+ {
+  "system": "lever",
+  "id": "crypto",
+  "slug": "crypto-com",
+  "name": "Crypto.com",
+  "sector": "Fintech",
+  "website": "https://crypto.com",
+  "logo": null,
+  "about": "Cryptocurrency exchange and payments platform."
+ },
+ {
+  "system": "lever",
+  "id": "nium",
+  "slug": "nium",
+  "name": "Nium",
+  "sector": "Fintech",
+  "website": "https://www.nium.com",
+  "logo": null,
+  "about": "Global cross-border payments infrastructure company."
+ },
+ {
+  "system": "lever",
+  "id": "palantir",
+  "slug": "palantir",
+  "name": "Palantir",
+  "sector": "Technology",
+  "website": "https://www.palantir.com",
+  "logo": null,
+  "about": "Data analytics and AI software company."
+ },
+ {
+  "system": "lever",
+  "id": "coupa",
+  "slug": "coupa",
+  "name": "Coupa",
+  "sector": "Technology",
+  "website": "https://www.coupa.com",
+  "logo": null,
+  "about": "Business spend management software company."
+ },
+ {
+  "system": "lever",
+  "id": "moonpay",
+  "slug": "moonpay",
+  "name": "MoonPay",
+  "sector": "Fintech",
+  "website": "https://www.moonpay.com",
+  "logo": null,
+  "about": "Cryptocurrency payments company."
+ },
+ {
+  "system": "ashby",
+  "id": "openai",
+  "slug": "openai",
+  "name": "OpenAI",
+  "sector": "Technology",
+  "website": "https://openai.com",
+  "logo": null,
+  "about": "AI research and products company."
+ },
+ {
+  "system": "ashby",
+  "id": "notion",
+  "slug": "notion",
+  "name": "Notion",
+  "sector": "Technology",
+  "website": "https://www.notion.com",
+  "logo": null,
+  "about": "Workspace software company."
+ },
+ {
+  "system": "ashby",
+  "id": "perplexity",
+  "slug": "perplexity",
+  "name": "Perplexity",
+  "sector": "Technology",
+  "website": "https://www.perplexity.ai",
+  "logo": null,
+  "about": "AI search company."
+ },
+ {
+  "system": "ashby",
+  "id": "synthesia",
+  "slug": "synthesia",
+  "name": "Synthesia",
+  "sector": "Technology",
+  "website": "https://www.synthesia.io",
+  "logo": null,
+  "about": "AI video software company."
+ },
+ {
+  "system": "ashby",
+  "id": "snyk",
+  "slug": "snyk",
+  "name": "Snyk",
+  "sector": "Technology",
+  "website": "https://snyk.io",
+  "logo": null,
+  "about": "Developer security software company."
+ },
+ {
+  "system": "ashby",
+  "id": "clickhouse",
+  "slug": "clickhouse",
+  "name": "ClickHouse",
+  "sector": "Technology",
+  "website": "https://clickhouse.com",
+  "logo": null,
+  "about": "Real-time analytics database company."
+ },
+ {
+  "system": "ashby",
+  "id": "xero",
+  "slug": "xero",
+  "name": "Xero",
+  "sector": "Technology",
+  "website": "https://www.xero.com",
+  "logo": null,
+  "about": "Accounting software company."
+ },
+ {
+  "system": "ashby",
+  "id": "redis",
+  "slug": "redis",
+  "name": "Redis",
+  "sector": "Technology",
+  "website": "https://redis.io",
+  "logo": null,
+  "about": "Real-time data platform company."
+ },
+ {
+  "system": "ashby",
+  "id": "elliptic",
+  "slug": "elliptic",
+  "name": "Elliptic",
+  "sector": "Fintech",
+  "website": "https://www.elliptic.co",
+  "logo": null,
+  "about": "Blockchain analytics and compliance company."
+ },
+ {
+  "system": "ashby",
+  "id": "rain",
+  "slug": "rain",
+  "name": "Rain",
+  "sector": "Fintech",
+  "website": "https://www.rain.xyz",
+  "logo": null,
+  "about": "Stablecoin card and payments infrastructure company."
+ },
+ {
+  "system": "ashby",
+  "id": "ledger",
+  "slug": "ledger",
+  "name": "Ledger",
+  "sector": "Fintech",
+  "website": "https://www.ledger.com",
+  "logo": null,
+  "about": "Digital asset security company."
+ },
+ {
+  "system": "ashby",
+  "id": "plaid",
+  "slug": "plaid",
+  "name": "Plaid",
+  "sector": "Fintech",
+  "website": "https://plaid.com",
+  "logo": null,
+  "about": "Financial data network."
+ },
+ {
+  "system": "ashby",
+  "id": "cerebras",
+  "slug": "cerebras",
+  "name": "Cerebras",
+  "sector": "Technology",
+  "website": "https://www.cerebras.ai",
+  "logo": null,
+  "about": "AI computing company."
+ },
+ {
+  "system": "ashby",
+  "id": "thoughtworks",
+  "slug": "thoughtworks",
+  "name": "Thoughtworks",
+  "sector": "Technology",
+  "website": "https://www.thoughtworks.com",
+  "logo": null,
+  "about": "Global technology consultancy."
+ },
+ {
+  "system": "ashby",
+  "id": "brunswick",
+  "slug": "brunswick-group",
+  "name": "Brunswick Group",
+  "sector": "Consulting",
+  "website": "https://www.brunswickgroup.com",
+  "logo": null,
+  "about": "Global advisory firm for critical issues."
+ },
+ {
+  "system": "oracle",
+  "id": "emhm.fa.em2.oraclecloud.com/CX_1",
+  "slug": "emaar",
+  "name": "Emaar",
+  "sector": "Real Estate",
+  "website": "https://www.emaar.com",
+  "logo": null,
+  "about": "Dubai property developer."
+ },
+ {
+  "system": "oracle",
+  "id": "eiby.fa.em2.oraclecloud.com/CX_1",
+  "slug": "nmc-healthcare",
+  "name": "NMC Healthcare",
+  "sector": "Healthcare & Pharma",
+  "website": "https://nmc.ae",
+  "logo": null,
+  "about": "Private healthcare group in the UAE."
+ },
+ {
+  "system": "oracle",
+  "id": "jpmc.fa.oraclecloud.com/CX_1001",
+  "slug": "jpmorganchase",
+  "name": "JPMorganChase",
+  "sector": "Finance",
+  "website": "https://www.jpmorganchase.com",
+  "logo": null,
+  "about": "Global bank and financial services firm."
+ },
+ {
+  "system": "oracle",
+  "id": "hdpc.fa.us2.oraclecloud.com/LateralHiring",
+  "slug": "goldman-sachs",
+  "name": "Goldman Sachs",
+  "sector": "Finance",
+  "website": "https://www.goldmansachs.com",
+  "logo": null,
+  "about": "Global investment bank."
+ },
+ {
+  "system": "smartrecruiters",
+  "id": "TurnerTownsend",
+  "slug": "turner-townsend",
+  "name": "Turner & Townsend",
+  "sector": "Engineering & Construction",
+  "website": "https://www.turnerandtownsend.com",
+  "logo": null,
+  "about": "Programme, project and cost management consultancy."
+ }
+]

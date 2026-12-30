@@ -1,0 +1,160 @@
+{
+ "days": {
+  "2026-12-25": {
+   "new": [
+    "smartrecruiters-AccorHotel-744000168159500",
+    "greenhouse-purestorage-8463298",
+    "smartrecruiters-AbbVie-3743990017556416",
+    "smartrecruiters-AbbVie-3743990017556445",
+    "smartrecruiters-EgisGroup-744000165706454",
+    "smartrecruiters-EgisGroup-744000165964419",
+    "smartrecruiters-EgisGroup-744000166407225",
+    "smartrecruiters-EgisGroup-744000167089259",
+    "smartrecruiters-EgisGroup-744000167091269",
+    "smartrecruiters-EgisGroup-744000167612906",
+    "smartrecruiters-EgisGroup-744000168870681",
+    "smartrecruiters-EgisGroup-744000168872309",
+    "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Enterprise-Account-Executive---UAE_JR369652",
+    "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Senior-Technical-Architect_JR359404-1"
+   ],
+   "closed": {
+    "smartrecruiters-AccorHotel-744000168880559": "no longer in the employer's list, or older than the age limit",
+    "smartrecruiters-AccorHotel-744000168159500": "no longer in the employer's list, or older than the age limit",
+    "smartrecruiters-AccorHotel-744000168482739": "no longer in the employer's list, or older than the age limit",
+    "smartrecruiters-AccorHotel-744000168167409": "no longer in the employer's list, or older than the age limit"
+   },
+   "employers_added": [],
+   "listed": 57
+  },
+  "2026-12-26": {
+   "new": [],
+   "closed": {
+    "ashby-legora-9df78f9e-917d-41b2-a289-f07e59fab580": "no longer in the employer's list, or older than the age limit"
+   },
+   "employers_added": [],
+   "listed": 56
+  },
+  "2026-12-27": {
+   "new": [],
+   "closed": {
+    "greenhouse-bybit-5048919101": "no longer in the employer's list, or older than the age limit"
+   },
+   "employers_added": [],
+   "listed": 55
+  },
+  "2026-12-28": {
+   "new": [
+    "smartrecruiters-AccorHotel-744000169072399",
+    "smartrecruiters-AccorHotel-744000169102739",
+    "smartrecruiters-DeliveryHero-744000169106029"
+   ],
+   "closed": {
+    "greenhouse-bybit-5085157101": "no longer in the employer's list, or older than the age limit",
+    "greenhouse-deliveroo-8463817": "no longer in the employer's list, or older than the age limit",
+    "smartrecruiters-DeliveryHero-744000168297546": "no longer in the employer's list, or older than the age limit"
+   },
+   "employers_added": [],
+   "listed": 55
+  },
+  "2026-12-29": {
+   "new": [
+    "smartrecruiters-AccorHotel-744000169193269",
+    "greenhouse-tamara-4998231101",
+    "smartrecruiters-AECOM2-744000169226950",
+    "smartrecruiters-AccorHotel-744000169233089",
+    "smartrecruiters-AccorHotel-744000169240799"
+   ],
+   "closed": {
+    "smartrecruiters-AccorHotel-744000169072399": "no longer in the employer's list, or older than the age limit",
+    "smartrecruiters-AccorHotel-744000166253539": "no longer in the employer's list, or older than the age limit",
+    "smartrecruiters-AccorHotel-744000169102739": "no longer in the employer's list, or older than the age limit"
+   },
+   "employers_added": [],
+   "listed": 57
+  }
+ },
+ "first": {
+  "ashby-checkout.com-47a5660d-7f22-42d9-9eb3-308e09f56d5b": "2026-12-08",
+  "ashby-checkout.com-c11b7013-6f9e-4741-9fee-3cc2468e13ed": "2026-12-11",
+  "ashby-cohere-55505e1f-eda4-4680-a382-ac4151380ee4": "2026-12-15",
+  "ashby-harvey-305328e1-8924-4a79-a77b-1242045e529e": "2026-12-09",
+  "ashby-harvey-52e78f41-06f6-4204-9d95-0d2e882b4efe": "2026-12-11",
+  "ashby-harvey-5f11f3f5-1437-446d-a4b7-d91d40e5adb8": "2026-12-09",
+  "ashby-illumio-44a4d748-0bfe-4f79-82ab-3f74703b4461": "2026-12-15",
+  "ashby-legora-9df78f9e-917d-41b2-a289-f07e59fab580": "2026-11-26",
+  "ashby-sophos-7a101314-3a56-43d2-a822-76582b30be17": "2026-12-07",
+  "ashby-sophos-c1b9ed82-2f4c-4c04-814e-d7aa49f41c85": "2026-12-16",
+  "greenhouse-bybit-5048919101": "2026-11-26",
+  "greenhouse-bybit-5058736101": "2026-12-08",
+  "greenhouse-bybit-5083457101": "2026-12-18",
+  "greenhouse-bybit-5085157101": "2026-12-20",
+  "greenhouse-collibra-8465148": "2026-12-08",
+  "greenhouse-datadog-8429083": "2026-12-11",
+  "greenhouse-deliveroo-8463817": "2026-12-10",
+  "greenhouse-deliveroo-8484801": "2026-12-15",
+  "greenhouse-deliveroo-8484817": "2026-12-15",
+  "greenhouse-deliveroo-8488976": "2026-12-16",
+  "greenhouse-ebury-5079296101": "2026-12-16",
+  "greenhouse-mongodb-8484154": "2026-12-21",
+  "greenhouse-purestorage-8463298": "2026-12-10",
+  "greenhouse-riotgames-8488323": "2026-12-18",
+  "greenhouse-riotgames-8488329": "2026-12-18",
+  "greenhouse-tamara-4998231101": "2026-12-29",
+  "greenhouse-tamara-5072004101": "2026-12-09",
+  "greenhouse-tamara-5077676101": "2026-12-17",
+  "greenhouse-tamara-5077678101": "2026-12-17",
+  "greenhouse-tamara-5079218101": "2026-12-17",
+  "greenhouse-tamara-5082944101": "2026-12-21",
+  "smartrecruiters-AECOM2-744000165735629": "2026-12-07",
+  "smartrecruiters-AECOM2-744000166130220": "2026-12-09",
+  "smartrecruiters-AECOM2-744000166135995": "2026-12-09",
+  "smartrecruiters-AECOM2-744000168205580": "2026-12-21",
+  "smartrecruiters-AECOM2-744000169226950": "2026-12-29",
+  "smartrecruiters-AbbVie-3743990017556416": "2026-12-21",
+  "smartrecruiters-AbbVie-3743990017556445": "2026-12-21",
+  "smartrecruiters-AccorHotel-744000165913829": "2026-12-08",
+  "smartrecruiters-AccorHotel-744000166253539": "2026-12-09",
+  "smartrecruiters-AccorHotel-744000166394220": "2026-12-10",
+  "smartrecruiters-AccorHotel-744000166394312": "2026-12-10",
+  "smartrecruiters-AccorHotel-744000166586319": "2026-12-11",
+  "smartrecruiters-AccorHotel-744000168159500": "2026-12-21",
+  "smartrecruiters-AccorHotel-744000168167409": "2026-12-21",
+  "smartrecruiters-AccorHotel-744000168482739": "2026-12-22",
+  "smartrecruiters-AccorHotel-744000168880559": "2026-12-24",
+  "smartrecruiters-AccorHotel-744000169072399": "2026-12-28",
+  "smartrecruiters-AccorHotel-744000169102739": "2026-12-28",
+  "smartrecruiters-AccorHotel-744000169193269": "2026-12-29",
+  "smartrecruiters-AccorHotel-744000169233089": "2026-12-29",
+  "smartrecruiters-AccorHotel-744000169240799": "2026-12-29",
+  "smartrecruiters-Besix-744000167635741": "2026-12-17",
+  "smartrecruiters-Besix-744000168163229": "2026-12-21",
+  "smartrecruiters-DeliveryHero-744000166589236": "2026-12-11",
+  "smartrecruiters-DeliveryHero-744000167424054": "2026-12-16",
+  "smartrecruiters-DeliveryHero-744000167657930": "2026-12-17",
+  "smartrecruiters-DeliveryHero-744000167660899": "2026-12-17",
+  "smartrecruiters-DeliveryHero-744000167664609": "2026-12-17",
+  "smartrecruiters-DeliveryHero-744000167667069": "2026-12-17",
+  "smartrecruiters-DeliveryHero-744000167847555": "2026-12-18",
+  "smartrecruiters-DeliveryHero-744000167862719": "2026-12-18",
+  "smartrecruiters-DeliveryHero-744000167869295": "2026-12-18",
+  "smartrecruiters-DeliveryHero-744000167893029": "2026-12-18",
+  "smartrecruiters-DeliveryHero-744000168297546": "2026-12-21",
+  "smartrecruiters-DeliveryHero-744000168298749": "2026-12-21",
+  "smartrecruiters-DeliveryHero-744000169106029": "2026-12-28",
+  "smartrecruiters-EgisGroup-744000165706454": "2026-12-07",
+  "smartrecruiters-EgisGroup-744000165746925": "2026-12-07",
+  "smartrecruiters-EgisGroup-744000165964419": "2026-12-08",
+  "smartrecruiters-EgisGroup-744000166407225": "2026-12-10",
+  "smartrecruiters-EgisGroup-744000167089259": "2026-12-15",
+  "smartrecruiters-EgisGroup-744000167091269": "2026-12-15",
+  "smartrecruiters-EgisGroup-744000167612906": "2026-12-17",
+  "smartrecruiters-EgisGroup-744000168870681": "2026-12-24",
+  "smartrecruiters-EgisGroup-744000168872309": "2026-12-24",
+  "smartrecruiters-EgisGroup-744000169040179": "2026-12-27",
+  "smartrecruiters-IFS1-744000166875629": "2026-12-14",
+  "smartrecruiters-IFS1-744000167995439": "2026-12-19",
+  "smartrecruiters-SGS-744000167196188": "2026-12-15",
+  "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Enterprise-Account-Executive---UAE_JR369652": "2026-12-09",
+  "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Senior-Technical-Architect_JR359404-1": "2026-12-02"
+ }
+}
