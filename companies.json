@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:40:21+00:00",
+ "updated": "2026-12-31T06:32:17+00:00",
  "count": 74,
  "companies": [
   {
@@ -288,7 +288,7 @@
    "about": "Global energy and infrastructure company.",
    "website": "https://www.engie.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/engie.png",
-   "open_roles": 3
+   "open_roles": 4
   },
   {
    "slug": "enoc",
@@ -396,7 +396,7 @@
    "about": "Global hotel company.",
    "website": "https://www.marriott.com",
    "logo": null,
-   "open_roles": 4
+   "open_roles": 3
   },
   {
    "slug": "mediclinic-middle-east",

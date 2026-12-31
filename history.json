@@ -340,9 +340,12 @@
   },
   "2026-12-31": {
    "new": [
-    "smartrecruiters-EgisGroup-744000163966139"
+    "smartrecruiters-EgisGroup-744000163966139",
+    "sap-jobs.engie.com-/job/Dubai-Senior-Legal-Counsel-00000/1382723655/"
    ],
-   "closed": {},
+   "closed": {
+    "oracle-ejwl.fa.us2.oraclecloud.com/CX-26143222": "no longer listed on oracle"
+   },
    "employers_added": [],
    "listed": 326
   }
@@ -512,6 +515,7 @@
   "sap-jobs.engie.com-/job/Dubai-Business-Development-Manager-00000/1365370655/": null,
   "sap-jobs.engie.com-/job/Dubai-Communications-Manager-00000/1377583155/": null,
   "sap-jobs.engie.com-/job/Dubai-Government-Relationship-Manager-00000/1355968755/": null,
+  "sap-jobs.engie.com-/job/Dubai-Senior-Legal-Counsel-00000/1382723655/": null,
   "sap-jobs.grundfos.com-/job/Dubai-Senior-Sales-Manager-External-Sales-DU-37120/1456870633/": null,
   "sap-jobs.pirelli.com-/job/Dubai%2C-United-Arab-Emirates-Area-Sales-Manager/1391822833/": null,
   "sap-jobs.pirelli.com-/job/Dubai%2C-United-Arab-Emirates-Security-Manager/1415765933/": null,
