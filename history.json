@@ -341,13 +341,17 @@
   "2026-12-31": {
    "new": [
     "smartrecruiters-EgisGroup-744000163966139",
-    "sap-jobs.engie.com-/job/Dubai-Senior-Legal-Counsel-00000/1382723655/"
+    "sap-jobs.engie.com-/job/Dubai-Senior-Legal-Counsel-00000/1382723655/",
+    "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29180",
+    "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66645",
+    "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66646"
    ],
    "closed": {
-    "oracle-ejwl.fa.us2.oraclecloud.com/CX-26143222": "no longer listed on oracle"
+    "oracle-ejwl.fa.us2.oraclecloud.com/CX-26143222": "no longer listed on oracle",
+    "oracle-ejwl.fa.us2.oraclecloud.com/CX-26164607": "no longer listed on oracle"
    },
    "employers_added": [],
-   "listed": 326
+   "listed": 328
   }
  },
  "first": {
@@ -445,6 +449,7 @@
   "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29084": "2026-12-29",
   "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29085": "2026-12-29",
   "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29092": "2026-12-29",
+  "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29180": "2026-12-31",
   "oracle-ejwe.fa.em2.oraclecloud.com/CX_1-31522": "2026-12-22",
   "oracle-ejwl.fa.us2.oraclecloud.com/CX-26143222": "2026-12-01",
   "oracle-ejwl.fa.us2.oraclecloud.com/CX-26151423": "2026-11-18",
@@ -458,6 +463,8 @@
   "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66453": "2026-12-28",
   "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66580": "2026-12-22",
   "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66581": "2026-12-22",
+  "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66645": "2026-12-31",
+  "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66646": "2026-12-31",
   "sap-careers.alrostamanigroup.ae-/job/Dubai-Acquisition-Manager-%28Exchange-House%29/1457069300/": "2026-12-09",
   "sap-careers.alrostamanigroup.ae-/job/Dubai-Business-Development-Manager/1457117900/": "2026-12-09",
   "sap-careers.alrostamanigroup.ae-/job/Dubai-Estimation-Engineer-MEP/1368602600/": "2026-12-20",

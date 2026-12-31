@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:32:17+00:00",
+ "updated": "2026-12-31T17:16:29+00:00",
  "count": 74,
  "companies": [
   {
@@ -225,7 +225,7 @@
    "about": "Global ports and logistics company based in Dubai.",
    "website": "https://www.dpworld.com",
    "logo": null,
-   "open_roles": 6
+   "open_roles": 7
   },
   {
    "slug": "dsv",
@@ -279,7 +279,7 @@
    "about": "Dubai-based banking group.",
    "website": "https://www.emiratesnbd.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/emirates-nbd.png",
-   "open_roles": 3
+   "open_roles": 5
   },
   {
    "slug": "engie",
@@ -396,7 +396,7 @@
    "about": "Global hotel company.",
    "website": "https://www.marriott.com",
    "logo": null,
-   "open_roles": 3
+   "open_roles": 2
   },
   {
    "slug": "mediclinic-middle-east",

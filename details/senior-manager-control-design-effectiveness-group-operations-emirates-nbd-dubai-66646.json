@@ -1,0 +1,67 @@
+{
+ "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66646",
+ "slug": "senior-manager-control-design-effectiveness-group-operations-emirates-nbd-dubai-66646",
+ "title": "Senior Manager Control Design & Effectiveness - Group Operations",
+ "employer": "Emirates NBD",
+ "sector": "Finance",
+ "company_slug": "emirates-nbd",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/emirates-nbd.png",
+ "department": null,
+ "seniority": "Mid-management",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-31",
+ "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66646",
+ "source": "Employer careers site",
+ "checked": "2026-12-31T17:16:29+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Lead the design, standardization, optimization, effectiveness testing and reporting of Operations controls, translating risks, regulations, incidents and process requirements into measurable control scenarios and reliable management information. The role owns the control design lifecycle, periodic control effectiveness testing/back-testing and reporting methodology, while execution teams remain accountable for operating controls and remediating breaches"
+    }
+   ]
+  },
+  {
+   "heading": "Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Own the OCMS control design methodology, control taxonomy, documentation standards and control-library governance.",
+      "Lead control mining from RCSA/ORCA, KCAA, NPPA, management-identified issues, fraud events, audit findings, complaints, regulatory requirements and process changes.",
+      "Facilitate design workshops with Operations SMEs and Operational Risk to define objective, population, frequency, data fields, thresholds, severity, workflow, evidence and risk acceptance.",
+      "Challenge whether each proposed scenario is preventive, detective or compensating; remove duplication and prioritize controls suitable for data-based monitoring.",
+      "Approve control design packs before technology configuration and maintain complete design-to-rule traceability.",
+      "Lead management reporting definitions, data quality checks and narrative standards for dashboards, executive packs and governance forums.",
+      "Ensure reporting distinguishes breach volume from exposure, false positives, repeat failures, ageing, remediation status and residual risk.",
+      "Direct thematic root-cause analysis and convert recurring breaches into prioritized optimization plans.",
+      "Maintain change control for parameter updates and ensure thresholds are revalidated after process, product, regulatory or system changes.",
+      "Establish and oversee a risk-based programme of periodic control effectiveness testing and back-testing to confirm that control logic, thresholds and scenarios remain fit for purpose; document results, identify design weaknesses and drive timely recalibration or redesign with accountable Operations owners.",
+      "Coach the two manager roles and coordinate annual control-calendar, capacity and quality-assurance reviews.",
+      "#LI-SA1"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor’s degree in banking, finance, risk, operations, data or related discipline.",
+      "Typically 12+ years in banking controls, operational risk, audit, process excellence or management reporting, with leadership experience.",
+      "Expertise in control design, process mapping, root-cause analysis, RCSA/ORCA, issue management and executive reporting.",
+      "Strong analytical skills and practical experience with SQL/data concepts, BI dashboards and workflow-enabled controls.",
+      "Preferred credentials: CIA, CRMA, CISA, Lean Six Sigma Black Belt, FRM or PRM.",
+      "#LI-SA1"
+     ]
+    }
+   ]
+  }
+ ]
+}

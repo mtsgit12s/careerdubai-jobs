@@ -1,0 +1,70 @@
+{
+ "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66645",
+ "slug": "head-of-control-monitoring-assurance-group-operations-emirates-nbd-dubai-66645",
+ "title": "Head of Control Monitoring & Assurance - Group Operations",
+ "employer": "Emirates NBD",
+ "sector": "Finance",
+ "company_slug": "emirates-nbd",
+ "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/emirates-nbd.png",
+ "department": null,
+ "seniority": "Director",
+ "employment_type": null,
+ "location": "Dubai",
+ "salary": null,
+ "posted": "2026-12-31",
+ "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66645",
+ "source": "Employer careers site",
+ "checked": "2026-12-31T17:16:29+00:00",
+ "sections": [
+  {
+   "heading": "About the role",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Establish and lead the centralized Operations Controls Management System capability for Group Operations, strengthening the first-line internal control environment through population-based, data-driven control monitoring, disciplined breach remediation and transparent control-health reporting across ENBD, EI and International Operations. The role retains control ownership with Operations Processing and Execution teams while providing the standards, platform, challenge, monitoring and governance needed to evidence effective control execution."
+    }
+   ]
+  },
+  {
+   "heading": "Responsibilities",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Own the OCMS vision, mandate, operating model, roadmap, budget and benefits case, aligned to Group Operations strategy and the Bank’s three-lines-of-defense model.",
+      "Define the Group Operations internal-controls framework, including control taxonomy, design standards, minimum evidence, testing cadence, severity classification, escalation thresholds, risk acceptance and closure criteria.",
+      "Chair OCMS governance and provide accurate control-health reporting to the Group Head of Operations and relevant Operations, Risk and governance forums.",
+      "Approve the multi-year control coverage roadmap across SLA, regulatory, data-quality, transaction, customer-lifecycle and documentation controls.",
+      "Maintain clear first-line accountability: Operations teams own processes, risks, controls and remediation; Operational Risk provides independent challenge; Internal Audit provides third-line assurance.",
+      "Sponsor platform development and T-1 data integration with Technology, EDP and Maktaba, ensuring security, resilience, access control, audit trail and sustainable BAU support.",
+      "Direct thematic analysis of breaches, repeat failures and incidents, requiring permanent corrective action rather than case-by-case closure.",
+      "Lead resource planning, organization design and the controlled transition or redeployment of relevant first-line QC capabilities, avoiding any blurring of first- and second-line responsibilities.",
+      "Own regulatory, audit and senior-management responses relating to OCMS, ensuring evidence is complete, traceable and delivered on time.",
+      "Create an accountable, high-performing team with succession plans, role clarity, technical capability and continuous improvement objectives.",
+      "Approve OCMS strategy, annual plan, control onboarding priorities and resource allocation within delegated authority.",
+      "Approve first-line control standards, monitoring methodology and management reporting definitions after Operational Risk challenge where required.",
+      "Escalate material or overdue breaches and recommend risk acceptance to the authorized risk owner.",
+      "Accept platform releases into BAU only after business, data, security and operational-readiness criteria are met.",
+      "#LI-SA1"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Requirements",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bachelor’s degree in finance, banking, risk, operations, engineering, technology or a related discipline; postgraduate qualification desirable.",
+      "Typically 15+ years in banking operations, internal controls, operational risk, audit, quality assurance or large-scale transformation, including 5+ years in a senior leadership role.",
+      "Strong command of first-line control ownership, RCSA/ORCA, KCAA, incident management, issue remediation, audit and regulatory governance.",
+      "Demonstrated leadership of data-driven control monitoring, workflow platforms, analytics or GRC/control technology.",
+      "Preferred credentials: CIA, CRMA, CISA, CISM, FRM, PRM, Lean Six Sigma or equivalent.",
+      "#LI-SA1"
+     ]
+    }
+   ]
+  }
+ ]
+}
