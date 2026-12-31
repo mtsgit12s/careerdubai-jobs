@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T17:16:29+00:00",
- "count": 74,
+ "updated": "2026-12-31T23:39:31+00:00",
+ "count": 75,
  "companies": [
   {
    "slug": "abbvie",
@@ -54,7 +54,7 @@
    "about": "Diversified UAE group in cars, construction, travel and technology.",
    "website": "https://www.alrostamanigroup.ae",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-rostamani-group.png",
-   "open_roles": 9
+   "open_roles": 6
   },
   {
    "slug": "al-futtaim",
@@ -63,7 +63,7 @@
    "about": "Diversified Dubai group in cars, retail, real estate, health and financial services.",
    "website": "https://www.alfuttaim.com",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
-   "open_roles": 25
+   "open_roles": 19
   },
   {
    "slug": "aleph",
@@ -451,6 +451,15 @@
    "website": "https://nbf.ae",
    "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/national-bank-of-fujairah.png",
    "open_roles": 3
+  },
+  {
+   "slug": "nmc-healthcare",
+   "name": "NMC Healthcare",
+   "sector": "Healthcare & Pharma",
+   "about": "Private healthcare group in the UAE.",
+   "website": "https://nmc.ae",
+   "logo": null,
+   "open_roles": 1
   },
   {
    "slug": "okx",

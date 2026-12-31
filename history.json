@@ -352,6 +352,27 @@
    },
    "employers_added": [],
    "listed": 328
+  },
+  "2027-01-01": {
+   "new": [
+    "oracle-eiby.fa.em2.oraclecloud.com/CX_1-13493"
+   ],
+   "closed": {
+    "sap-careers.alrostamanigroup.ae-/job/Dubai-Estimation-Engineer-MEP/1368602600/": "closed on the employer's careers site",
+    "sap-careers.alrostamanigroup.ae-/job/Dubai-Senior-Client-Manager/1355255000/": "closed on the employer's careers site",
+    "sap-careers.alrostamanigroup.ae-/job/Dubai-Testing-&-Commissioning-Engineer/1371721300/": "closed on the employer's careers site",
+    "sap-www.afuturewithus.com-/job/AI-ML-Lead-Engineer-I-Dubai-I-Financial-Services-I-Orient-Insurance-PJSC/1460988533/": "closed on the employer's careers site",
+    "sap-www.afuturewithus.com-/job/Dubai-Application-Lead-Digital-Engineering-Corporate-Services-GTDP/1458280233/": "closed on the employer's careers site",
+    "sap-www.afuturewithus.com-/job/Dubai-Director-Interior-Design/1264506001/": "closed on the employer's careers site",
+    "sap-www.afuturewithus.com-/job/Dubai-Project-Manager-Retail-Dubai/1461692233/": "closed on the employer's careers site",
+    "sap-www.afuturewithus.com-/job/Dubai-Senior-Leasing-Manager-Retail-UAE/1461633133/": "closed on the employer's careers site",
+    "sap-www.afuturewithus.com-/job/Dubai-UAE-National-Marketing-Manager-Al-Futtaim-Motors-Toyota%C2%A0-Dubai/1461315433/": "closed on the employer's careers site"
+   },
+   "employers_added": [
+    "NMC Healthcare"
+   ],
+   "searched": true,
+   "listed": 320
   }
  },
  "first": {
@@ -450,6 +471,7 @@
   "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29085": "2026-12-29",
   "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29092": "2026-12-29",
   "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29180": "2026-12-31",
+  "oracle-eiby.fa.em2.oraclecloud.com/CX_1-13493": "2026-12-30",
   "oracle-ejwe.fa.em2.oraclecloud.com/CX_1-31522": "2026-12-22",
   "oracle-ejwl.fa.us2.oraclecloud.com/CX-26143222": "2026-12-01",
   "oracle-ejwl.fa.us2.oraclecloud.com/CX-26151423": "2026-11-18",

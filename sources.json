@@ -900,5 +900,17 @@
   "logo": "namshi.png",
   "about": "Online fashion retailer based in Dubai.",
   "added": "2026-12-30"
+ },
+ {
+  "system": "oracle",
+  "id": "eiby.fa.em2.oraclecloud.com/CX_1",
+  "slug": "nmc-healthcare",
+  "name": "NMC Healthcare",
+  "sector": "Healthcare & Pharma",
+  "website": "https://nmc.ae",
+  "logo": null,
+  "about": "Private healthcare group in the UAE.",
+  "added": "2027-01-01",
+  "logo_tried": true
  }
 ]

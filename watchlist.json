@@ -951,16 +951,6 @@
  },
  {
   "system": "oracle",
-  "id": "eiby.fa.em2.oraclecloud.com/CX_1",
-  "slug": "nmc-healthcare",
-  "name": "NMC Healthcare",
-  "sector": "Healthcare & Pharma",
-  "website": "https://nmc.ae",
-  "logo": null,
-  "about": "Private healthcare group in the UAE."
- },
- {
-  "system": "oracle",
   "id": "jpmc.fa.oraclecloud.com/CX_1001",
   "slug": "jpmorganchase",
   "name": "JPMorganChase",
