@@ -11,6 +11,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 MAX_PER_EMPLOYER = 30    # stops one big employer filling the page; never removes a role already listed
+FRESH_DAYS = 7             # a role posted this recently is added even when its employer is at the limit above
 MIN_NEW_PER_DAY = 10      # fewer new roles than this in a day: look for new employers
 MIN_SALARY_AED = 20000    # monthly; only applies when the employer publishes a salary
 
@@ -557,6 +558,10 @@ def fetch_logo(s):
     return None
 
 
+def fresh(j):
+    return bool(j["posted"]) and j["posted"] >= (TODAY - timedelta(days=FRESH_DAYS)).isoformat()
+
+
 def new_employers(sources, history):
     """Rule 2. Once a day, if the day before brought too few new roles, checks the watchlist and
     returns collect() results for the employers that now have a suitable Dubai role."""
@@ -618,7 +623,7 @@ def main():
     final, titles, count = [], set(), {}
     for j in jobs:
         key = (j["employer"], j["title"].lower())
-        if j["id"] not in listed and (key in titles or count.get(j["employer"], 0) >= MAX_PER_EMPLOYER):
+        if j["id"] not in listed and (key in titles or count.get(j["employer"], 0) >= MAX_PER_EMPLOYER and not fresh(j)):
             continue
         titles.add(key); count[j["employer"]] = count.get(j["employer"], 0) + 1
         final.append(j)
