@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:46:59+00:00",
+ "updated": "2027-01-01T23:44:59+00:00",
  "count": 321,
  "jobs": [
   {
@@ -18,7 +18,7 @@
    "posted": "2027-01-01",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169630379",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66645",
@@ -36,43 +36,7 @@
    "posted": "2026-12-31",
    "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66645",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66646",
-   "slug": "senior-manager-control-design-effectiveness-group-operations-emirates-nbd-dubai-66646",
-   "title": "Senior Manager Control Design & Effectiveness - Group Operations",
-   "employer": "Emirates NBD",
-   "sector": "Finance",
-   "company_slug": "emirates-nbd",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/emirates-nbd.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-31",
-   "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66646",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29180",
-   "slug": "mcv-port-engineer-dp-world-dubai-29180",
-   "title": "MCV Port Engineer",
-   "employer": "DP World",
-   "sector": "Logistics",
-   "company_slug": "dp-world",
-   "logo": null,
-   "department": null,
-   "seniority": "Associate",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-31",
-   "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29180",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000169509099",
@@ -90,7 +54,43 @@
    "posted": "2026-12-31",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169509099",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66646",
+   "slug": "senior-manager-control-design-effectiveness-group-operations-emirates-nbd-dubai-66646",
+   "title": "Senior Manager Control Design & Effectiveness - Group Operations",
+   "employer": "Emirates NBD",
+   "sector": "Finance",
+   "company_slug": "emirates-nbd",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/emirates-nbd.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-31",
+   "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66646",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29180",
+   "slug": "mcv-port-engineer-dp-world-dubai-29180",
+   "title": "MCV Port Engineer",
+   "employer": "DP World",
+   "sector": "Logistics",
+   "company_slug": "dp-world",
+   "logo": null,
+   "department": null,
+   "seniority": "Associate",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-31",
+   "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29180",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-5442",
@@ -108,7 +108,7 @@
    "posted": "2026-12-30",
    "apply_url": "https://fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5442",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000169367629",
@@ -126,7 +126,7 @@
    "posted": "2026-12-30",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000169367629",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000169364921",
@@ -144,7 +144,7 @@
    "posted": "2026-12-30",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000169364921",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000169362370",
@@ -162,7 +162,7 @@
    "posted": "2026-12-30",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000169362370",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-eiby.fa.em2.oraclecloud.com/CX_1-13493",
@@ -180,7 +180,7 @@
    "posted": "2026-12-30",
    "apply_url": "https://eiby.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13493",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000169240799",
@@ -198,7 +198,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169240799",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000169193269",
@@ -216,7 +216,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169193269",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000169226950",
@@ -234,7 +234,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000169226950",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-4998231101",
@@ -252,7 +252,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4998231101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8951207",
@@ -270,7 +270,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://careers.qashio.com/jobs/8951207-sales-enablement-manager",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Parts-Manager-Al-Futtaim-Automotive-FAMCO/1469555533/",
@@ -288,7 +288,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Parts-Manager-Al-Futtaim-Automotive-FAMCO/1469555533/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Data-Account-Manager/732926422/",
@@ -306,7 +306,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Data-Account-Manager/732926422/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-28331",
@@ -324,7 +324,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28331",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Certifying-Engineer-%28B1-or-B12%29-DC-Aviation-Al-Futtaim-Dubai-UAE-1/1461601833/",
@@ -342,7 +342,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://www.afuturewithus.com/job/Certifying-Engineer-%28B1-or-B12%29-DC-Aviation-Al-Futtaim-Dubai-UAE-1/1461601833/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-28607",
@@ -360,7 +360,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28607",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29085",
@@ -378,7 +378,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29085",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29084",
@@ -396,7 +396,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29084",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-29092",
@@ -414,7 +414,7 @@
    "posted": "2026-12-29",
    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29092",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-5415",
@@ -432,7 +432,7 @@
    "posted": "2026-12-28",
    "apply_url": "https://fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5415",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000169106029",
@@ -450,7 +450,7 @@
    "posted": "2026-12-28",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169106029",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66453",
@@ -468,7 +468,7 @@
    "posted": "2026-12-28",
    "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66453",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-4774",
@@ -486,7 +486,7 @@
    "posted": "2026-12-28",
    "apply_url": "https://fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4774",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Cloudera-Data-Engineer/732834822/",
@@ -504,7 +504,7 @@
    "posted": "2026-12-28",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Cloudera-Data-Engineer/732834822/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Senior-Pre-Sales-Consultant/733386422/",
@@ -522,7 +522,7 @@
    "posted": "2026-12-27",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Senior-Pre-Sales-Consultant/733386422/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000169040179",
@@ -540,7 +540,7 @@
    "posted": "2026-12-27",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000169040179",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Pre-Sales-Engineer/733470322/",
@@ -558,7 +558,7 @@
    "posted": "2026-12-27",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Pre-Sales-Engineer/733470322/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Channel-Manager/733511522/",
@@ -576,7 +576,7 @@
    "posted": "2026-12-25",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Channel-Manager/733511522/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Manager-Internal-Audit/733428722/",
@@ -594,7 +594,7 @@
    "posted": "2026-12-25",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Manager-Internal-Audit/733428722/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000168870681",
@@ -612,7 +612,7 @@
    "posted": "2026-12-24",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000168870681",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000168872309",
@@ -630,7 +630,7 @@
    "posted": "2026-12-24",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000168872309",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8938263",
@@ -648,61 +648,7 @@
    "posted": "2026-12-23",
    "apply_url": "https://careers.qashio.com/jobs/8938263-business-development-manager-uk-market",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-www.afuturewithus.com-/job/Sales-Manager-Commercial-Vehicles-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460263433/",
-   "slug": "sales-manager-commercial-vehicles-al-futtaim-automotive-industrial-equipment-dub-dubai-263433",
-   "title": "Sales Manager - Commercial Vehicles | Al-Futtaim Automotive | Industrial Equipment | Dubai",
-   "employer": "Al-Futtaim",
-   "sector": "Retail & Automotive",
-   "company_slug": "al-futtaim",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-23",
-   "apply_url": "https://www.afuturewithus.com/job/Sales-Manager-Commercial-Vehicles-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460263433/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-www.afuturewithus.com-/job/Key-Account-Manager-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460261233/",
-   "slug": "key-account-manager-al-futtaim-automotive-industrial-equipment-dubai-al-futtaim-dubai-261233",
-   "title": "Key Account Manager | Al-Futtaim Automotive | Industrial Equipment |Dubai",
-   "employer": "Al-Futtaim",
-   "sector": "Retail & Automotive",
-   "company_slug": "al-futtaim",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-23",
-   "apply_url": "https://www.afuturewithus.com/job/Key-Account-Manager-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460261233/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-www.afuturewithus.com-/job/Dubai-Procurement-Manager-Corporate-Services-Dubai/1468999833/",
-   "slug": "procurement-manager-corporate-services-dubai-al-futtaim-dubai-999833",
-   "title": "Procurement Manager | Corporate Services | Dubai",
-   "employer": "Al-Futtaim",
-   "sector": "Retail & Automotive",
-   "company_slug": "al-futtaim",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-23",
-   "apply_url": "https://www.afuturewithus.com/job/Dubai-Procurement-Manager-Corporate-Services-Dubai/1468999833/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Product-Manager-Commercial-Vehicles-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460262533/",
@@ -720,7 +666,61 @@
    "posted": "2026-12-23",
    "apply_url": "https://www.afuturewithus.com/job/Product-Manager-Commercial-Vehicles-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460262533/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-www.afuturewithus.com-/job/Dubai-Procurement-Manager-Corporate-Services-Dubai/1468999833/",
+   "slug": "procurement-manager-corporate-services-dubai-al-futtaim-dubai-999833",
+   "title": "Procurement Manager | Corporate Services | Dubai",
+   "employer": "Al-Futtaim",
+   "sector": "Retail & Automotive",
+   "company_slug": "al-futtaim",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-23",
+   "apply_url": "https://www.afuturewithus.com/job/Dubai-Procurement-Manager-Corporate-Services-Dubai/1468999833/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-www.afuturewithus.com-/job/Sales-Manager-Commercial-Vehicles-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460263433/",
+   "slug": "sales-manager-commercial-vehicles-al-futtaim-automotive-industrial-equipment-dub-dubai-263433",
+   "title": "Sales Manager - Commercial Vehicles | Al-Futtaim Automotive | Industrial Equipment | Dubai",
+   "employer": "Al-Futtaim",
+   "sector": "Retail & Automotive",
+   "company_slug": "al-futtaim",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-23",
+   "apply_url": "https://www.afuturewithus.com/job/Sales-Manager-Commercial-Vehicles-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460263433/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-www.afuturewithus.com-/job/Key-Account-Manager-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460261233/",
+   "slug": "key-account-manager-al-futtaim-automotive-industrial-equipment-dubai-al-futtaim-dubai-261233",
+   "title": "Key Account Manager | Al-Futtaim Automotive | Industrial Equipment |Dubai",
+   "employer": "Al-Futtaim",
+   "sector": "Retail & Automotive",
+   "company_slug": "al-futtaim",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/al-futtaim.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-23",
+   "apply_url": "https://www.afuturewithus.com/job/Key-Account-Manager-Al-Futtaim-Automotive-Industrial-Equipment-Dubai/1460261233/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ey.com-/ey/job/Dubai-Tax-Technology-and-Transformation-Senior-GCC-9267/1410716333/",
@@ -738,7 +738,7 @@
    "posted": "2026-12-23",
    "apply_url": "https://careers.ey.com/ey/job/Dubai-Tax-Technology-and-Transformation-Senior-GCC-9267/1410716333/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Account-Manager/732763422/",
@@ -756,7 +756,7 @@
    "posted": "2026-12-23",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Account-Manager/732763422/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Senior-Consultant-Technical/733674222/",
@@ -774,7 +774,7 @@
    "posted": "2026-12-23",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Senior-Consultant-Technical/733674222/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66581",
@@ -792,7 +792,7 @@
    "posted": "2026-12-22",
    "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66581",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-66580",
@@ -810,7 +810,7 @@
    "posted": "2026-12-22",
    "apply_url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66580",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ejwe.fa.em2.oraclecloud.com/CX_1-31522",
@@ -828,7 +828,7 @@
    "posted": "2026-12-22",
    "apply_url": "https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31522",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Project-Engineer/733738722/",
@@ -846,7 +846,7 @@
    "posted": "2026-12-22",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Project-Engineer/733738722/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000168205580",
@@ -864,7 +864,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168205580",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000168298749",
@@ -882,7 +882,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168298749",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-5082944101",
@@ -900,7 +900,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5082944101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-mongodb-8484154",
@@ -918,7 +918,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8484154",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AbbVie-3743990017556445",
@@ -936,7 +936,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017556445",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AbbVie-3743990017556416",
@@ -954,7 +954,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017556416",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-Besix-744000168163229",
@@ -972,7 +972,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://jobs.smartrecruiters.com/Besix/744000168163229",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Key-Account-Manager/1468182133/",
@@ -990,7 +990,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Key-Account-Manager/1468182133/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Senior-Data-Scientist/733735022/",
@@ -1008,7 +1008,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Senior-Data-Scientist/733735022/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ega.ae-/job/Dubai-Lead-Engineer-Aluminium-Specialist/1468060133/",
@@ -1026,7 +1026,7 @@
    "posted": "2026-12-21",
    "apply_url": "https://careers.ega.ae/job/Dubai-Lead-Engineer-Aluminium-Specialist/1468060133/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Finance-Manager-Al-Futtaim-Automotive-Finance/1422953533/",
@@ -1044,7 +1044,7 @@
    "posted": "2026-12-20",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Finance-Manager-Al-Futtaim-Automotive-Finance/1422953533/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Lead-Specialist-Internal-Audit/733587122/",
@@ -1062,7 +1062,7 @@
    "posted": "2026-12-20",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Lead-Specialist-Internal-Audit/733587122/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.boehringer-ingelheim.com-/job/Dubai-Head-of-Commercial-Excellence-IMETA-Unit/1431040033/",
@@ -1080,7 +1080,7 @@
    "posted": "2026-12-19",
    "apply_url": "https://jobs.boehringer-ingelheim.com/job/Dubai-Head-of-Commercial-Excellence-IMETA-Unit/1431040033/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-IFS1-744000167995439",
@@ -1098,7 +1098,7 @@
    "posted": "2026-12-19",
    "apply_url": "https://jobs.smartrecruiters.com/IFS1/744000167995439",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Lead-Specialist-HR/733664722/",
@@ -1116,7 +1116,7 @@
    "posted": "2026-12-19",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Lead-Specialist-HR/733664722/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-bybit-5083457101",
@@ -1134,7 +1134,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5083457101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167893029",
@@ -1152,7 +1152,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167893029",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167869295",
@@ -1170,7 +1170,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167869295",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167862719",
@@ -1188,7 +1188,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167862719",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167847555",
@@ -1206,7 +1206,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167847555",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-riotgames-8488323",
@@ -1224,7 +1224,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8488323?gh_jid=8488323",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-riotgames-8488329",
@@ -1242,7 +1242,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://www.riotgames.com/en/work-with-us/job/8488329?gh_jid=8488329",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8911609",
@@ -1260,7 +1260,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8911609-senior-digital-merchandiser-level-shoes",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Planning-Manager-Food-Demand-Planner-Retail-M&S-Food-UAE/1458768833/",
@@ -1278,7 +1278,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Planning-Manager-Food-Demand-Planner-Retail-M&S-Food-UAE/1458768833/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ega.ae-/job/Dubai-Associate-Manager-Corp_-Dev_/1467630833/",
@@ -1296,7 +1296,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://careers.ega.ae/job/Dubai-Associate-Manager-Corp_-Dev_/1467630833/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.alrostamanigroup.ae-/job/Dubai-Sales-Manager/1459825700/",
@@ -1314,7 +1314,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://careers.alrostamanigroup.ae/job/Dubai-Sales-Manager/1459825700/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.alrostamanigroup.ae-/job/Dubai-Parts-Export-&-Trade-Manager/1459831500/",
@@ -1332,7 +1332,7 @@
    "posted": "2026-12-18",
    "apply_url": "https://careers.alrostamanigroup.ae/job/Dubai-Parts-Export-&-Trade-Manager/1459831500/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167667069",
@@ -1350,7 +1350,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167667069",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167664609",
@@ -1368,7 +1368,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167664609",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167657930",
@@ -1386,7 +1386,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167657930",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167660899",
@@ -1404,7 +1404,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167660899",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-5077678101",
@@ -1422,7 +1422,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5077678101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-5079218101",
@@ -1440,7 +1440,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5079218101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-5077676101",
@@ -1458,7 +1458,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5077676101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000167612906",
@@ -1476,7 +1476,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000167612906",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-Besix-744000167635741",
@@ -1494,7 +1494,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://jobs.smartrecruiters.com/Besix/744000167635741",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.alrostamanigroup.ae-/job/Dubai-Project-Engineer-SI/1459463500/",
@@ -1512,7 +1512,7 @@
    "posted": "2026-12-17",
    "apply_url": "https://careers.alrostamanigroup.ae/job/Dubai-Project-Engineer-SI/1459463500/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-ebury-5079296101",
@@ -1530,7 +1530,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5079296101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000167424054",
@@ -1548,7 +1548,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167424054",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-deliveroo-8488976",
@@ -1566,7 +1566,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8488976",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-sophos-c1b9ed82-2f4c-4c04-814e-d7aa49f41c85",
@@ -1584,7 +1584,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://jobs.ashbyhq.com/sophos/c1b9ed82-2f4c-4c04-814e-d7aa49f41c85",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Product-Manager-Retail-Corporate-Dubai/1466581333/",
@@ -1602,7 +1602,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Product-Manager-Retail-Corporate-Dubai/1466581333/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Manager-liquidity-Management-Corporate-Services-Global-Treasury/1466775233/",
@@ -1620,7 +1620,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Manager-liquidity-Management-Corporate-Services-Global-Treasury/1466775233/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-CRO-Manager-Conversion-Rate-Optimization-Retail-Corporate-Dubai/1466583633/",
@@ -1638,7 +1638,7 @@
    "posted": "2026-12-16",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-CRO-Manager-Conversion-Rate-Optimization-Retail-Corporate-Dubai/1466583633/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.boehringer-ingelheim.com-/job/Dubai-Head-of-Strategic-Account-Management-and-Tender-Management-Unit/1466328733/",
@@ -1656,7 +1656,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://jobs.boehringer-ingelheim.com/job/Dubai-Head-of-Strategic-Account-Management-and-Tender-Management-Unit/1466328733/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-deliveroo-8484801",
@@ -1674,7 +1674,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8484801",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-deliveroo-8484817",
@@ -1692,7 +1692,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8484817",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-cohere-55505e1f-eda4-4680-a382-ac4151380ee4",
@@ -1710,7 +1710,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000167089259",
@@ -1728,7 +1728,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000167089259",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-illumio-44a4d748-0bfe-4f79-82ab-3f74703b4461",
@@ -1746,7 +1746,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://jobs.ashbyhq.com/illumio/44a4d748-0bfe-4f79-82ab-3f74703b4461",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Senior-Manager-Data-Science-Al-Futtaim-Automotive/1466325533/",
@@ -1764,7 +1764,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Senior-Manager-Data-Science-Al-Futtaim-Automotive/1466325533/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-SGS-744000167196188",
@@ -1782,7 +1782,7 @@
    "posted": "2026-12-15",
    "apply_url": "https://jobs.smartrecruiters.com/SGS/744000167196188",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-IFS1-744000166875629",
@@ -1800,7 +1800,7 @@
    "posted": "2026-12-14",
    "apply_url": "https://jobs.smartrecruiters.com/IFS1/744000166875629",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Product-Manager/732960822/",
@@ -1818,7 +1818,7 @@
    "posted": "2026-12-13",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Product-Manager/732960822/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ey.com-/ey/job/Dubai-EY-MENA-Tax-Compliance-&-Reporting-Senior-Manager-Dubai-9267/1457127233/",
@@ -1836,7 +1836,7 @@
    "posted": "2026-12-12",
    "apply_url": "https://careers.ey.com/ey/job/Dubai-EY-MENA-Tax-Compliance-&-Reporting-Senior-Manager-Dubai-9267/1457127233/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000166586319",
@@ -1854,7 +1854,7 @@
    "posted": "2026-12-11",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166586319",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-datadog-8429083",
@@ -1872,7 +1872,7 @@
    "posted": "2026-12-11",
    "apply_url": "https://careers.datadoghq.com/detail/8429083/?gh_jid=8429083",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000166589236",
@@ -1890,7 +1890,7 @@
    "posted": "2026-12-11",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166589236",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-checkout.com-c11b7013-6f9e-4741-9fee-3cc2468e13ed",
@@ -1908,25 +1908,7 @@
    "posted": "2026-12-11",
    "apply_url": "https://jobs.ashbyhq.com/checkout.com/c11b7013-6f9e-4741-9fee-3cc2468e13ed",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-jobs.boehringer-ingelheim.com-/job/Dubai-Brand-Lead-Obesity-IMETA-Unit/1456871733/",
-   "slug": "brand-lead-obesity-imeta-boehringer-ingelheim-dubai-871733",
-   "title": "Brand Lead Obesity IMETA",
-   "employer": "Boehringer Ingelheim",
-   "sector": "Healthcare & Pharma",
-   "company_slug": "boehringer-ingelheim",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/boehringer-ingelheim.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-11",
-   "apply_url": "https://jobs.boehringer-ingelheim.com/job/Dubai-Brand-Lead-Obesity-IMETA-Unit/1456871733/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.boehringer-ingelheim.com-/job/Dubai-Market-Access%2C-Healthcare-Affairs-&-Innovation-Lead-IMETA-Unit/1456691733/",
@@ -1944,7 +1926,25 @@
    "posted": "2026-12-11",
    "apply_url": "https://jobs.boehringer-ingelheim.com/job/Dubai-Market-Access%2C-Healthcare-Affairs-&-Innovation-Lead-IMETA-Unit/1456691733/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-jobs.boehringer-ingelheim.com-/job/Dubai-Brand-Lead-Obesity-IMETA-Unit/1456871733/",
+   "slug": "brand-lead-obesity-imeta-boehringer-ingelheim-dubai-871733",
+   "title": "Brand Lead Obesity IMETA",
+   "employer": "Boehringer Ingelheim",
+   "sector": "Healthcare & Pharma",
+   "company_slug": "boehringer-ingelheim",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/boehringer-ingelheim.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-11",
+   "apply_url": "https://jobs.boehringer-ingelheim.com/job/Dubai-Brand-Lead-Obesity-IMETA-Unit/1456871733/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-harvey-52e78f41-06f6-4204-9d95-0d2e882b4efe",
@@ -1962,7 +1962,7 @@
    "posted": "2026-12-11",
    "apply_url": "https://jobs.ashbyhq.com/harvey/52e78f41-06f6-4204-9d95-0d2e882b4efe",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000166394220",
@@ -1980,7 +1980,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166394220",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000166394312",
@@ -1998,7 +1998,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166394312",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.dsv.com-/job/Dubai-Global-Account-Director%2C-Commercial-Construction-&-Data-Centers-Duba-17713/1464932633/",
@@ -2016,7 +2016,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://jobs.dsv.com/job/Dubai-Global-Account-Director%2C-Commercial-Construction-&-Data-Centers-Duba-17713/1464932633/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000166407225",
@@ -2034,7 +2034,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000166407225",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-purestorage-8463298",
@@ -2052,7 +2052,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8463298",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Sales-Manager-Used-business-Al-Futtaim-Automotive-FAMCO/1464921433/",
@@ -2070,7 +2070,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Sales-Manager-Used-business-Al-Futtaim-Automotive-FAMCO/1464921433/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Product-and-Pricing-Manager-Al-Futtaim-Electric-Mobility-DENZA-&-YANGWANG/1464930733/",
@@ -2088,7 +2088,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Product-and-Pricing-Manager-Al-Futtaim-Electric-Mobility-DENZA-&-YANGWANG/1464930733/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.midisgroup.com-/job/Dubai-Manager-Sales/733709722/",
@@ -2106,7 +2106,7 @@
    "posted": "2026-12-10",
    "apply_url": "https://careers.midisgroup.com/job/Dubai-Manager-Sales/733709722/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000166135995",
@@ -2124,7 +2124,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166135995",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000166130220",
@@ -2142,7 +2142,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166130220",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-5072004101",
@@ -2160,7 +2160,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5072004101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-harvey-305328e1-8924-4a79-a77b-1242045e529e",
@@ -2178,7 +2178,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://jobs.ashbyhq.com/harvey/305328e1-8924-4a79-a77b-1242045e529e",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.alrostamanigroup.ae-/job/Dubai-Acquisition-Manager-%28Exchange-House%29/1457069300/",
@@ -2196,7 +2196,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://careers.alrostamanigroup.ae/job/Dubai-Acquisition-Manager-%28Exchange-House%29/1457069300/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.alrostamanigroup.ae-/job/Dubai-Business-Development-Manager/1457117900/",
@@ -2214,7 +2214,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://careers.alrostamanigroup.ae/job/Dubai-Business-Development-Manager/1457117900/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-harvey-5f11f3f5-1437-446d-a4b7-d91d40e5adb8",
@@ -2232,7 +2232,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://jobs.ashbyhq.com/harvey/5f11f3f5-1437-446d-a4b7-d91d40e5adb8",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Enterprise-Account-Executive---UAE_JR369652",
@@ -2250,7 +2250,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Arab-Emirates---Dubai/Enterprise-Account-Executive---UAE_JR369652",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8860894",
@@ -2268,7 +2268,7 @@
    "posted": "2026-12-09",
    "apply_url": "https://careers.qashio.com/jobs/8860894-data-protection-officer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000165913829",
@@ -2286,7 +2286,7 @@
    "posted": "2026-12-08",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000165913829",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-bybit-5058736101",
@@ -2304,7 +2304,7 @@
    "posted": "2026-12-08",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5058736101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-checkout.com-47a5660d-7f22-42d9-9eb3-308e09f56d5b",
@@ -2322,7 +2322,7 @@
    "posted": "2026-12-08",
    "apply_url": "https://jobs.ashbyhq.com/checkout.com/47a5660d-7f22-42d9-9eb3-308e09f56d5b",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000165964419",
@@ -2340,7 +2340,7 @@
    "posted": "2026-12-08",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000165964419",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-collibra-8465148",
@@ -2358,7 +2358,7 @@
    "posted": "2026-12-08",
    "apply_url": "https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8465148",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000165735629",
@@ -2376,7 +2376,7 @@
    "posted": "2026-12-07",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000165735629",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000165706454",
@@ -2394,7 +2394,7 @@
    "posted": "2026-12-07",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000165706454",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-sophos-7a101314-3a56-43d2-a822-76582b30be17",
@@ -2412,7 +2412,7 @@
    "posted": "2026-12-07",
    "apply_url": "https://jobs.ashbyhq.com/sophos/7a101314-3a56-43d2-a822-76582b30be17",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-SAP-S4-Innovation-Lead-%28UAEN%29-Corporate-Services-GTDP/1463811933/",
@@ -2430,7 +2430,7 @@
    "posted": "2026-12-07",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-SAP-S4-Innovation-Lead-%28UAEN%29-Corporate-Services-GTDP/1463811933/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.enoc.com-/job/Dubai-Retail-Senior-Training-Specialist/733698422/",
@@ -2448,7 +2448,7 @@
    "posted": "2026-12-07",
    "apply_url": "https://careers.enoc.com/job/Dubai-Retail-Senior-Training-Specialist/733698422/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000165746925",
@@ -2466,25 +2466,7 @@
    "posted": "2026-12-07",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000165746925",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-careers.ey.com-/ey/job/Dubai-Tax-ITTS-Transfer-Pricing-Senior-Manager-Dubai-9267/1425614633/",
-   "slug": "tax-itts-transfer-pricing-senior-manager-dubai-ey-dubai-614633",
-   "title": "Tax - ITTS - Transfer Pricing - Senior Manager - Dubai",
-   "employer": "EY",
-   "sector": "Consulting",
-   "company_slug": "ey",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ey.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": "2026-12-06",
-   "apply_url": "https://careers.ey.com/ey/job/Dubai-Tax-ITTS-Transfer-Pricing-Senior-Manager-Dubai-9267/1425614633/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ey.com-/ey/job/Dubai-Tax-ITTS-Transfer-Pricing-Senior-Dubai-9267/1425614033/",
@@ -2502,7 +2484,25 @@
    "posted": "2026-12-06",
    "apply_url": "https://careers.ey.com/ey/job/Dubai-Tax-ITTS-Transfer-Pricing-Senior-Dubai-9267/1425614033/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-careers.ey.com-/ey/job/Dubai-Tax-ITTS-Transfer-Pricing-Senior-Manager-Dubai-9267/1425614633/",
+   "slug": "tax-itts-transfer-pricing-senior-manager-dubai-ey-dubai-614633",
+   "title": "Tax - ITTS - Transfer Pricing - Senior Manager - Dubai",
+   "employer": "EY",
+   "sector": "Consulting",
+   "company_slug": "ey",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/ey.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": "2026-12-06",
+   "apply_url": "https://careers.ey.com/ey/job/Dubai-Tax-ITTS-Transfer-Pricing-Senior-Manager-Dubai-9267/1425614633/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-UAE-National-Operations-Manager-Al-Futtaim-Automotive-Global-Aftersales-Dubai-DIP/1445602733/",
@@ -2520,7 +2520,7 @@
    "posted": "2026-12-05",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-UAE-National-Operations-Manager-Al-Futtaim-Automotive-Global-Aftersales-Dubai-DIP/1445602733/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.mediclinic.com-/MiddleEast/job/Bourn-Hall-Dubai-Case-Manager-IVF-Duba/1444149333/",
@@ -2538,7 +2538,7 @@
    "posted": "2026-12-05",
    "apply_url": "https://careers.mediclinic.com/MiddleEast/job/Bourn-Hall-Dubai-Case-Manager-IVF-Duba/1444149333/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ey.com-/ey/job/Dubai-International-Tax-Advisory-Consultant-Senior-Consultant-Dubai%2C-United-Arab-Emirates-%28FY27%29-9267/1424665333/",
@@ -2556,7 +2556,7 @@
    "posted": "2026-12-04",
    "apply_url": "https://careers.ey.com/ey/job/Dubai-International-Tax-Advisory-Consultant-Senior-Consultant-Dubai%2C-United-Arab-Emirates-%28FY27%29-9267/1424665333/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8841249",
@@ -2574,7 +2574,7 @@
    "posted": "2026-12-04",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8841249-legal-counsel-dubai",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Sales-Engineer-Solar-Power-Systems-Al-Futtaim-Automotive-FAMCO-Dubai/1445096633/",
@@ -2592,7 +2592,7 @@
    "posted": "2026-12-04",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Sales-Engineer-Solar-Power-Systems-Al-Futtaim-Automotive-FAMCO-Dubai/1445096633/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.ey.com-/ey/job/Dubai-MENA-Finance-Treasury-Lead-Associate-Director-Senior-Manager-%28Based-anywhere-in-MENA%29-9267/1462461633/",
@@ -2610,7 +2610,7 @@
    "posted": "2026-12-02",
    "apply_url": "https://careers.ey.com/ey/job/Dubai-MENA-Finance-Treasury-Lead-Associate-Director-Senior-Manager-%28Based-anywhere-in-MENA%29-9267/1462461633/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000164742684",
@@ -2628,7 +2628,7 @@
    "posted": "2026-12-02",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164742684",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-www.afuturewithus.com-/job/Dubai-Sales-Manager-Power-Al-Futtaim-Automotive-FAMCO-Dubai/1444259033/",
@@ -2646,7 +2646,7 @@
    "posted": "2026-12-02",
    "apply_url": "https://www.afuturewithus.com/job/Dubai-Sales-Manager-Power-Al-Futtaim-Automotive-FAMCO-Dubai/1444259033/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.boehringer-ingelheim.com-/job/Dubai-Animal-Health-Business-Lead-Counsel-IMETA-Unit/1453798333/",
@@ -2664,7 +2664,7 @@
    "posted": "2026-12-02",
    "apply_url": "https://jobs.boehringer-ingelheim.com/job/Dubai-Animal-Health-Business-Lead-Counsel-IMETA-Unit/1453798333/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Senior-Technical-Architect_JR359404-1",
@@ -2700,7 +2700,7 @@
    "posted": "2026-11-27",
    "apply_url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155580",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000163966139",
@@ -2718,7 +2718,7 @@
    "posted": "2026-11-27",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000163966139",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-bybit-5048919101",
@@ -2736,7 +2736,7 @@
    "posted": "2026-11-26",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048919101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-legora-9df78f9e-917d-41b2-a289-f07e59fab580",
@@ -2754,7 +2754,7 @@
    "posted": "2026-11-26",
    "apply_url": "https://jobs.ashbyhq.com/legora/9df78f9e-917d-41b2-a289-f07e59fab580",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-snowflake-440ec976-a307-4575-abab-554aef8151a4",
@@ -2772,7 +2772,7 @@
    "posted": "2026-11-26",
    "apply_url": "https://jobs.ashbyhq.com/snowflake/440ec976-a307-4575-abab-554aef8151a4",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000163610609",
@@ -2790,7 +2790,7 @@
    "posted": "2026-11-25",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000163610609",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000163615569",
@@ -2808,7 +2808,7 @@
    "posted": "2026-11-25",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000163615569",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8792450",
@@ -2826,7 +2826,7 @@
    "posted": "2026-11-25",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8792450-senior-brand-marketing-associate-carolina-herrera-purificacion-garcia",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8792051",
@@ -2844,7 +2844,7 @@
    "posted": "2026-11-25",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8792051-senior-finance-manager-fashion-watches-and-jewelry",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-5336",
@@ -2862,7 +2862,7 @@
    "posted": "2026-11-25",
    "apply_url": "https://fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5336",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-cognition-3e6e7519-b71a-45e9-a913-4a17d8741688",
@@ -2880,7 +2880,7 @@
    "posted": "2026-11-25",
    "apply_url": "https://jobs.ashbyhq.com/cognition/3e6e7519-b71a-45e9-a913-4a17d8741688",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000163395385",
@@ -2898,7 +2898,7 @@
    "posted": "2026-11-24",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000163395385",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8773628",
@@ -2916,7 +2916,7 @@
    "posted": "2026-11-20",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8773628-senior-associate-e-tailers-fashion",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8773649",
@@ -2934,7 +2934,7 @@
    "posted": "2026-11-20",
    "apply_url": "https://careers.qashio.com/jobs/8773649-business-development-manager-velocity",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000162719965",
@@ -2952,7 +2952,7 @@
    "posted": "2026-11-20",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000162719965",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000162470928",
@@ -2970,7 +2970,7 @@
    "posted": "2026-11-19",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162470928",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000162445239",
@@ -2988,7 +2988,7 @@
    "posted": "2026-11-19",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162445239",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-datadog-8383542",
@@ -3006,7 +3006,7 @@
    "posted": "2026-11-19",
    "apply_url": "https://careers.datadoghq.com/detail/8383542/?gh_jid=8383542",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ejwl.fa.us2.oraclecloud.com/CX-26151423",
@@ -3024,7 +3024,7 @@
    "posted": "2026-11-18",
    "apply_url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26151423",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000162294439",
@@ -3042,7 +3042,7 @@
    "posted": "2026-11-18",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162294439",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000162067356",
@@ -3060,7 +3060,7 @@
    "posted": "2026-11-17",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162067356",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8754058",
@@ -3078,7 +3078,7 @@
    "posted": "2026-11-17",
    "apply_url": "https://careers.qashio.com/jobs/8754058-senior-security-engineer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-teneo-8201974003",
@@ -3096,7 +3096,7 @@
    "posted": "2026-11-16",
    "apply_url": "https://www.teneo.com/careers/open-positions/8201974003?gh_jid=8201974003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000161778510",
@@ -3114,7 +3114,7 @@
    "posted": "2026-11-16",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000161778510",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000161815789",
@@ -3132,7 +3132,7 @@
    "posted": "2026-11-16",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000161815789",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000161678649",
@@ -3150,7 +3150,7 @@
    "posted": "2026-11-15",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000161678649",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "lever-aleph-b00d4226-d411-4594-89be-ead953e86973",
@@ -3168,7 +3168,7 @@
    "posted": "2026-11-15",
    "apply_url": "https://jobs.lever.co/aleph/b00d4226-d411-4594-89be-ead953e86973",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "lever-aleph-97a4b026-bfcb-4781-b842-eafa984c4e7d",
@@ -3186,7 +3186,7 @@
    "posted": "2026-11-15",
    "apply_url": "https://jobs.lever.co/aleph/97a4b026-bfcb-4781-b842-eafa984c4e7d",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-bybit-5019167101",
@@ -3204,7 +3204,7 @@
    "posted": "2026-11-15",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-uipath-c737ad16-4100-4ddc-9960-630bc427e2bf",
@@ -3222,7 +3222,7 @@
    "posted": "2026-11-13",
    "apply_url": "https://jobs.ashbyhq.com/uipath/c737ad16-4100-4ddc-9960-630bc427e2bf",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-InformaGroupPlc-744000161398049",
@@ -3240,7 +3240,7 @@
    "posted": "2026-11-13",
    "apply_url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000161398049",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000161292869",
@@ -3258,7 +3258,7 @@
    "posted": "2026-11-12",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000161292869",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000161238977",
@@ -3276,7 +3276,7 @@
    "posted": "2026-11-12",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000161238977",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8708931",
@@ -3294,7 +3294,7 @@
    "posted": "2026-11-12",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8708931-manager-product-analytics",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-monks-6225242004",
@@ -3312,7 +3312,7 @@
    "posted": "2026-11-11",
    "apply_url": "https://www.monks.com/careers/6225242004/job?gh_jid=6225242004",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-celonis-8197525003",
@@ -3330,7 +3330,7 @@
    "posted": "2026-11-11",
    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8197525003?gh_jid=8197525003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-leantech-5bff3911-0439-4c06-8a6c-0343064dd08f",
@@ -3348,7 +3348,7 @@
    "posted": "2026-11-10",
    "apply_url": "https://jobs.ashbyhq.com/LeanTech/5bff3911-0439-4c06-8a6c-0343064dd08f",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-leantech-3a4a08a0-5d53-4312-9214-8c3fa695b67d",
@@ -3366,7 +3366,7 @@
    "posted": "2026-11-09",
    "apply_url": "https://jobs.ashbyhq.com/LeanTech/3a4a08a0-5d53-4312-9214-8c3fa695b67d",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8686739",
@@ -3384,7 +3384,7 @@
    "posted": "2026-11-09",
    "apply_url": "https://careers.qashio.com/jobs/8686739-marketing-manager",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000160486989",
@@ -3402,7 +3402,7 @@
    "posted": "2026-11-08",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000160486989",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000160235859",
@@ -3420,7 +3420,7 @@
    "posted": "2026-11-06",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000160235859",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorHotel-744000160163449",
@@ -3438,7 +3438,7 @@
    "posted": "2026-11-06",
    "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000160163449",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-InformaGroupPlc-744000160022035",
@@ -3456,7 +3456,7 @@
    "posted": "2026-11-06",
    "apply_url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000160022035",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-aesg-8678913",
@@ -3474,7 +3474,7 @@
    "posted": "2026-11-06",
    "apply_url": "https://careers.aesg.com/jobs/8678913-principal-structural-engineer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-aesg-8676523",
@@ -3492,7 +3492,7 @@
    "posted": "2026-11-06",
    "apply_url": "https://careers.aesg.com/jobs/8676523-associate-electrical-engineer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AECOM2-744000159782215",
@@ -3510,7 +3510,7 @@
    "posted": "2026-11-05",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000159782215",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-bybit-5025344101",
@@ -3528,7 +3528,7 @@
    "posted": "2026-11-05",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5025344101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-okx-8170129003",
@@ -3546,7 +3546,7 @@
    "posted": "2026-11-04",
    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8170129003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "workday-salesforce.wd12/External_Career_Site-/job/United-Arab-Emirates---Dubai/Senior-Account-Executive-Data-Foundation--_JR366736",
@@ -3564,7 +3564,7 @@
    "posted": "2026-11-04",
    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Arab-Emirates---Dubai/Senior-Account-Executive-Data-Foundation--_JR366736",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8656397",
@@ -3582,7 +3582,7 @@
    "posted": "2026-11-03",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8656397-lead-investment-family-office",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.alrostamanigroup.ae-/job/Dubai-Sr_-Design-Engineer-MEP/1358385800/",
@@ -3600,7 +3600,7 @@
    "posted": "2026-11-03",
    "apply_url": "https://careers.alrostamanigroup.ae/job/Dubai-Sr_-Design-Engineer-MEP/1358385800/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000159392949",
@@ -3618,7 +3618,7 @@
    "posted": "2026-11-03",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000159392949",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8648594",
@@ -3636,7 +3636,7 @@
    "posted": "2026-11-02",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8648594-senior-associate-beauty-market-intelligence",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000158713929",
@@ -3654,7 +3654,7 @@
    "posted": "2026-10-30",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000158713929",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000158715009",
@@ -3672,7 +3672,7 @@
    "posted": "2026-10-30",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000158715009",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000158709344",
@@ -3690,7 +3690,7 @@
    "posted": "2026-10-30",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000158709344",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000158441269",
@@ -3708,7 +3708,7 @@
    "posted": "2026-10-29",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000158441269",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000158253794",
@@ -3726,7 +3726,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000158253794",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-deliveroo-8312445",
@@ -3744,7 +3744,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8312445",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-squarepointcapital-253410",
@@ -3762,7 +3762,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://www.squarepoint-capital.com/open-opportunities?id=253410&gh_jid=253410",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-squarepointcapital-253411",
@@ -3780,7 +3780,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://www.squarepoint-capital.com/open-opportunities?id=253411&gh_jid=253411",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-squarepointcapital-1163559",
@@ -3798,7 +3798,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://www.squarepoint-capital.com/open-opportunities?id=1163559&gh_jid=1163559",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-squarepointcapital-253413",
@@ -3816,7 +3816,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://www.squarepoint-capital.com/open-opportunities?id=253413&gh_jid=253413",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/CX_1-5237",
@@ -3834,7 +3834,7 @@
    "posted": "2026-10-28",
    "apply_url": "https://fa-epvs-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5237",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-thunes-7993848003",
@@ -3852,7 +3852,7 @@
    "posted": "2026-10-27",
    "apply_url": "https://www.thunes.com/jobs/7993848003?gh_jid=7993848003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-monks-6227983004",
@@ -3870,7 +3870,7 @@
    "posted": "2026-10-27",
    "apply_url": "https://www.monks.com/careers/6227983004/job?gh_jid=6227983004",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000157994040",
@@ -3888,7 +3888,7 @@
    "posted": "2026-10-27",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000157994040",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-keyrock-d21747c4-510c-4fd4-ade3-0c9cc1304e53",
@@ -3906,7 +3906,7 @@
    "posted": "2026-10-27",
    "apply_url": "https://jobs.ashbyhq.com/Keyrock/d21747c4-510c-4fd4-ade3-0c9cc1304e53",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-IFS1-744000157726809",
@@ -3924,7 +3924,7 @@
    "posted": "2026-10-26",
    "apply_url": "https://jobs.smartrecruiters.com/IFS1/744000157726809",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-AccorCorpo-744000157091111",
@@ -3942,7 +3942,7 @@
    "posted": "2026-10-22",
    "apply_url": "https://jobs.smartrecruiters.com/AccorCorpo/744000157091111",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-airwallex-d3b1674a-4987-40c3-9d68-17f3973f38af",
@@ -3960,7 +3960,7 @@
    "posted": "2026-10-22",
    "apply_url": "https://jobs.ashbyhq.com/airwallex/d3b1674a-4987-40c3-9d68-17f3973f38af",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8583001",
@@ -3978,7 +3978,7 @@
    "posted": "2026-10-21",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8583001-vice-president-loyalty",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000156791469",
@@ -3996,7 +3996,7 @@
    "posted": "2026-10-21",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000156791469",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000156721939",
@@ -4014,7 +4014,7 @@
    "posted": "2026-10-21",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000156721939",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000156713789",
@@ -4032,7 +4032,7 @@
    "posted": "2026-10-21",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000156713789",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-Besix-744000156714289",
@@ -4050,7 +4050,7 @@
    "posted": "2026-10-21",
    "apply_url": "https://jobs.smartrecruiters.com/Besix/744000156714289",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000156520729",
@@ -4068,7 +4068,7 @@
    "posted": "2026-10-20",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000156520729",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-purestorage-8267672",
@@ -4086,7 +4086,7 @@
    "posted": "2026-10-16",
    "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8267672",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8538785",
@@ -4104,7 +4104,7 @@
    "posted": "2026-10-13",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8538785-senior-tax-associate-pillar-two-globe-regional-tax-compliance",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-deliveroo-8202534",
@@ -4122,7 +4122,7 @@
    "posted": "2026-10-12",
    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202534",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-careem-8873949002",
@@ -4140,7 +4140,7 @@
    "posted": "2026-10-09",
    "apply_url": "https://boards.greenhouse.io/careem/jobs/8873949002?gh_jid=8873949002",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8521303",
@@ -4158,7 +4158,7 @@
    "posted": "2026-10-09",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8521303-senior-forward-deployed-ai-engineer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000154348269",
@@ -4176,7 +4176,7 @@
    "posted": "2026-10-08",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000154348269",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000153469080",
@@ -4194,7 +4194,7 @@
    "posted": "2026-10-05",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000153469080",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000153094479",
@@ -4212,7 +4212,7 @@
    "posted": "2026-10-02",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000153094479",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-quberesearchandtechnologies-8827390002",
@@ -4230,7 +4230,7 @@
    "posted": "2026-09-28",
    "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8827390002",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8460935",
@@ -4248,7 +4248,7 @@
    "posted": "2026-09-27",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8460935-director-of-paid-marketing",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-legora-85f05d60-c3a0-4a14-b344-150856d88cd2",
@@ -4266,7 +4266,7 @@
    "posted": "2026-09-21",
    "apply_url": "https://jobs.ashbyhq.com/legora/85f05d60-c3a0-4a14-b344-150856d88cd2",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8417975",
@@ -4284,7 +4284,7 @@
    "posted": "2026-09-21",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8417975-regional-account-manager-christofle",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8404359",
@@ -4302,7 +4302,7 @@
    "posted": "2026-09-18",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8404359-senior-product-manager-growth",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-taptapsend-2c3018d1-6fcf-431a-9ffc-0ac84bbc6786",
@@ -4320,7 +4320,7 @@
    "posted": "2026-09-14",
    "apply_url": "https://jobs.ashbyhq.com/TaptapSend/2c3018d1-6fcf-431a-9ffc-0ac84bbc6786",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000148959159",
@@ -4338,7 +4338,7 @@
    "posted": "2026-09-11",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000148959159",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-taptapsend-5c1cda25-5832-45a3-b0ca-26627b49686a",
@@ -4356,7 +4356,7 @@
    "posted": "2026-09-10",
    "apply_url": "https://jobs.ashbyhq.com/TaptapSend/5c1cda25-5832-45a3-b0ca-26627b49686a",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-cohere-291e5dee-dcda-49e6-a1b6-dae0d48f80af",
@@ -4374,7 +4374,7 @@
    "posted": "2026-09-10",
    "apply_url": "https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-4969403101",
@@ -4392,7 +4392,7 @@
    "posted": "2026-09-09",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4969403101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000147460969",
@@ -4410,7 +4410,7 @@
    "posted": "2026-09-04",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000147460969",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-monks-6151236004",
@@ -4428,7 +4428,7 @@
    "posted": "2026-09-02",
    "apply_url": "https://www.monks.com/careers/6151236004/job?gh_jid=6151236004",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-scaleai-4713429005",
@@ -4446,7 +4446,7 @@
    "posted": "2026-08-27",
    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4713429005",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000145665419",
@@ -4464,7 +4464,7 @@
    "posted": "2026-08-26",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000145665419",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8249685",
@@ -4482,7 +4482,7 @@
    "posted": "2026-08-20",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8249685-head-of-customer-success",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000144554679",
@@ -4500,7 +4500,7 @@
    "posted": "2026-08-20",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000144554679",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "oracle-ehpv.fa.em2.oraclecloud.com/CX_1-26350",
@@ -4518,7 +4518,7 @@
    "posted": "2026-08-20",
    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26350",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8247892",
@@ -4536,7 +4536,7 @@
    "posted": "2026-08-20",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8247892-manager-strategy-business-operations",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-688eb0ce-a666-4828-98b3-cd2239535744",
@@ -4554,7 +4554,7 @@
    "posted": "2026-08-12",
    "apply_url": "https://jobs.ashbyhq.com/ziina/688eb0ce-a666-4828-98b3-cd2239535744",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-b52d240f-2ccb-4aea-800b-623e9ca8ae09",
@@ -4572,7 +4572,7 @@
    "posted": "2026-08-12",
    "apply_url": "https://jobs.ashbyhq.com/ziina/b52d240f-2ccb-4aea-800b-623e9ca8ae09",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-fba4d650-5f20-4792-9ae7-472ef447b768",
@@ -4590,7 +4590,7 @@
    "posted": "2026-08-11",
    "apply_url": "https://jobs.ashbyhq.com/ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-bybit-4944488101",
@@ -4608,7 +4608,7 @@
    "posted": "2026-08-06",
    "apply_url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4944488101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000141258955",
@@ -4626,7 +4626,7 @@
    "posted": "2026-08-03",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000141258955",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-chalhoubgroup-8152580",
@@ -4644,7 +4644,7 @@
    "posted": "2026-07-31",
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8152580-enterprise-security-architect-lead",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-mongodb-8051197",
@@ -4662,7 +4662,7 @@
    "posted": "2026-07-22",
    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8051197",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-paystack-8049582",
@@ -4680,7 +4680,7 @@
    "posted": "2026-07-10",
    "apply_url": "https://careers.paystack.com/jobs/8049582-data-science-lead",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-paystack-8042968",
@@ -4698,7 +4698,7 @@
    "posted": "2026-07-09",
    "apply_url": "https://careers.paystack.com/jobs/8042968-qa-lead",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-teneo-7736712003",
@@ -4716,7 +4716,7 @@
    "posted": "2026-07-07",
    "apply_url": "https://www.teneo.com/careers/open-positions/7736712003?gh_jid=7736712003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-teneo-7797506003",
@@ -4734,7 +4734,7 @@
    "posted": "2026-07-07",
    "apply_url": "https://www.teneo.com/careers/open-positions/7797506003?gh_jid=7797506003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-8024919",
@@ -4752,7 +4752,7 @@
    "posted": "2026-07-06",
    "apply_url": "https://careers.qashio.com/jobs/8024919-partnerships-development-manager",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-8002401",
@@ -4770,7 +4770,7 @@
    "posted": "2026-07-01",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/8002401-senior-software-engineer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-7991502",
@@ -4788,7 +4788,7 @@
    "posted": "2026-06-30",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/7991502-enterprise-account-executive",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000134702650",
@@ -4806,7 +4806,7 @@
    "posted": "2026-06-29",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000134702650",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-9ba9497d-988b-4190-81ac-678de89f1c3b",
@@ -4824,7 +4824,7 @@
    "posted": "2026-06-12",
    "apply_url": "https://jobs.ashbyhq.com/ziina/9ba9497d-988b-4190-81ac-678de89f1c3b",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-paystack-7862199",
@@ -4842,7 +4842,7 @@
    "posted": "2026-06-06",
    "apply_url": "https://careers.paystack.com/jobs/7862199-senior-database-administrator",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-paystack-7862197",
@@ -4860,7 +4860,7 @@
    "posted": "2026-06-06",
    "apply_url": "https://careers.paystack.com/jobs/7862197-senior-devops-engineer",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-okx-7736833003",
@@ -4878,7 +4878,7 @@
    "posted": "2026-05-20",
    "apply_url": "https://job-boards.greenhouse.io/okx/jobs/7736833003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-7933e2d0-b018-4d3d-bcb8-7dc715a9245b",
@@ -4896,7 +4896,7 @@
    "posted": "2026-05-05",
    "apply_url": "https://jobs.ashbyhq.com/ziina/7933e2d0-b018-4d3d-bcb8-7dc715a9245b",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-tamara-4849506101",
@@ -4914,7 +4914,7 @@
    "posted": "2026-04-27",
    "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4849506101",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-0e2861ef-b501-4591-88bd-f418a63620d8",
@@ -4932,7 +4932,7 @@
    "posted": "2026-04-21",
    "apply_url": "https://jobs.ashbyhq.com/ziina/0e2861ef-b501-4591-88bd-f418a63620d8",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-b72caf1d-e9a0-483f-9fb9-4d1cd7f28ecb",
@@ -4950,7 +4950,7 @@
    "posted": "2026-04-21",
    "apply_url": "https://jobs.ashbyhq.com/ziina/b72caf1d-e9a0-483f-9fb9-4d1cd7f28ecb",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000118695597",
@@ -4968,7 +4968,7 @@
    "posted": "2026-04-04",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000118695597",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-edf1492b-7ade-429b-835a-bba2e7d9374b",
@@ -4986,7 +4986,7 @@
    "posted": "2026-03-05",
    "apply_url": "https://jobs.ashbyhq.com/ziina/edf1492b-7ade-429b-835a-bba2e7d9374b",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-cohere-75c0032c-7200-48bf-9d6d-355880dd93d9",
@@ -5004,7 +5004,7 @@
    "posted": "2026-03-04",
    "apply_url": "https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-propertyfinder-7308943",
@@ -5022,7 +5022,7 @@
    "posted": "2026-03-01",
    "apply_url": "https://propertyfinder.teamtailor.com/jobs/7308943-business-consultant-account-manager",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-DeliveryHero-744000104669132",
@@ -5040,7 +5040,7 @@
    "posted": "2026-01-21",
    "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000104669132",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000102279581",
@@ -5058,7 +5058,7 @@
    "posted": "2026-01-08",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000102279581",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-6991730",
@@ -5076,7 +5076,7 @@
    "posted": "2025-12-31",
    "apply_url": "https://careers.qashio.com/jobs/6991730-territory-manager",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000097652645",
@@ -5094,7 +5094,7 @@
    "posted": "2025-12-09",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000097652645",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-qashio-6814354",
@@ -5112,7 +5112,7 @@
    "posted": "2025-11-20",
    "apply_url": "https://careers.qashio.com/jobs/6814354-business-development-manager",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-EgisGroup-744000091048385",
@@ -5130,7 +5130,7 @@
    "posted": "2025-10-31",
    "apply_url": "https://jobs.smartrecruiters.com/EgisGroup/744000091048385",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "ashby-ziina-e1f0f84a-2867-45a6-967d-44462c66ce59",
@@ -5148,7 +5148,7 @@
    "posted": "2025-10-28",
    "apply_url": "https://jobs.ashbyhq.com/ziina/e1f0f84a-2867-45a6-967d-44462c66ce59",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-scaleai-4589749005",
@@ -5166,7 +5166,7 @@
    "posted": "2025-09-03",
    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4589749005",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-scaleai-4565768005",
@@ -5184,7 +5184,7 @@
    "posted": "2025-08-06",
    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4565768005",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-teneo-6238340003",
@@ -5202,7 +5202,7 @@
    "posted": "2024-10-21",
    "apply_url": "https://www.teneo.com/careers/open-positions/6238340003?gh_jid=6238340003",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-point72-7045941002",
@@ -5220,7 +5220,7 @@
    "posted": "2024-08-15",
    "apply_url": "https://boards.greenhouse.io/point72/jobs/7045941002?gh_jid=7045941002",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-point72-7318012002",
@@ -5238,7 +5238,7 @@
    "posted": "2024-08-15",
    "apply_url": "https://boards.greenhouse.io/point72/jobs/7318012002?gh_jid=7318012002",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-quberesearchandtechnologies-6845861002",
@@ -5256,7 +5256,7 @@
    "posted": "2023-09-19",
    "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/6845861002",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "teamtailor-dubizzle-3125466",
@@ -5274,7 +5274,7 @@
    "posted": "2023-09-05",
    "apply_url": "https://dubizzle.teamtailor.com/jobs/3125466-head-of-sales",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "greenhouse-squarepointcapital-253414",
@@ -5292,7 +5292,7 @@
    "posted": "2019-05-28",
    "apply_url": "https://www.squarepoint-capital.com/open-opportunities?id=253414&gh_jid=253414",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "smartrecruiters-Namshi-743999661019794",
@@ -5310,7 +5310,7 @@
    "posted": "2017-10-11",
    "apply_url": "https://jobs.smartrecruiters.com/Namshi/743999661019794",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.standardchartered.com-/job/Dubai-ED-Business-Planning-Manager-CIB-COO-%28UAE%2C-Singapore%29/1380012557/",
@@ -5328,7 +5328,7 @@
    "posted": null,
    "apply_url": "https://jobs.standardchartered.com/job/Dubai-ED-Business-Planning-Manager-CIB-COO-%28UAE%2C-Singapore%29/1380012557/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.standardchartered.com-/job/Dubai-Director%2C-BPM%2C-Private-Bank/1380263357/",
@@ -5346,25 +5346,7 @@
    "posted": null,
    "apply_url": "https://jobs.standardchartered.com/job/Dubai-Director%2C-BPM%2C-Private-Bank/1380263357/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-jobs.standardchartered.com-/job/Dubai-Senior-Associate-Director%2C-Priority-Banking/1371036957/",
-   "slug": "senior-associate-director-priority-banking-standard-chartered-dubai-036957",
-   "title": "Senior Associate Director, Priority Banking",
-   "employer": "Standard Chartered",
-   "sector": "Finance",
-   "company_slug": "standard-chartered",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/standard-chartered.png",
-   "department": null,
-   "seniority": "Director",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": null,
-   "apply_url": "https://jobs.standardchartered.com/job/Dubai-Senior-Associate-Director%2C-Priority-Banking/1371036957/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.standardchartered.com-/job/Dubai-Associate-Director%2CCommodities-Specialist-AME-%28United-Arab-Emirates-&-United-Kingdom%29/1375669857/",
@@ -5382,7 +5364,25 @@
    "posted": null,
    "apply_url": "https://jobs.standardchartered.com/job/Dubai-Associate-Director%2CCommodities-Specialist-AME-%28United-Arab-Emirates-&-United-Kingdom%29/1375669857/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-jobs.standardchartered.com-/job/Dubai-Senior-Associate-Director%2C-Priority-Banking/1371036957/",
+   "slug": "senior-associate-director-priority-banking-standard-chartered-dubai-036957",
+   "title": "Senior Associate Director, Priority Banking",
+   "employer": "Standard Chartered",
+   "sector": "Finance",
+   "company_slug": "standard-chartered",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/standard-chartered.png",
+   "department": null,
+   "seniority": "Director",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": null,
+   "apply_url": "https://jobs.standardchartered.com/job/Dubai-Senior-Associate-Director%2C-Priority-Banking/1371036957/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Program-Director/1379827355/",
@@ -5400,7 +5400,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Program-Director/1379827355/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.cmacgm-group.com-/CEVALogistics/job/Dubai-Legal-Director-IMEA-20336/1462433633/",
@@ -5418,7 +5418,7 @@
    "posted": null,
    "apply_url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Dubai-Legal-Director-IMEA-20336/1462433633/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.bureauveritas.com-/job/DUBAI-Marine-&-Offshore-Technology-&-Innovation-Manager-Middle-East-and-South-Asia/1466348733/",
@@ -5436,7 +5436,7 @@
    "posted": null,
    "apply_url": "https://careers.bureauveritas.com/job/DUBAI-Marine-&-Offshore-Technology-&-Innovation-Manager-Middle-East-and-South-Asia/1466348733/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.engie.com-/job/Dubai-Communications-Manager-00000/1377583155/",
@@ -5454,7 +5454,7 @@
    "posted": null,
    "apply_url": "https://jobs.engie.com/job/Dubai-Communications-Manager-00000/1377583155/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.engie.com-/job/Dubai-Senior-Legal-Counsel-00000/1382723655/",
@@ -5472,25 +5472,7 @@
    "posted": null,
    "apply_url": "https://jobs.engie.com/job/Dubai-Senior-Legal-Counsel-00000/1382723655/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
-  },
-  {
-   "id": "sap-jobs.engie.com-/job/Dubai-Business-Development-Manager-00000/1365370655/",
-   "slug": "business-development-manager-engie-dubai-370655",
-   "title": "Business Development Manager",
-   "employer": "ENGIE",
-   "sector": "Energy",
-   "company_slug": "engie",
-   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/engie.png",
-   "department": null,
-   "seniority": "Mid-management",
-   "employment_type": null,
-   "location": "Dubai",
-   "salary": null,
-   "posted": null,
-   "apply_url": "https://jobs.engie.com/job/Dubai-Business-Development-Manager-00000/1365370655/",
-   "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.engie.com-/job/Dubai-Government-Relationship-Manager-00000/1355968755/",
@@ -5508,7 +5490,25 @@
    "posted": null,
    "apply_url": "https://jobs.engie.com/job/Dubai-Government-Relationship-Manager-00000/1355968755/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
+  },
+  {
+   "id": "sap-jobs.engie.com-/job/Dubai-Business-Development-Manager-00000/1365370655/",
+   "slug": "business-development-manager-engie-dubai-370655",
+   "title": "Business Development Manager",
+   "employer": "ENGIE",
+   "sector": "Energy",
+   "company_slug": "engie",
+   "logo": "https://raw.githubusercontent.com/mtsgit12s/careerdubai-jobs/main/logos/engie.png",
+   "department": null,
+   "seniority": "Mid-management",
+   "employment_type": null,
+   "location": "Dubai",
+   "salary": null,
+   "posted": null,
+   "apply_url": "https://jobs.engie.com/job/Dubai-Business-Development-Manager-00000/1365370655/",
+   "source": "Employer careers site",
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.wipro.com-/job/Dubai-LEAD-ADMINISTRATOR-L1%28CONTRACT%29-ARE-340505/1381856455/",
@@ -5526,7 +5526,7 @@
    "posted": null,
    "apply_url": "https://careers.wipro.com/job/Dubai-LEAD-ADMINISTRATOR-L1%28CONTRACT%29-ARE-340505/1381856455/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Full-Stack-Java-Technical-Lead-React_js/1379534855/",
@@ -5544,7 +5544,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Full-Stack-Java-Technical-Lead-React_js/1379534855/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Technical-Specialist/1380686455/",
@@ -5562,7 +5562,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Technical-Specialist/1380686455/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Support-Engineer-IT-Operations/1381669055/",
@@ -5580,7 +5580,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Support-Engineer-IT-Operations/1381669055/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Engineer-Desk-Side-Services%2C-AMT-Asset-Management-Software/1373712255/",
@@ -5598,7 +5598,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Engineer-Desk-Side-Services%2C-AMT-Asset-Management-Software/1373712255/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Test-Specialist/1382502855/",
@@ -5616,7 +5616,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Test-Specialist/1382502855/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Full-Stack-Web-Developer-Node_js%2C-AngularReact_js/1381702755/",
@@ -5634,7 +5634,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Full-Stack-Web-Developer-Node_js%2C-AngularReact_js/1381702755/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.hcltech.com-/job/Dubai-Senior-Technical-Lead-Java%2C-Microservices%2C-React_js/1382381255/",
@@ -5652,7 +5652,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Technical-Lead-Java%2C-Microservices%2C-React_js/1382381255/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.grundfos.com-/job/Dubai-Senior-Sales-Manager-External-Sales-DU-37120/1456870633/",
@@ -5670,7 +5670,7 @@
    "posted": null,
    "apply_url": "https://jobs.grundfos.com/job/Dubai-Senior-Sales-Manager-External-Sales-DU-37120/1456870633/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.pirelli.com-/job/Dubai%2C-United-Arab-Emirates-Security-Manager/1415765933/",
@@ -5688,7 +5688,7 @@
    "posted": null,
    "apply_url": "https://jobs.pirelli.com/job/Dubai%2C-United-Arab-Emirates-Security-Manager/1415765933/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-jobs.pirelli.com-/job/Dubai%2C-United-Arab-Emirates-Area-Sales-Manager/1391822833/",
@@ -5706,7 +5706,7 @@
    "posted": null,
    "apply_url": "https://jobs.pirelli.com/job/Dubai%2C-United-Arab-Emirates-Area-Sales-Manager/1391822833/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   },
   {
    "id": "sap-careers.nbf.ae-/job/Dubai-Manager-Compliance-Assurance-Job/733728822/",
@@ -5778,7 +5778,7 @@
    "posted": null,
    "apply_url": "https://careers.hcltech.com/job/Dubai-Senior-Technical-Lead/1366959355/",
    "source": "Employer careers site",
-   "checked": "2027-01-01T22:46:59+00:00"
+   "checked": "2027-01-01T23:44:59+00:00"
   }
  ]
 }
