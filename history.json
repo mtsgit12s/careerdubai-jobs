@@ -374,6 +374,16 @@
    ],
    "searched": true,
    "listed": 319
+  },
+  "2027-01-02": {
+   "new": [
+    "smartrecruiters-DeliveryHero-744000169509099",
+    "smartrecruiters-DeliveryHero-744000169630379"
+   ],
+   "closed": {},
+   "employers_added": [],
+   "searched": true,
+   "listed": 321
   }
  },
  "first": {
@@ -643,6 +653,8 @@
   "smartrecruiters-DeliveryHero-744000168297546": "2026-12-21",
   "smartrecruiters-DeliveryHero-744000168298749": "2026-12-21",
   "smartrecruiters-DeliveryHero-744000169106029": "2026-12-28",
+  "smartrecruiters-DeliveryHero-744000169509099": "2026-12-31",
+  "smartrecruiters-DeliveryHero-744000169630379": "2027-01-01",
   "smartrecruiters-EgisGroup-744000091048385": "2025-10-31",
   "smartrecruiters-EgisGroup-744000097652645": "2025-12-09",
   "smartrecruiters-EgisGroup-744000102279581": "2026-01-08",
